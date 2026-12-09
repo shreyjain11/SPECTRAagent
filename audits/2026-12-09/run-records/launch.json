@@ -1,0 +1,47 @@
+{
+  "created_for": "December 9, 2026 AutoSPECTRA runs",
+  "protocol_repository_commit": "4668145ffa72781e44d5f7ebeade58a20e4f91e9",
+  "published_protocol": {
+    "protocol.md": {
+      "version": "2026-11-02.1",
+      "sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+      "source": "https://spectra.yashaektefaie.com/protocol.md"
+    },
+    "finish.md": {
+      "version": "2026-10-29.1",
+      "sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+      "source": "https://spectra.yashaektefaie.com/finish.md"
+    }
+  },
+  "runner": "Codex CLI 0.174.0-alpha.17",
+  "compute": "An Apple M4 controller with 16 GiB unified memory and one shared NVIDIA GB10 research GPU. Each model has a separate working directory and source cache.",
+  "runs": [
+    {
+      "model_under_audit": "PIE",
+      "model_source": "https://arcinstitute.org/tools/pie",
+      "started_utc": "2026-12-09T23:31:26.353082+00:00",
+      "auditing_agent": "gpt-6.2-astra",
+      "reasoning_effort": "max",
+      "prompt_file": "pie-prompt.md",
+      "prompt_sha256": "d56911f4518b78a66e8a05e3d0311053477e39155110a7469e2958f0b513d154"
+    },
+    {
+      "model_under_audit": "CellGemma",
+      "model_source": "https://deepmind.google/models/gemma/cellgemma/",
+      "started_utc": "2026-12-09T23:31:26.353088+00:00",
+      "auditing_agent": "gpt-6.2-astra",
+      "reasoning_effort": "max",
+      "prompt_file": "cellgemma-prompt.md",
+      "prompt_sha256": "b9acc4794fae5d3969f036ad6edc4bb03434683f62d92e306a57499dfdfbc40c"
+    },
+    {
+      "model_under_audit": "AlphaGenome 2",
+      "model_source": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "started_utc": "2026-12-09T23:31:26.353082+00:00",
+      "auditing_agent": "gpt-6.2-astra",
+      "reasoning_effort": "max",
+      "prompt_file": "alphagenome2-prompt.md",
+      "prompt_sha256": "0defb94e6d7c5b3bc849102377bdf86e6765fefbc81f2fd1c606a4682adac619"
+    }
+  ]
+}
