@@ -1,0 +1,40 @@
+{
+  "description": "First observed versions of the three analytical designs, with the initial reservation and panel amendment events. Timestamps are independent observations by the local run supervisor. SHA-256 is over the original bytes. Later changes are recorded separately.",
+  "observations": [
+    {
+      "observed_utc": "2026-12-09T23:39:56.005751+00:00",
+      "model": "pie",
+      "path": "audit/specs/design.md",
+      "sha256": "c7a3523d25f48e1de8fd2ac1f1f1274859e54c90c3f4ca4723cf7d234bf06892",
+      "bytes": 9452
+    },
+    {
+      "observed_utc": "2026-12-09T23:40:32.098999+00:00",
+      "model": "alphagenome2",
+      "path": "audit/specs/reservation.json",
+      "sha256": "7e5f32bac79165bfa0e6c0cc3a2e908393146cc68d9ef8048a04bc4287242216",
+      "bytes": 1162
+    },
+    {
+      "observed_utc": "2026-12-09T23:41:44.242179+00:00",
+      "model": "pie",
+      "path": "audit/specs/panel_amendment.md",
+      "sha256": "042020d3326abae60d422964e082f66be632c8a941f8ba694c1aa6850f7c4c27",
+      "bytes": 1725
+    },
+    {
+      "observed_utc": "2026-12-09T23:43:56.578470+00:00",
+      "model": "cellgemma",
+      "path": "audit/frozen/design.md",
+      "sha256": "0f8365d9664a0f2313e3c9efe601db5d965fafead0b2f57978a6174dc5b3f29f",
+      "bytes": 11652
+    },
+    {
+      "observed_utc": "2026-12-09T23:44:32.638244+00:00",
+      "model": "alphagenome2",
+      "path": "audit/specs/design.md",
+      "sha256": "38fabc95d72b5d8d8ba6868520605f615537ee636953f7c380147290c69dbf4b",
+      "bytes": 7763
+    }
+  ]
+}
