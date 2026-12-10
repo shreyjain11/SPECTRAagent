@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-12-10T02:13:37.148758+00:00",
+  "scope": "The scientific controller had already opened H1 and was generating model predictions. No complete H1 accuracy table or decision was present when this Git record was prepared. The original plan distinguishes the evidence available when each scientific decision was made.",
+  "development": "Replogle K562, 97 conditions",
+  "confirmation": "Arc H1, 100 conditions",
+  "confirmation_opened_utc": "2026-12-10T01:49:45.308706+00:00",
+  "confirmatory_candidates": [
+    "S2"
+  ],
+  "confirmatory_claims": {
+    "S2": {
+      "discovery_effect": 0.13266683451428915,
+      "discovery_final_interval": [
+        0.11824552156436857,
+        0.15027681706259657
+      ],
+      "replication_interval_coverage": 0.99375,
+      "required_controls": "All original controls and positive, precise final family interval in frozen specification",
+      "statement": "Higher basal-state recurrence in the matched calibration bank predicts at least ten percentage points greater accuracy within 0.10 log units, with the uniform tie-preserving eight-level sensitivity."
+    }
+  },
+  "unchanged_hashed_files": 33,
+  "independent_file_observations": [
+    {
+      "observed_utc": "2026-12-10T00:17:25.348369+00:00",
+      "model": "cellgemma",
+      "path": "audit/frozen/tie_repair.md",
+      "sha256": "06149d9e5e8b2471980c77e810958fccfaf588df81272c07faaf1f4fb17350fb",
+      "bytes": 1946
+    },
+    {
+      "observed_utc": "2026-12-10T01:49:58.450839+00:00",
+      "model": "cellgemma",
+      "path": "audit/frozen/confirmation.json",
+      "sha256": "628d018dfaaaacf170851ecf8a4f35a8e2df842ac9b5db9acc98bfea4e377756",
+      "bytes": 5120
+    },
+    {
+      "observed_utc": "2026-12-10T01:56:46.893622+00:00",
+      "model": "cellgemma",
+      "path": "audit/frozen/publisher_length.md",
+      "sha256": "0e11a429fec5bc9f60c877967ebc6bc5201fd425bafa0de2641843f520dfa598",
+      "bytes": 1907
+    }
+  ]
+}
