@@ -2,6 +2,8 @@
 
 Three independent GPT-6.2 Astra Max sessions evaluated Arc Institute’s PIE and Google DeepMind’s CellGemma and AlphaGenome 2 on public human data. Each session began on December 9 with its own prompt and recorded protocol revision. The completion record gives the evaluation method, finish time and archive checksum for each audit. [Launch record](run-records/launch.json) · [Completion record](run-records/completion.json)
 
+All three submissions entered the AutoSPECTRA review queue. An independent download check retrieved all 350 public package files and verified their sizes and SHA-256 checksums. [Registry receipts and verified revisions](run-records/registry-status.json)
+
 ## AlphaGenome 2
 
 In two human bone-marrow cohorts, DeepMind’s archived AlphaGenome 2 predictions ranked genes by expression more accurately when the reference cell type was closer to the measured one. The gain in Spearman correlation between the nearest and farthest reference groups was **0.0365** in development and **0.0389** in independent replication. A separate test of variant-effect direction had only eight distinct proximal variants against a prespecified minimum of 100. [Report](alphagenome2/REPORT.md) · [Expression notebook](alphagenome2/notebooks/01_expression.ipynb) · [Source-data replay](run-records/alphagenome2-verification.json)
