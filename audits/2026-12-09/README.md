@@ -8,4 +8,10 @@ In two human bone-marrow cohorts, the model ranked genes by expression more accu
 
 ![Mean Spearman correlation by distance between reference and measured marrow cell types, with the whole-blood baseline](alphagenome2/figures/expression_accuracy.png)
 
-The Arc PIE and CellGemma audits are in progress.
+## Arc Institute PIE
+
+PIE ranked expression changes more accurately when a perturbation’s measured responses agreed across training cell lines. The high-minus-low gain in mean Spearman correlation was **0.2265** across 508 K562 perturbations and **0.1654** across 254 disjoint perturbations in independent HCT116 data. Simply averaging the training responses produced gains of **0.2661** and **0.1849**. A separate prediction that network proximity would improve accuracy failed in the independent screen. [Report](pie/REPORT.md) · [Accuracy notebook](pie/notebooks/02_accuracy.ipynb) · [Independent verification](run-records/pie-verification.json)
+
+![PIE and the training-mean baseline both have higher expression-ranking accuracy when the training responses agree](pie/figures/training-agreement.png)
+
+The CellGemma audit is in progress.

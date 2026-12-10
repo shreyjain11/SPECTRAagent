@@ -1,0 +1,10 @@
+{
+  "exact_A_within": 0,
+  "exact_B_within": 0,
+  "exact_between": 0,
+  "maximum_centered_correlation_between": 0.6044209599494934,
+  "missing_policy": "Untested readouts zero-filled for this duplication diagnostic; SHA uses canonical float32 and NaN for untested.",
+  "near_between": 0,
+  "near_threshold": 0.995,
+  "pairs_checked": 1329336
+}

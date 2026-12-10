@@ -1,0 +1,17 @@
+{
+  "finish": {
+    "final_review_refetch_utc": "2026-12-10T01:40:05.352094+00:00",
+    "matches_supplied_local_copy": true,
+    "original_live_fetch_utc": "2026-12-10T01:34:30.588132+00:00",
+    "sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+    "url": "https://spectra.yashaektefaie.com/finish.md",
+    "version": "2026-10-29.1"
+  },
+  "protocol": {
+    "matches_supplied_local_copy": true,
+    "original_live_fetch_utc": "2026-12-09T23:32:51.180369+00:00",
+    "sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+    "url": "https://spectra.yashaektefaie.com/protocol.md",
+    "version": "2026-11-02.1"
+  }
+}

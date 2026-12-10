@@ -1,0 +1,19 @@
+{
+  "coordinates_per_profile": 6642,
+  "lfc": {
+    "max_absolute_difference": 1.375,
+    "median_absolute_difference": 0.001953125,
+    "p99_absolute_difference": 0.050434570759534836
+  },
+  "native_nonself_lfc_rank": {
+    "max_absolute_difference_in_measured_accuracy": 0.0003542458778004881,
+    "median_CPU_GPU_prediction_correlation": 0.9999735845800728,
+    "min_CPU_GPU_prediction_correlation": 0.9998950944349493
+  },
+  "p_de": {
+    "max_absolute_difference": 0.007204949855804443,
+    "median_absolute_difference": 0.0009915828704833984,
+    "p99_absolute_difference": 0.002774530556052923
+  },
+  "profiles": 16
+}

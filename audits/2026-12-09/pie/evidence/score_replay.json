@@ -1,0 +1,21 @@
+{
+  "coordinate_count": 6498,
+  "panels": {
+    "A": {
+      "max_abs_baseline_difference": 4.998335079164917e-11,
+      "max_abs_primary_difference": 4.990857727094067e-11,
+      "planned_and_verified_profiles": 998,
+      "verified_defined_baselines": 992,
+      "verified_prediction_batches": 6
+    },
+    "B": {
+      "max_abs_baseline_difference": 4.985797885659338e-11,
+      "max_abs_primary_difference": 4.974964884496558e-11,
+      "planned_and_verified_profiles": 1332,
+      "verified_defined_baselines": 1159,
+      "verified_prediction_batches": 7
+    }
+  },
+  "procedure": "Rejoin anonymized queries to the pinned native context/perturbation arrays. Reconstruct each non-self mask and compute Pearson correlation of separately derived average tied ranks. Independently reconstruct the baseline with the bound row map. Compare every result with the published numerical rows.",
+  "tolerance": 1e-08
+}

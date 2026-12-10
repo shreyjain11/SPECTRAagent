@@ -1,0 +1,10 @@
+{
+  "command": "python scripts/verify_scores.py (initial separate-rank verifier)",
+  "diagnosis": "On the inference host SciPy returned float32 ranks when supplied a float32 array alone. The original joint Spearman calculation uses float64 after combining the predictions and measurements.",
+  "diagnostic_completed_utc": "2026-12-10T01:36:31.728995+00:00",
+  "max_baseline_difference": 4.998335079164917e-11,
+  "max_pie_difference": 2.3059350540144408e-08,
+  "outcome": "998 of 998 K562 identities and readout masks matched. Maximum absolute PIE discrepancy exceeded the fixed 1e-8 score-replay tolerance.",
+  "repair": "Use float64 accumulation for the separate-rank verification. Repeat every source and score check at the same tolerance. This technical change is confined to the independent verifier.",
+  "tolerance": 1e-08
+}

@@ -1,0 +1,114 @@
+{
+  "actual_donor_records": 2603,
+  "actual_donors_missing_from_train": 0,
+  "command": "PIE_CODE=/path/to/pinned/checkout python scripts/input_coverage.py (after the first forward pass builds the evidence cache)",
+  "knowledge_input_coverage": {
+    "A": {
+      "context_text": {
+        "direct": 998,
+        "lookup_uses": 998,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 1
+      },
+      "depmap_gene_effect": {
+        "direct": 955,
+        "lookup_uses": 998,
+        "missing": 43,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 955
+      },
+      "esm2": {
+        "direct": 962,
+        "lookup_uses": 998,
+        "missing": 36,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 962
+      },
+      "gene_text": {
+        "direct": 6498,
+        "lookup_uses": 6498,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 6498
+      },
+      "ncbi_text": {
+        "direct": 962,
+        "lookup_uses": 998,
+        "missing": 36,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 962
+      },
+      "perturbation_text": {
+        "direct": 998,
+        "lookup_uses": 998,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 998
+      },
+      "string_space": {
+        "direct": 980,
+        "lookup_uses": 998,
+        "missing": 18,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 980
+      }
+    },
+    "B": {
+      "context_text": {
+        "direct": 1332,
+        "lookup_uses": 1332,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 2
+      },
+      "depmap_gene_effect": {
+        "direct": 1218,
+        "lookup_uses": 1332,
+        "missing": 114,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 970
+      },
+      "esm2": {
+        "direct": 1257,
+        "lookup_uses": 1332,
+        "missing": 75,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 994
+      },
+      "gene_text": {
+        "direct": 6498,
+        "lookup_uses": 6498,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 6498
+      },
+      "ncbi_text": {
+        "alias": 1,
+        "direct": 1259,
+        "lookup_uses": 1332,
+        "missing": 72,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 996
+      },
+      "perturbation_text": {
+        "direct": 1332,
+        "lookup_uses": 1332,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 1041
+      },
+      "string_space": {
+        "direct": 1159,
+        "lookup_uses": 1332,
+        "missing": 173,
+        "role": "fixed external knowledge input",
+        "unique_keys_used": 921
+      }
+    }
+  },
+  "model_evidence_cache_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+  "query_K562_in_actual_donors": 0,
+  "train_records_missing_from_actual_donors": 0,
+  "unperturbed_input": "One control vector per query cell context. Exact common-gene order and bytes determined by the pinned native control arrays.",
+  "upstream_evidence_rule": {
+    "fdr_threshold": 0.05,
+    "fold_change_sign_threshold": 1.0,
+    "lfc_clip": 1.0049825268207975
+  },
+  "validation_in_actual_donors": 0
+}

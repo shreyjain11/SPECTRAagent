@@ -1,0 +1,33 @@
+{
+  "confirm_axes": [
+    "agreement",
+    "network"
+  ],
+  "dataset": "X-Atlas/Orion; previously accessed only catalog, gene axes and untreated controls. Original Orion experiments belong to neither K562 development nor PIE training.",
+  "decision": "One release, the same fixed checkpoint, primary endpoint, controls, effect >= 0.06, positive lower bound and interval half-width <= 0.10. All three hypotheses share a fixed Bonferroni family. Score other comparisons only as exploratory. Never search alternative replications for an adequate non-replication.",
+  "frozen_artifact_sha256": {
+    "evidence/accelerator_donors.json": "65fafcbe569a8c05190fb8fc48ffc6245a91ac765ee6a140c112d2b5735043d6",
+    "evidence/calibration.json": "cc5bea5f7109f307b2615dd367f7d90131b025b71940239e0bed96b3e5648d97",
+    "evidence/feature_replay.json": "69816f3a78d32884f2f8bb19ead5be4dfd26f2405aefbd4f847c22e1b8cc82ba",
+    "evidence/model_input_audit.json": "05eb85ce9d66b8e396a21dc54fe18105b2f2dd928e99cd040d1e0db22518b595",
+    "evidence/panel_levels.csv.gz": "e67b702d3e7ab173fcfce9693981304919347843277f74e8b063c5db0947c2f1",
+    "evidence/prospective_panel.csv.gz": "0ddb6be909fe879cbfc430f91fc0161fe592964f4a5c46922ad3bb201856da49",
+    "evidence/qualified_panels.json": "13e8f68b2fbc5397fa17527dadd2770383bbeb93da3b92b6fa4a829de1706750",
+    "evidence/range_transport.json": "ff43deece86b3cf10a37735572027e6aca6a2fe42d66fb6719997c7dd7204785",
+    "evidence/source_identity_gpu.json": "4c8548d6485eff7d44c97c8abde45d0d5930f5fba344e19f1483cb76d687341e",
+    "evidence/split_audit.json": "0ae71d3395da60e25c1bf210b0c98f9da5b09a6c136c4fa0b13a9d9eedc9f267",
+    "evidence/training_label_equivalence.json": "31f5affd0d4f029aaa400a20d339a6e535c07425dda5b5a5155e52631b664edc",
+    "results/curves_A.csv": "e3752c9079f418d3371dfff6a40158dc847c5e1848d793107104046398099af2",
+    "results/tests_A.json": "4b5380a5e3099292faec600913a9758a2acb9535041f736611aadb6808e57c49",
+    "specs/design.md": "c7a3523d25f48e1de8fd2ac1f1f1274859e54c90c3f4ca4723cf7d234bf06892",
+    "specs/diagnostics.md": "602ace26af60be009019726f496d9859f147de151105fab307dddfc371046e35",
+    "specs/panel_amendment.md": "042020d3326abae60d422964e082f66be632c8a941f8ba694c1aa6850f7c4c27",
+    "specs/replication.md": "0b796619f686a1317c49eb9b2710e1f1948099a95331d182b66038fb09c30d22",
+    "specs/scoring_details.md": "8db3aed673daea3325233de25c41cbbbf2475b2095fe9dc85856592bee1879f6"
+  },
+  "frozen_views": {
+    "agreement": "B_agreement_hct116",
+    "network": "B_network_full"
+  },
+  "timestamp_utc": "2026-12-10T01:06:53.771236+00:00"
+}

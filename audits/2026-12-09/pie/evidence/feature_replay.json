@@ -1,0 +1,9 @@
+{
+  "command": "python scripts/verify_features.py",
+  "finite_agreement_uses": 797,
+  "finite_basal_uses": 995,
+  "mismatches": 0,
+  "network_check": "The independent all-reference float64 cosine check is in verify_split.py.",
+  "profiles_examined": 2330,
+  "recomputed_level_rows": 3216
+}

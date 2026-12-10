@@ -1,0 +1,15 @@
+{
+  "bytes_read": 1056769,
+  "bytes_upstream": 3395023058,
+  "columns": [
+    "target",
+    "target_ncells"
+  ],
+  "compressed_ranges": 1664,
+  "counts_sha256": "fef28b427c2418c5a8efc178126512ada0a130a5830abe6ae755392fcb0e1244",
+  "footer_sha256": "4d75aced9b50273cf0b1ce7f81be155e9d32d05c5d5f2fdf508c5c091dced9be",
+  "identities": 8987,
+  "lfs_sha256": "0858718bc0051835874920a64db804c80cba30c7b70a24b0852643da153d867f",
+  "ordered_range_digest": "9e94962b378c951e7be4b7a46c03fe859a7c99a7b3792efe54bd7b358152e3eb",
+  "original": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/de/hct116.parquet"
+}

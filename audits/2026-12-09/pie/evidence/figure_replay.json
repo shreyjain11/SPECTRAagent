@@ -1,0 +1,18 @@
+{
+  "all_byte_identical": true,
+  "command": "python scripts/figures.py",
+  "end_utc": "2026-12-10T01:40:31.046399+00:00",
+  "file_count": 8,
+  "procedure": "Regenerate from compact numerical tables on the original analysis host. Compare bytes of every previously rendered plot and generated figure table.",
+  "sha256": {
+    "figures/axis-contrasts.png": "6e2de6d56c3666d618f22e2db310476d9b9bbc761d6db05aa7727533caf06ffb",
+    "figures/axis-contrasts.svg": "da2e6b74d2b2b7e230474da9d171261398e66c7748cf51750055eeace505a2f7",
+    "figures/de-target-definition.png": "21330cf520174cbfe8bce03ffa028b77b01b048b7d49f764ef0afa8626bb9f37",
+    "figures/de-target-definition.svg": "fba417d6b543950dd11757f71f35d2e85f6fba85fc960906ed8014ff85864a5d",
+    "figures/training-agreement.png": "1f85557d281ac29948660fafcf27a7e1b4c0beb934fc4e81c26cf65cf7f30742",
+    "figures/training-agreement.svg": "85f8197fe3e06ec50beaf840486faf9301261d96bb99ea8bc49d3af49f8fe3bd",
+    "results/figure_agreement.csv": "8f3f26525f837ba17b8f08241154fe14359fc071058b3756b941da6ea7a8a893",
+    "results/figure_contrasts.csv": "16e031e5fc037437bdd4a10722817346dc15be03ce5b3ed92565805d1d992f91"
+  },
+  "start_utc": "2026-12-10T01:40:29.937104+00:00"
+}

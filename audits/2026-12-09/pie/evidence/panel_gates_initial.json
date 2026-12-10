@@ -1,0 +1,557 @@
+{
+  "A_agreement": {
+    "conditions": {
+      "context_support": true,
+      "five_levels": true,
+      "independent_clusters": true,
+      "projected_precision": true,
+      "resolution": true,
+      "separation": true
+    },
+    "effective_values": 312,
+    "eligible_identities": 527,
+    "eligible_profiles": 527,
+    "high_clusters": 208,
+    "ineligible_profiles": 496,
+    "largest_tie_profiles": 7,
+    "levels": [
+      {
+        "by_context": {
+          "k562": 109
+        },
+        "clusters": 109,
+        "level": 1,
+        "max": 0.025,
+        "median": 0.004,
+        "min": -0.049,
+        "q25": -0.008,
+        "q75": 0.013,
+        "rows": 109
+      },
+      {
+        "by_context": {
+          "k562": 104
+        },
+        "clusters": 104,
+        "level": 2,
+        "max": 0.076,
+        "median": 0.0555,
+        "min": 0.026,
+        "q25": 0.037,
+        "q75": 0.067,
+        "rows": 104
+      },
+      {
+        "by_context": {
+          "k562": 106
+        },
+        "clusters": 106,
+        "level": 3,
+        "max": 0.174,
+        "median": 0.1275,
+        "min": 0.077,
+        "q25": 0.10125,
+        "q75": 0.15225,
+        "rows": 106
+      },
+      {
+        "by_context": {
+          "k562": 103
+        },
+        "clusters": 103,
+        "level": 4,
+        "max": 0.296,
+        "median": 0.225,
+        "min": 0.175,
+        "q25": 0.199,
+        "q75": 0.264,
+        "rows": 103
+      },
+      {
+        "by_context": {
+          "k562": 105
+        },
+        "clusters": 105,
+        "level": 5,
+        "max": 0.658,
+        "median": 0.383,
+        "min": 0.297,
+        "q25": 0.327,
+        "q75": 0.459,
+        "rows": 105
+      }
+    ],
+    "low_clusters": 213,
+    "pass": true,
+    "projected_half_width": 0.05367448625528101,
+    "range": [
+      -0.049,
+      0.658
+    ]
+  },
+  "A_basal": {
+    "conditions": {
+      "context_support": true,
+      "five_levels": true,
+      "independent_clusters": true,
+      "projected_precision": true,
+      "resolution": true,
+      "separation": true
+    },
+    "effective_values": 210,
+    "eligible_identities": 661,
+    "eligible_profiles": 661,
+    "high_clusters": 257,
+    "ineligible_profiles": 362,
+    "largest_tie_profiles": 28,
+    "levels": [
+      {
+        "by_context": {
+          "k562": 134
+        },
+        "clusters": 134,
+        "level": 1,
+        "max": 0.879,
+        "median": 0.831,
+        "min": 0.405,
+        "q25": 0.7655000000000001,
+        "q75": 0.8634999999999999,
+        "rows": 134
+      },
+      {
+        "by_context": {
+          "k562": 131
+        },
+        "clusters": 131,
+        "level": 2,
+        "max": 0.939,
+        "median": 0.913,
+        "min": 0.88,
+        "q25": 0.8995,
+        "q75": 0.926,
+        "rows": 131
+      },
+      {
+        "by_context": {
+          "k562": 139
+        },
+        "clusters": 139,
+        "level": 3,
+        "max": 0.973,
+        "median": 0.959,
+        "min": 0.94,
+        "q25": 0.949,
+        "q75": 0.9664999999999999,
+        "rows": 139
+      },
+      {
+        "by_context": {
+          "k562": 125
+        },
+        "clusters": 125,
+        "level": 4,
+        "max": 0.99,
+        "median": 0.983,
+        "min": 0.974,
+        "q25": 0.978,
+        "q75": 0.987,
+        "rows": 125
+      },
+      {
+        "by_context": {
+          "k562": 132
+        },
+        "clusters": 132,
+        "level": 5,
+        "max": 1.0,
+        "median": 0.997,
+        "min": 0.991,
+        "q25": 0.994,
+        "q75": 0.999,
+        "rows": 132
+      }
+    ],
+    "low_clusters": 265,
+    "pass": true,
+    "projected_half_width": 0.048205220132045784,
+    "range": [
+      0.405,
+      1.0
+    ]
+  },
+  "A_network": {
+    "conditions": {
+      "context_support": true,
+      "five_levels": true,
+      "independent_clusters": true,
+      "projected_precision": true,
+      "resolution": true,
+      "separation": true
+    },
+    "effective_values": 238,
+    "eligible_identities": 335,
+    "eligible_profiles": 335,
+    "high_clusters": 134,
+    "ineligible_profiles": 688,
+    "largest_tie_profiles": 5,
+    "levels": [
+      {
+        "by_context": {
+          "k562": 67
+        },
+        "clusters": 67,
+        "level": 1,
+        "max": 0.578,
+        "median": 0.518,
+        "min": 0.375,
+        "q25": 0.449,
+        "q75": 0.554,
+        "rows": 67
+      },
+      {
+        "by_context": {
+          "k562": 68
+        },
+        "clusters": 68,
+        "level": 2,
+        "max": 0.665,
+        "median": 0.625,
+        "min": 0.579,
+        "q25": 0.59875,
+        "q75": 0.648,
+        "rows": 68
+      },
+      {
+        "by_context": {
+          "k562": 66
+        },
+        "clusters": 66,
+        "level": 3,
+        "max": 0.734,
+        "median": 0.709,
+        "min": 0.666,
+        "q25": 0.6902499999999999,
+        "q75": 0.722,
+        "rows": 66
+      },
+      {
+        "by_context": {
+          "k562": 68
+        },
+        "clusters": 68,
+        "level": 4,
+        "max": 0.812,
+        "median": 0.7705,
+        "min": 0.735,
+        "q25": 0.751,
+        "q75": 0.793,
+        "rows": 68
+      },
+      {
+        "by_context": {
+          "k562": 66
+        },
+        "clusters": 66,
+        "level": 5,
+        "max": 0.921,
+        "median": 0.8485,
+        "min": 0.813,
+        "q25": 0.8312499999999999,
+        "q75": 0.87575,
+        "rows": 66
+      }
+    ],
+    "low_clusters": 135,
+    "pass": true,
+    "projected_half_width": 0.0671436852304864,
+    "range": [
+      0.375,
+      0.921
+    ]
+  },
+  "B_agreement": {
+    "conditions": {
+      "context_support": false,
+      "five_levels": true,
+      "independent_clusters": true,
+      "projected_precision": true,
+      "resolution": true,
+      "separation": true
+    },
+    "effective_values": 172,
+    "eligible_identities": 241,
+    "eligible_profiles": 254,
+    "high_clusters": 96,
+    "ineligible_profiles": 1032,
+    "largest_tie_profiles": 6,
+    "levels": [
+      {
+        "by_context": {
+          "hct116": 50,
+          "hek293t": 4
+        },
+        "clusters": 51,
+        "level": 1,
+        "max": 0.012,
+        "median": -0.0005,
+        "min": -0.069,
+        "q25": -0.008749999999999999,
+        "q75": 0.008,
+        "rows": 54
+      },
+      {
+        "by_context": {
+          "hct116": 47,
+          "hek293t": 3
+        },
+        "clusters": 47,
+        "level": 2,
+        "max": 0.043,
+        "median": 0.028,
+        "min": 0.013,
+        "q25": 0.021,
+        "q75": 0.03575,
+        "rows": 50
+      },
+      {
+        "by_context": {
+          "hct116": 47,
+          "hek293t": 3
+        },
+        "clusters": 47,
+        "level": 3,
+        "max": 0.102,
+        "median": 0.066,
+        "min": 0.045,
+        "q25": 0.05525,
+        "q75": 0.0825,
+        "rows": 50
+      },
+      {
+        "by_context": {
+          "hct116": 47,
+          "hek293t": 4
+        },
+        "clusters": 48,
+        "level": 4,
+        "max": 0.184,
+        "median": 0.13,
+        "min": 0.104,
+        "q25": 0.1175,
+        "q75": 0.1495,
+        "rows": 51
+      },
+      {
+        "by_context": {
+          "hct116": 47,
+          "hek293t": 2
+        },
+        "clusters": 48,
+        "level": 5,
+        "max": 0.633,
+        "median": 0.306,
+        "min": 0.185,
+        "q25": 0.256,
+        "q75": 0.392,
+        "rows": 49
+      }
+    ],
+    "low_clusters": 98,
+    "pass": false,
+    "projected_half_width": 0.0790679589581266,
+    "range": [
+      -0.069,
+      0.633
+    ]
+  },
+  "B_basal": {
+    "conditions": {
+      "context_support": false,
+      "five_levels": true,
+      "independent_clusters": true,
+      "projected_precision": true,
+      "resolution": true,
+      "separation": true
+    },
+    "effective_values": 142,
+    "eligible_identities": 296,
+    "eligible_profiles": 313,
+    "high_clusters": 121,
+    "ineligible_profiles": 973,
+    "largest_tie_profiles": 12,
+    "levels": [
+      {
+        "by_context": {
+          "hct116": 60,
+          "hek293t": 2
+        },
+        "clusters": 62,
+        "level": 1,
+        "max": 0.888,
+        "median": 0.829,
+        "min": 0.338,
+        "q25": 0.7847500000000001,
+        "q75": 0.85925,
+        "rows": 62
+      },
+      {
+        "by_context": {
+          "hct116": 55,
+          "hek293t": 9
+        },
+        "clusters": 61,
+        "level": 2,
+        "max": 0.932,
+        "median": 0.918,
+        "min": 0.891,
+        "q25": 0.9075,
+        "q75": 0.925,
+        "rows": 64
+      },
+      {
+        "by_context": {
+          "hct116": 61,
+          "hek293t": 2
+        },
+        "clusters": 63,
+        "level": 3,
+        "max": 0.969,
+        "median": 0.953,
+        "min": 0.934,
+        "q25": 0.9435,
+        "q75": 0.961,
+        "rows": 63
+      },
+      {
+        "by_context": {
+          "hct116": 56,
+          "hek293t": 5
+        },
+        "clusters": 59,
+        "level": 4,
+        "max": 0.989,
+        "median": 0.981,
+        "min": 0.97,
+        "q25": 0.976,
+        "q75": 0.985,
+        "rows": 61
+      },
+      {
+        "by_context": {
+          "hct116": 61,
+          "hek293t": 2
+        },
+        "clusters": 62,
+        "level": 5,
+        "max": 1.0,
+        "median": 0.996,
+        "min": 0.99,
+        "q25": 0.993,
+        "q75": 0.998,
+        "rows": 63
+      }
+    ],
+    "low_clusters": 122,
+    "pass": false,
+    "projected_half_width": 0.07064458103923327,
+    "range": [
+      0.338,
+      1.0
+    ]
+  },
+  "B_network": {
+    "conditions": {
+      "context_support": true,
+      "five_levels": true,
+      "independent_clusters": true,
+      "projected_precision": true,
+      "resolution": true,
+      "separation": true
+    },
+    "effective_values": 352,
+    "eligible_identities": 600,
+    "eligible_profiles": 800,
+    "high_clusters": 240,
+    "ineligible_profiles": 486,
+    "largest_tie_profiles": 8,
+    "levels": [
+      {
+        "by_context": {
+          "hct116": 102,
+          "hek293t": 85
+        },
+        "clusters": 120,
+        "level": 1,
+        "max": 0.29,
+        "median": 0.252,
+        "min": 0.153,
+        "q25": 0.225,
+        "q75": 0.27,
+        "rows": 187
+      },
+      {
+        "by_context": {
+          "hct116": 105,
+          "hek293t": 57
+        },
+        "clusters": 120,
+        "level": 2,
+        "max": 0.364,
+        "median": 0.335,
+        "min": 0.291,
+        "q25": 0.31325000000000003,
+        "q75": 0.35,
+        "rows": 162
+      },
+      {
+        "by_context": {
+          "hct116": 111,
+          "hek293t": 43
+        },
+        "clusters": 120,
+        "level": 3,
+        "max": 0.446,
+        "median": 0.4075,
+        "min": 0.365,
+        "q25": 0.39025,
+        "q75": 0.42374999999999996,
+        "rows": 154
+      },
+      {
+        "by_context": {
+          "hct116": 110,
+          "hek293t": 43
+        },
+        "clusters": 120,
+        "level": 4,
+        "max": 0.557,
+        "median": 0.496,
+        "min": 0.447,
+        "q25": 0.464,
+        "q75": 0.524,
+        "rows": 153
+      },
+      {
+        "by_context": {
+          "hct116": 115,
+          "hek293t": 29
+        },
+        "clusters": 120,
+        "level": 5,
+        "max": 0.897,
+        "median": 0.635,
+        "min": 0.559,
+        "q25": 0.58975,
+        "q75": 0.691,
+        "rows": 144
+      }
+    ],
+    "low_clusters": 240,
+    "pass": true,
+    "projected_half_width": 0.05026407497860484,
+    "range": [
+      0.153,
+      0.897
+    ]
+  }
+}

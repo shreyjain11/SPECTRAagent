@@ -1,0 +1,8 @@
+{
+  "bound": 0.04,
+  "details": "Native gene universe and authors' per-pair AP convention. Calibration identities are a deterministic development-only subset.",
+  "max_absolute_ap_difference": 0.003700053004384224,
+  "mean_absolute_ap_difference": 0.0017887275387828679,
+  "n": 16,
+  "pass": true
+}

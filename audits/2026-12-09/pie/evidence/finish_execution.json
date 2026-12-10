@@ -1,0 +1,53 @@
+{
+  "actions": [
+    {
+      "artifact": "evidence/split_audit.json",
+      "artifact_sha256": "0ae71d3395da60e25c1bf210b0c98f9da5b09a6c136c4fa0b13a9d9eedc9f267",
+      "command": "python scripts/verify_split.py",
+      "end_utc": "2026-12-10T01:37:10.029391+00:00",
+      "exit_code": 0,
+      "start_utc": "2026-12-10T01:37:07.834553+00:00"
+    },
+    {
+      "artifact": "evidence/feature_replay.json",
+      "artifact_sha256": "69816f3a78d32884f2f8bb19ead5be4dfd26f2405aefbd4f847c22e1b8cc82ba",
+      "command": "python scripts/verify_features.py",
+      "end_utc": "2026-12-10T01:37:11.842208+00:00",
+      "exit_code": 0,
+      "start_utc": "2026-12-10T01:37:10.029654+00:00"
+    },
+    {
+      "artifact": "evidence/model_input_audit.json",
+      "artifact_sha256": "05eb85ce9d66b8e396a21dc54fe18105b2f2dd928e99cd040d1e0db22518b595",
+      "command": "python scripts/input_coverage.py",
+      "end_utc": "2026-12-10T01:37:14.572358+00:00",
+      "exit_code": 0,
+      "start_utc": "2026-12-10T01:37:11.842407+00:00"
+    },
+    {
+      "artifact": "evidence/training_label_equivalence.json",
+      "artifact_sha256": "31f5affd0d4f029aaa400a20d339a6e535c07425dda5b5a5155e52631b664edc",
+      "command": "python scripts/label_equivalence.py",
+      "end_utc": "2026-12-10T01:37:15.234973+00:00",
+      "exit_code": 0,
+      "start_utc": "2026-12-10T01:37:14.572489+00:00"
+    },
+    {
+      "artifact": "evidence/score_replay.json",
+      "artifact_sha256": "43ada3b298f335793e9b1ff82da05daef25f6c47cf4084b5aee40f7f868ff775",
+      "command": "python scripts/verify_scores.py",
+      "end_utc": "2026-12-10T01:37:20.810061+00:00",
+      "exit_code": 0,
+      "start_utc": "2026-12-10T01:37:15.235093+00:00"
+    },
+    {
+      "artifact": "evidence/overlap_with_training.json",
+      "artifact_sha256": "4b196c468be6246222d31534c2f310392adfb9f49911525175d8f58988777da9",
+      "command": "python scripts/training_overlap.py",
+      "end_utc": "2026-12-10T01:37:22.140062+00:00",
+      "exit_code": 0,
+      "start_utc": "2026-12-10T01:37:20.810202+00:00"
+    }
+  ],
+  "cycle": "After fetching live finish review"
+}

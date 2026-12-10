@@ -1,0 +1,86 @@
+{
+  "authoritative_config": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/config.yaml",
+  "axis_roles": {
+    "agreement": "same-identity train response rows",
+    "basal": "target and training unperturbed control means of the same identity; source contexts eligible only through an actual training pair",
+    "network": "pinned human STRING vectors; all reference identities resolved to actual training rows"
+  },
+  "baseline_roles": "Same-identity or nearest identity's measured training LFCs. With neither available, the transfer baseline is undefined. Constant DE score gives prevalence.",
+  "checkpoint": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/best_auprc.ckpt",
+  "checkpoint_data_revisions": [
+    "hf://datasets/arcinstitute/pie_replogle_nadig_essential@20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed"
+  ],
+  "checkpoint_sha256": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+  "command": "python scripts/verify_split.py",
+  "evidence_key_recomputed": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+  "experiment": "replogle_wdataset/k562",
+  "label_evidence_dataset": [
+    "replogle"
+  ],
+  "loader": [
+    "https://github.com/ArcInstitute/pie/blob/e6eae9f78a05961edd6e090183e3bccb15950e8c/src/pie/config.py",
+    "https://github.com/ArcInstitute/pie/blob/e6eae9f78a05961edd6e090183e3bccb15950e8c/src/pie/data/splits.py",
+    "https://github.com/ArcInstitute/pie/blob/e6eae9f78a05961edd6e090183e3bccb15950e8c/src/pie/data/datamodule.py",
+    "https://github.com/ArcInstitute/pie/blob/e6eae9f78a05961edd6e090183e3bccb15950e8c/src/pie/data/evidence.py",
+    "https://github.com/ArcInstitute/pie/blob/e6eae9f78a05961edd6e090183e3bccb15950e8c/src/pie/data/dataset.py",
+    "https://github.com/ArcInstitute/pie/blob/e6eae9f78a05961edd6e090183e3bccb15950e8c/src/pie/predict.py"
+  ],
+  "matched_embedded_config_and_stats": true,
+  "panels": {
+    "A": {
+      "ambiguous_rows": 0,
+      "axis_training_row_uses": 1388,
+      "baseline_training_row_uses": 2074,
+      "target_response_rows_in_training": 0,
+      "target_response_rows_in_validation": 0,
+      "unique_axis_response_rows": 1388,
+      "unique_baseline_response_rows": 1602,
+      "unique_query_rows": 998,
+      "unknown_source_keys": 0,
+      "violations": 0
+    },
+    "B": {
+      "ambiguous_rows": 0,
+      "axis_training_row_uses": 772,
+      "baseline_training_row_uses": 2437,
+      "target_response_rows_in_training": 0,
+      "target_response_rows_in_validation": 0,
+      "unique_axis_response_rows": 690,
+      "unique_baseline_response_rows": 1180,
+      "unique_query_rows": 1332,
+      "unknown_source_keys": 0,
+      "violations": 0
+    }
+  },
+  "reference_files": {
+    "joint": {
+      "rows": 430,
+      "sha256": "2d155bdec7d7577ce85e0241b15275752e5504f2f52cc6e074f27b80e4801d8c",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx_pert/k562/test.json"
+    },
+    "test": {
+      "rows": 884,
+      "sha256": "e5aedaeb92860b7d3082c82470218f5b8787f524eebfd2987e301e4da96ed850",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562/test.json"
+    },
+    "train": {
+      "rows": 2603,
+      "sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562/train.json"
+    },
+    "val": {
+      "rows": 290,
+      "sha256": "bde657c9750f0d4ac1fa4826510147834fbc2161f6cfbd11f59c97479d90621a",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562/val.json"
+    }
+  },
+  "row_maps": "source_map.csv.gz maps each anonymous profile to zero-based row indices in the pinned reference matrix; panel.py reproduces all joins.",
+  "scope": "One K562-held-out model. No fine-tuning. Control-only query dirs use the frozen intersection of measured genes. Every model response-evidence source is in train.json. Query controls and pinned knowledge embeddings are deployment inputs. Validation rows supply no evidence or baseline values.",
+  "stats": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/data_stats.json",
+  "training_counts": {
+    "replogle.hepg2": 797,
+    "replogle.jurkat": 905,
+    "replogle.rpe1": 901
+  },
+  "training_string_reference_identities": 1245
+}

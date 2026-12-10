@@ -1,0 +1,49 @@
+{
+  "A_lineage": "Replogle et al. 2022 K562 essential, original 10x droplet screen. Other A-file contexts supply only checkpoint-authorized training rows.",
+  "B_lineage": "Huang et al. 2025 X-Atlas/Orion, new HCT116 and HEK293T FiCS screens. Neither line occurs in the supervised training/evaluation A corpus. Shared target identities were assigned to exactly one study. Common readout genes are paired coordinates, not replicates.",
+  "catalog_context_identity_overlap": 0,
+  "catalog_identity_overlap": 569,
+  "common_readouts": 6498,
+  "lineage_links": [
+    "https://doi.org/10.1016/j.cell.2022.05.013",
+    "https://doi.org/10.1101/2025.06.11.659105",
+    "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion"
+  ],
+  "panels": {
+    "A": {
+      "catalog_identities": 1314,
+      "catalog_rows": 1314,
+      "needed_training_coverage": {
+        "0": 341,
+        "1": 155,
+        "2": 296,
+        "3": 231
+      },
+      "post_study_assignment": 1023,
+      "selected_identities": 1023,
+      "selected_profiles": 1023
+    },
+    "B": {
+      "catalog_identities": 10007,
+      "catalog_rows": 13284,
+      "needed_training_coverage": {
+        "0": 973,
+        "1": 59,
+        "2": 146,
+        "3": 108
+      },
+      "post_study_assignment": 12977,
+      "selected_identities": 1016,
+      "selected_profiles": 1286
+    }
+  },
+  "retained_identity_overlap": 0,
+  "string_training_reference_identities": 1245,
+  "training_contexts": [
+    "hepg2",
+    "jurkat",
+    "rpe1"
+  ],
+  "training_rows": 2603,
+  "validation_rows": 290
+}

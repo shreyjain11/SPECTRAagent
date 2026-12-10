@@ -1,0 +1,19 @@
+{
+  "exact_training_rows": 2603,
+  "panels": {
+    "A": {
+      "exact_matches": 0,
+      "maximum_centered_correlation": 0.8501898646354675,
+      "pairs_above_0.995": 0,
+      "pairs_checked": 2597794
+    },
+    "B": {
+      "exact_matches": 0,
+      "maximum_centered_correlation": 0.8721572160720825,
+      "pairs_above_0.995": 0,
+      "pairs_checked": 3467196
+    }
+  },
+  "readout_genes": 6498,
+  "zero_filled_untested_for_correlation": true
+}

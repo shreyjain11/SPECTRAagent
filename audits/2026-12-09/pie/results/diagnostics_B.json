@@ -1,0 +1,24 @@
+{
+  "assay_adjusted_descriptive_95pct": [
+    0.05040450151473369,
+    0.0974431622022428
+  ],
+  "further_adjusted_descriptive_95pct": [
+    0.04020434726983633,
+    0.08962387607253919
+  ],
+  "further_adjusted_high_low": 0.06553668372291271,
+  "strata": {
+    "2": {
+      "contrast": 0.16568313283756897,
+      "n_extreme_pool_profiles": 116
+    },
+    "3": {
+      "contrast": 0.164901751457834,
+      "n_extreme_pool_profiles": 87
+    }
+  },
+  "study": "B",
+  "training_spread_pearson_with_agreement": 0.7226200595482378,
+  "uncertainty_method": "3,999 identity-cluster draws from the extreme pools; equal context weights refitted on each draw. Pointwise 95% descriptive intervals."
+}

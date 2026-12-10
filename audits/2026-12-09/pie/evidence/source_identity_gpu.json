@@ -1,0 +1,17 @@
+{
+  "algorithm": "SHA-256 of sorted UTF-8 relative names, NUL and binary SHA-256 of each file under src/pie; Python bytecode excluded.",
+  "architecture": "aarch64",
+  "code_revision": "e6eae9f78a05961edd6e090183e3bccb15950e8c",
+  "file_count": 84,
+  "packages": {
+    "lightning": "2.6.6",
+    "numpy": "2.5.5",
+    "pyarrow": "24.0.0",
+    "pydantic": "2.14.4",
+    "scipy": "1.18.1",
+    "torch": "2.10.0+cu128"
+  },
+  "platform": "Linux",
+  "python": "3.12.3",
+  "tree_sha256": "7dbdba6d2cf73b78c5d291879ca66047660808ab9edbf9e2820d4f6383a50d65"
+}

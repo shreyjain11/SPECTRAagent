@@ -1,0 +1,404 @@
+{
+  "audited_model": "Arc Institute PIE",
+  "auditing_agent": "GPT-6.2 Astra, maximum reasoning",
+  "production": "Fresh inference from the released K562-held-out checkpoint on 998 development and 1,332 independent-study profiles.",
+  "source_score_replay_by_audit": {
+    "coordinate_count": 6498,
+    "panels": {
+      "A": {
+        "max_abs_baseline_difference": 4.998335079164917e-11,
+        "max_abs_primary_difference": 4.990857727094067e-11,
+        "planned_and_verified_profiles": 998,
+        "verified_defined_baselines": 992,
+        "verified_prediction_batches": 6
+      },
+      "B": {
+        "max_abs_baseline_difference": 4.985797885659338e-11,
+        "max_abs_primary_difference": 4.974964884496558e-11,
+        "planned_and_verified_profiles": 1332,
+        "verified_defined_baselines": 1159,
+        "verified_prediction_batches": 7
+      }
+    },
+    "procedure": "Rejoin anonymized queries to the pinned native context/perturbation arrays. Reconstruct each non-self mask and compute Pearson correlation of separately derived average tied ranks. Independently reconstruct the baseline with the bound row map. Compare every result with the published numerical rows.",
+    "tolerance": 1e-08
+  },
+  "independent_profile_calibration": {
+    "verification": "Recomputed native differential-expression average precision from the released fixed checkpoint's stored calibration predictions and the original Replogle assay arrays. Tied scores were grouped before summing weighted precisions. The native metric includes the directly targeted gene.",
+    "calibration_profiles": 16,
+    "maximum_difference_from_audit_rerun_ap": 1.1102230246251565e-16,
+    "maximum_difference_from_upstream_published_ap": 0.0037000530043842517,
+    "mean_difference_from_upstream_published_ap": 0.0017887275387828778
+  },
+  "independent_endpoint_recalculation": {
+    "method": "Independent implementation using fixed panel, per-profile ranks, equal context means, and 3,999 fixed-seed cluster-bootstrap draws. Endpoint intervals use the prespecified three-test adjustment.",
+    "replication_release_utc": "2026-12-10T01:06:53.771236+00:00",
+    "frozen_files_verified": 18,
+    "model_predictions": "Original study outputs from released PIE weights; this check recalculates the reported performance contrasts.",
+    "cohorts": {
+      "A": {
+        "profiles_scored": 998,
+        "unique_clusters": 998
+      },
+      "B": {
+        "profiles_scored": 1332,
+        "unique_clusters": 1041
+      }
+    },
+    "panels": {
+      "A_agreement_full": {
+        "profiles": 508,
+        "unique_clusters": 508,
+        "contexts": 1,
+        "eligible_for_decision": true,
+        "supported": true,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.04990704573593432,
+            "high": 0.2763975355599508,
+            "difference": 0.22649048982401646,
+            "interval": [
+              0.1989568610541541,
+              0.25322117237237984
+            ],
+            "max_absolute_discrepancy": 1.3331321990772693e-08
+          },
+          "transfer": {
+            "low": 0.058383644831248374,
+            "high": 0.32446233773704436,
+            "difference": 0.266078692905796,
+            "interval": [
+              0.23998610058467504,
+              0.2915679403903393
+            ],
+            "max_absolute_discrepancy": 6.8930097185671e-09
+          },
+          "pie_minus_transfer": {
+            "low": -0.008476599095314069,
+            "high": -0.0480648021770936,
+            "difference": -0.03958820308177953,
+            "interval": [
+              -0.05430322731867343,
+              -0.024548337470208948
+            ],
+            "max_absolute_discrepancy": 3.438355128393411e-09
+          }
+        },
+        "curve_points_checked": 90,
+        "max_absolute_curve_discrepancy": 4.921233281995896e-09
+      },
+      "A_basal_full": {
+        "profiles": 636,
+        "unique_clusters": 636,
+        "contexts": 1,
+        "eligible_for_decision": true,
+        "supported": false,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.16994944890016983,
+            "high": 0.17322248100684057,
+            "difference": 0.003273032106670737,
+            "interval": [
+              -0.02982149274022519,
+              0.03783449255204145
+            ],
+            "max_absolute_discrepancy": 7.721027296681005e-09
+          },
+          "transfer": {
+            "low": 0.17907578206642707,
+            "high": 0.19333357055009304,
+            "difference": 0.014257788483665962,
+            "interval": [
+              -0.018510550226704805,
+              0.049393347479059144
+            ],
+            "max_absolute_discrepancy": 8.217035107893622e-10
+          },
+          "pie_minus_transfer": {
+            "low": -0.009126333166257255,
+            "high": -0.02011108954325249,
+            "difference": -0.010984756376995235,
+            "interval": [
+              -0.02594045448616508,
+              0.003985915167062339
+            ],
+            "max_absolute_discrepancy": 1.0817708161539596e-09
+          }
+        },
+        "curve_points_checked": 90,
+        "max_absolute_curve_discrepancy": 4.937049213893374e-09
+      },
+      "A_network_full": {
+        "profiles": 335,
+        "unique_clusters": 335,
+        "contexts": 1,
+        "eligible_for_decision": true,
+        "supported": true,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.06335530641059409,
+            "high": 0.1972854919507142,
+            "difference": 0.13393018554012012,
+            "interval": [
+              0.09717623013037527,
+              0.17109901072300512
+            ],
+            "max_absolute_discrepancy": 1.5077770587623718e-08
+          },
+          "transfer": {
+            "low": 0.058324517847361555,
+            "high": 0.1744618021520261,
+            "difference": 0.11613728430466455,
+            "interval": [
+              0.07995627173648864,
+              0.15260937634462116
+            ],
+            "max_absolute_discrepancy": 7.839461191316843e-09
+          },
+          "pie_minus_transfer": {
+            "low": 0.005030788563232518,
+            "high": 0.022823689798688058,
+            "difference": 0.01779290123545554,
+            "interval": [
+              -0.008308792423019636,
+              0.045053446845152785
+            ],
+            "max_absolute_discrepancy": 1.6052883883288516e-09
+          }
+        },
+        "curve_points_checked": 75,
+        "max_absolute_curve_discrepancy": 4.9369028864987285e-09
+      },
+      "B_agreement_full": {
+        "profiles": 289,
+        "unique_clusters": 260,
+        "contexts": 2,
+        "eligible_for_decision": false,
+        "supported": false,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.017297770317605883,
+            "high": 0.13984537592732313,
+            "difference": 0.12254760560971725,
+            "interval": [
+              0.08757655650560549,
+              0.15909915652709408
+            ],
+            "max_absolute_discrepancy": 5.0824124075976584e-09
+          },
+          "transfer": {
+            "low": 0.024559231229057156,
+            "high": 0.15632882030566378,
+            "difference": 0.13176958907660663,
+            "interval": [
+              0.09335201723133771,
+              0.16972676569505704
+            ],
+            "max_absolute_discrepancy": 2.9703502713029906e-09
+          },
+          "pie_minus_transfer": {
+            "low": -0.007261460911451272,
+            "high": -0.016483444378340647,
+            "difference": -0.009221983466889374,
+            "interval": [
+              -0.028728511832266133,
+              0.013738709065929316
+            ],
+            "max_absolute_discrepancy": 5.942126131419645e-10
+          }
+        },
+        "curve_points_checked": 90,
+        "max_absolute_curve_discrepancy": 4.960802102438322e-09
+      },
+      "B_agreement_hct116": {
+        "profiles": 254,
+        "unique_clusters": 254,
+        "contexts": 1,
+        "eligible_for_decision": true,
+        "supported": true,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.010711216249745102,
+            "high": 0.1761118856925446,
+            "difference": 0.1654006694427995,
+            "interval": [
+              0.12796878740520018,
+              0.20357105850607368
+            ],
+            "max_absolute_discrepancy": 9.61884957795256e-09
+          },
+          "transfer": {
+            "low": 0.025517044362867645,
+            "high": 0.21036804209705937,
+            "difference": 0.18485099773419172,
+            "interval": [
+              0.1469164710105143,
+              0.22448891682163005
+            ],
+            "max_absolute_discrepancy": 7.613432190245462e-09
+          },
+          "pie_minus_transfer": {
+            "low": -0.014805828113122546,
+            "high": -0.03425615640451485,
+            "difference": -0.019450328291392302,
+            "interval": [
+              -0.036742724593076426,
+              -0.003206174141048344
+            ],
+            "max_absolute_discrepancy": 1.7352018433225425e-09
+          }
+        },
+        "curve_points_checked": 90,
+        "max_absolute_curve_discrepancy": 4.861759966834356e-09
+      },
+      "B_agreement_hek293t": {
+        "profiles": 35,
+        "unique_clusters": 35,
+        "contexts": 1,
+        "eligible_for_decision": false,
+        "supported": false,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.020721850593,
+            "high": 0.09649690219357142,
+            "difference": 0.07577505160057142,
+            "interval": [
+              0.02583112167605648,
+              0.1253978494127998
+            ],
+            "max_absolute_discrepancy": 3.9309669686016235e-09
+          },
+          "transfer": {
+            "low": 0.019599269255621426,
+            "high": 0.08966763710785712,
+            "difference": 0.07006836785223569,
+            "interval": [
+              0.01861572454386417,
+              0.1219294544052711
+            ],
+            "max_absolute_discrepancy": 2.613778273680145e-09
+          },
+          "pie_minus_transfer": {
+            "low": 0.0011225813373785724,
+            "high": 0.006829265085714284,
+            "difference": 0.005706683748335712,
+            "interval": [
+              -0.02776205970905805,
+              0.043227012973753205
+            ],
+            "max_absolute_discrepancy": 2.0312057522064997e-09
+          }
+        },
+        "curve_points_checked": 90,
+        "max_absolute_curve_discrepancy": 4.9250000189182686e-09
+      },
+      "B_basal_full": {
+        "profiles": 359,
+        "unique_clusters": 321,
+        "contexts": 2,
+        "eligible_for_decision": false,
+        "supported": false,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.07460819200043799,
+            "high": 0.08527522806854657,
+            "difference": 0.010667036068108579,
+            "interval": [
+              -0.02720942533630935,
+              0.047035924936407444
+            ],
+            "max_absolute_discrepancy": 7.363042016372834e-10
+          },
+          "transfer": {
+            "low": 0.08521402979464726,
+            "high": 0.09308970544027313,
+            "difference": 0.00787567564562587,
+            "interval": [
+              -0.030535073123636777,
+              0.04330456113511099
+            ],
+            "max_absolute_discrepancy": 4.433778649781672e-09
+          },
+          "pie_minus_transfer": {
+            "low": -0.010605837794209292,
+            "high": -0.00781447737172655,
+            "difference": 0.002791360422482741,
+            "interval": [
+              -0.015485473551914847,
+              0.01843334250402859
+            ],
+            "max_absolute_discrepancy": 8.45513487349181e-10
+          }
+        },
+        "curve_points_checked": 90,
+        "max_absolute_curve_discrepancy": 4.853110469049682e-09
+      },
+      "B_network_full": {
+        "profiles": 800,
+        "unique_clusters": 600,
+        "contexts": 2,
+        "eligible_for_decision": true,
+        "supported": false,
+        "recalculated_endpoints": {
+          "pie": {
+            "low": 0.004854625506270325,
+            "high": 0.006302865629329667,
+            "difference": 0.0014482401230593422,
+            "interval": [
+              -0.008105579067870647,
+              0.01116990960516156
+            ],
+            "max_absolute_discrepancy": 4.699801364055345e-10
+          },
+          "transfer": {
+            "low": 0.0004692000705245837,
+            "high": -0.0051956783575969456,
+            "difference": -0.0056648784281215295,
+            "interval": [
+              -0.014179878526290357,
+              0.0025928813196994414
+            ],
+            "max_absolute_discrepancy": 3.409021467892792e-10
+          },
+          "pie_minus_transfer": {
+            "low": 0.004385425435745741,
+            "high": 0.011498543986926612,
+            "difference": 0.007113118551180871,
+            "interval": [
+              -0.005978552250667625,
+              0.020575327062352718
+            ],
+            "max_absolute_discrepancy": 1.6769342997546843e-09
+          }
+        },
+        "curve_points_checked": 75,
+        "max_absolute_curve_discrepancy": 3.281669554155986e-10
+      }
+    },
+    "shared_cluster_counts_by_confirmed_axis": {
+      "agreement": 0,
+      "network": 0
+    }
+  },
+  "portable_replay": {
+    "execution": "Both original notebooks and three figures were regenerated from the published numerical package in a separate Linux environment with an empty PIE input cache. All package validation checks passed before and after this replay.",
+    "notebooks": {
+      "notebooks/01_source_and_panel_audit.ipynb": {
+        "code_cells": 4,
+        "executed_cells": 4,
+        "inline_images": 1
+      },
+      "notebooks/02_accuracy.ipynb": {
+        "code_cells": 7,
+        "executed_cells": 7,
+        "inline_images": 3
+      }
+    }
+  },
+  "distribution": {
+    "file_count": 118,
+    "total_uncompressed_bytes": 2492300,
+    "source_archive_sha256": "71d52332d1133aff46da0123e3aea2447a7a47bd4b3c299a1b07f8dcdec8d444",
+    "verified": "Each archive member matched the finalized study source. The publication copy passed the document-link, notebook, figure and privacy checks."
+  }
+}

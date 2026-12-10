@@ -1,0 +1,10 @@
+{
+  "actual_unique_donors": 2603,
+  "checkpoint_sha256": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+  "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+  "missing_training_donors": 0,
+  "nontraining_donors": 0,
+  "shards": 1,
+  "torch": "2.10.0+cu128",
+  "training_split_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+}

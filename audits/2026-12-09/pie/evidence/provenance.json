@@ -1,0 +1,689 @@
+{
+  "acquisition_command": "See README; python scripts/fetch.py STAGE and python scripts/text_subset.py STUDY. All ordinary files verified against immutable Hub LFS SHA-256 or Git blob SHA-1. Ranged token rows are pinned by revision, validated offsets, per-row SHA-256 and subset digest.",
+  "analysis_environment": {
+    "packages": {
+      "PyYAML": "6.0.4",
+      "ipython": "9.19.1",
+      "matplotlib": "3.11.2",
+      "nbformat": "5.11.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "pyarrow": "24.0.0",
+      "requests": "2.34.2",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "torch": "2.10.0+cu128"
+    },
+    "python": "3.12.3"
+  },
+  "checkpoint_training_manifest": "evidence/split_audit.json",
+  "experiment": "replogle_wdataset/k562, best_auprc; one fixed checkpoint for both studies",
+  "input_roles": {
+    "A": "K562 development outcomes; other contexts furnish only exact training rows. Unperturbed Replogle controls support basal features and queries.",
+    "B": "Independent Orion experiment. Before the release gate only identifiers, vocabulary and unperturbed controls entered the audit.",
+    "model": "Weights, embedded and adjacent config/statistics; author-provided native-axis row metrics are used for calibration and the separately labelled native-AP analysis.",
+    "source": "Unmodified public model inputs. STRING features form the prospective network proxy. NCBI text tokens are retrieved by byte offset, preserving official key/alias resolution.",
+    "split": "Canonical train/val and both held-out K562 lists, reconciled against exact checkpoint."
+  },
+  "inputs": [
+    {
+      "bytes": 295093449,
+      "cache_path": "$PIE_AUDIT_CACHE/A/de/K562.parquet",
+      "path": "de/K562.parquet",
+      "repo": "A",
+      "sha256": "36f0844469c08f66a859d57ac6d2b5927fd29d5adfe1f221260e0ab24029886c",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/de/K562.parquet",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 106400,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/ctrl_means.npy",
+      "path": "preprocessed/ctrl_means.npy",
+      "repo": "A",
+      "sha256": "357c029fb64ee5d96da2fb199e2ad5336b7f869543a50cdd070dfb653b5e94be",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/ctrl_means.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 21964,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/ctx_ids.npy",
+      "path": "preprocessed/ctx_ids.npy",
+      "repo": "A",
+      "sha256": "dd47654a7a31a9acf71da568fc66a037e41b413ed4bea309c5db724005090504",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/ctx_ids.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 145034840,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/delta_p.npy",
+      "path": "preprocessed/delta_p.npy",
+      "repo": "A",
+      "sha256": "fd00d4b856c696b2267f54d3559bbe5871ffb6c877682af80752cbc25e5e925a",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/delta_p.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 145034840,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/fdr.npy",
+      "path": "preprocessed/fdr.npy",
+      "repo": "A",
+      "sha256": "c492c671295894dd33e26aaa2f2bf22cf97246d4c9bf412285a56c2da978c6c8",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/fdr.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 145034840,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/fold_changes.npy",
+      "path": "preprocessed/fold_changes.npy",
+      "repo": "A",
+      "sha256": "820f82225c3a4fdad11d8912dc974a6f3f2e16ae4bb89891d710293845dfa749",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/fold_changes.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 290069552,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/lfc_true.npy",
+      "path": "preprocessed/lfc_true.npy",
+      "repo": "A",
+      "sha256": "b8d66de5fef2a531d133282264f80cbb958a6e1157fd9c0c7e8a892e355bd66e",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/lfc_true.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 162999,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/meta.json",
+      "path": "preprocessed/meta.json",
+      "repo": "A",
+      "sha256": "188bddb7df9682fa73a6621e2c8e58b7595a5409cf1ad82ed36185425633cb97",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 21964,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/pert_ids.npy",
+      "path": "preprocessed/pert_ids.npy",
+      "repo": "A",
+      "sha256": "1eabe1b47d63abfac389f92bfa339623b46ba257a807756832e5c1af40a81a7a",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/pert_ids.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 36258806,
+      "cache_path": "$PIE_AUDIT_CACHE/A/preprocessed/tested.npy",
+      "path": "preprocessed/tested.npy",
+      "repo": "A",
+      "sha256": "3f4f00fe1dcd17e78c68ce79c5999ca97c5cc3db1668994b7a7f4c131a025eaa",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/preprocessed/tested.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 177584,
+      "cache_path": "$PIE_AUDIT_CACHE/B/preprocessed/ctrl_means.npy",
+      "path": "preprocessed/ctrl_means.npy",
+      "repo": "B",
+      "sha256": "08aa13a9cbbd2012936123914c948b662c263d5a7844fe4c41d0c8d3f37c77b3",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/preprocessed/ctrl_means.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 53264,
+      "cache_path": "$PIE_AUDIT_CACHE/B/preprocessed/ctx_ids.npy",
+      "path": "preprocessed/ctx_ids.npy",
+      "repo": "B",
+      "sha256": "90ad5397492619cac657be7a916de3c95c0b51628c3e5d91cbbd281280a2f88a",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/preprocessed/ctx_ids.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 1178662880,
+      "cache_path": "$PIE_AUDIT_CACHE/B/preprocessed/fdr.npy",
+      "path": "preprocessed/fdr.npy",
+      "repo": "B",
+      "retrieval": "complete file via bounded HTTP ranges",
+      "sha256": "2219a0575405d8238eab02d9a7acc78b0d7573041e0cd7f858253fc60376d9de",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/preprocessed/fdr.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 2357325632,
+      "cache_path": "$PIE_AUDIT_CACHE/B/preprocessed/lfc_true.npy",
+      "path": "preprocessed/lfc_true.npy",
+      "repo": "B",
+      "retrieval": "complete file via bounded HTTP ranges",
+      "sha256": "078cb346a4e3a025edc3d4ca1e9ba6c8717ee7b54d73941591838b4d21b64ec8",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/preprocessed/lfc_true.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 473417,
+      "cache_path": "$PIE_AUDIT_CACHE/B/preprocessed/meta.json",
+      "path": "preprocessed/meta.json",
+      "repo": "B",
+      "sha256": "16b83a176823c2e87b5ccdfb6fd2cc8283e60f860e1797acdc9d01e6aa77398c",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/preprocessed/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 53264,
+      "cache_path": "$PIE_AUDIT_CACHE/B/preprocessed/pert_ids.npy",
+      "path": "preprocessed/pert_ids.npy",
+      "repo": "B",
+      "sha256": "c6b28cf5551da18d25f83225c55037c08d586a2856aacf37b5a68c50a8246ee6",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/preprocessed/pert_ids.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 294665816,
+      "cache_path": "$PIE_AUDIT_CACHE/B/preprocessed/tested.npy",
+      "path": "preprocessed/tested.npy",
+      "repo": "B",
+      "retrieval": "complete file via bounded HTTP ranges",
+      "sha256": "fcb837692e06e1e712c6b3d6cc3602497e2fdc1211598ce73fcafa0eedd79e57",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb/preprocessed/tested.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 949595187,
+      "cache_path": "$PIE_AUDIT_CACHE/model/k562/best_auprc.ckpt",
+      "path": "k562/best_auprc.ckpt",
+      "repo": "model",
+      "sha256": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+      "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/best_auprc.ckpt",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 2335,
+      "cache_path": "$PIE_AUDIT_CACHE/model/k562/config.yaml",
+      "path": "k562/config.yaml",
+      "repo": "model",
+      "sha256": "bd8eab2dafaf2eb9a4daac3788ade8de96286506658e8ef5f1df6ef3e133243e",
+      "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/config.yaml",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 754,
+      "cache_path": "$PIE_AUDIT_CACHE/model/k562/data_stats.json",
+      "path": "k562/data_stats.json",
+      "repo": "model",
+      "sha256": "76225c44a60c6ab1d4d887385ba2175cd39aed289101e62b4d46a589798a10c9",
+      "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/data_stats.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 85956,
+      "cache_path": "$PIE_AUDIT_CACHE/model/k562/eval/unseen_ctx/granular_best_auprc.csv",
+      "path": "k562/eval/unseen_ctx/granular_best_auprc.csv",
+      "repo": "model",
+      "sha256": "cfdf863f1baa30a1a6751bf2b60ee9b6bb63c20c45483b664f086e84989d42f2",
+      "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/eval/unseen_ctx/granular_best_auprc.csv",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 42180,
+      "cache_path": "$PIE_AUDIT_CACHE/model/k562/eval/unseen_ctx_pert/granular_best_auprc.csv",
+      "path": "k562/eval/unseen_ctx_pert/granular_best_auprc.csv",
+      "repo": "model",
+      "sha256": "12fc7a9893537cfef400175d7e2fd3153bab4003af87fb8cfaf42b7875203e56",
+      "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/eval/unseen_ctx_pert/granular_best_auprc.csv",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 1081472,
+      "cache_path": "$PIE_AUDIT_CACHE/source/context_text/embeddings.npy",
+      "path": "context_text/embeddings.npy",
+      "repo": "source",
+      "sha256": "2cbe3ccf7cbc583374e34c4f589af7185d75f17ff97e0ded4a0281af4b1a90b6",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/context_text/embeddings.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 1905,
+      "cache_path": "$PIE_AUDIT_CACHE/source/context_text/meta.json",
+      "path": "context_text/meta.json",
+      "repo": "source",
+      "sha256": "73fc6afd728697e38d854dea3158deed75785598425351295afaee4c888cce31",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/context_text/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 87455768,
+      "cache_path": "$PIE_AUDIT_CACHE/source/depmap_gene_effect/embeddings.npy",
+      "path": "depmap_gene_effect/embeddings.npy",
+      "repo": "source",
+      "sha256": "d2bd753f7228343853165bae9ba32909292b049ec0e28e7ff408bc339c16d1dd",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/depmap_gene_effect/embeddings.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 231632,
+      "cache_path": "$PIE_AUDIT_CACHE/source/depmap_gene_effect/meta.json",
+      "path": "depmap_gene_effect/meta.json",
+      "repo": "source",
+      "sha256": "3e807a78454641bbdfe43ad2c1053d6a4f11643ea397cae60a42e3e739d6612e",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/depmap_gene_effect/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 98319488,
+      "cache_path": "$PIE_AUDIT_CACHE/source/esm2/embeddings.npy",
+      "path": "esm2/embeddings.npy",
+      "repo": "source",
+      "sha256": "427b867ccfddf2050686815b97063e2ceeb4044bc48c67b6baa8d3778f0bebcd",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/esm2/embeddings.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 220332,
+      "cache_path": "$PIE_AUDIT_CACHE/source/esm2/meta.json",
+      "path": "esm2/meta.json",
+      "repo": "source",
+      "sha256": "6f8d9b56215c628a60d0f05ae635a65a6d6567a138f49c2c94863aa136f3d25c",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/esm2/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 389333120,
+      "cache_path": "$PIE_AUDIT_CACHE/source/gene_text/embeddings.npy",
+      "path": "gene_text/embeddings.npy",
+      "repo": "source",
+      "sha256": "7ae69de3086f65a145ea571d4c34ad9fc52d9c60cd72b6fc02d3b213428c6cf7",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/gene_text/embeddings.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 433168,
+      "cache_path": "$PIE_AUDIT_CACHE/source/gene_text/meta.json",
+      "path": "gene_text/meta.json",
+      "repo": "source",
+      "sha256": "edb1fa415cbc02c9d27101991407ac8a63b74f38f377a76c19a28b7ebddafcc1",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/gene_text/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 244942,
+      "cache_path": "$PIE_AUDIT_CACHE/source/ncbi_text/meta.json",
+      "path": "ncbi_text/meta.json",
+      "repo": "source",
+      "sha256": "48c77a819abc4a3fecabecc95cb565647ee163b028cb70e6be3ef52d720a7daa",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/ncbi_text/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 164928,
+      "cache_path": "$PIE_AUDIT_CACHE/source/ncbi_text/offsets.npy",
+      "path": "ncbi_text/offsets.npy",
+      "repo": "source",
+      "sha256": "c511cf53123525f1575534c4f585ae9bd120051bced71dc2f73c05b07ab9b291",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/ncbi_text/offsets.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 152875136,
+      "cache_path": "$PIE_AUDIT_CACHE/source/perturbation_text/embeddings.npy",
+      "path": "perturbation_text/embeddings.npy",
+      "repo": "source",
+      "sha256": "b0e41a8c4c6e3da50bd8767ddfd12005e9076cc3682d2d853589f09d56886889",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/perturbation_text/embeddings.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 160288,
+      "cache_path": "$PIE_AUDIT_CACHE/source/perturbation_text/meta.json",
+      "path": "perturbation_text/meta.json",
+      "repo": "source",
+      "sha256": "7ad8611e90a13d523a93bdf777a4975362d738da10e8d5989822ed6bdb71dee7",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/perturbation_text/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 20171904,
+      "cache_path": "$PIE_AUDIT_CACHE/source/string_space/embeddings.npy",
+      "path": "string_space/embeddings.npy",
+      "repo": "source",
+      "sha256": "7821a545053825eb4e62e9597d542c0cbbdf24c8e8648e2ba8ccb38da825e83a",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/string_space/embeddings.npy",
+      "verified_against": "HF LFS SHA-256"
+    },
+    {
+      "bytes": 229020,
+      "cache_path": "$PIE_AUDIT_CACHE/source/string_space/meta.json",
+      "path": "string_space/meta.json",
+      "repo": "source",
+      "sha256": "57a3627433d4414af4503113dc29290d467b588fc47fe385657ba812ed736642",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_sources/resolve/cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7/string_space/meta.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 11622,
+      "cache_path": "$PIE_AUDIT_CACHE/split/replogle_wdataset/unseen_ctx/k562/test.json",
+      "path": "replogle_wdataset/unseen_ctx/k562/test.json",
+      "repo": "split",
+      "sha256": "e5aedaeb92860b7d3082c82470218f5b8787f524eebfd2987e301e4da96ed850",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562/test.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 34228,
+      "cache_path": "$PIE_AUDIT_CACHE/split/replogle_wdataset/unseen_ctx/k562/train.json",
+      "path": "replogle_wdataset/unseen_ctx/k562/train.json",
+      "repo": "split",
+      "sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562/train.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 3881,
+      "cache_path": "$PIE_AUDIT_CACHE/split/replogle_wdataset/unseen_ctx/k562/val.json",
+      "path": "replogle_wdataset/unseen_ctx/k562/val.json",
+      "repo": "split",
+      "sha256": "bde657c9750f0d4ac1fa4826510147834fbc2161f6cfbd11f59c97479d90621a",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562/val.json",
+      "verified_against": "Git blob SHA-1"
+    },
+    {
+      "bytes": 5673,
+      "cache_path": "$PIE_AUDIT_CACHE/split/replogle_wdataset/unseen_ctx_pert/k562/test.json",
+      "path": "replogle_wdataset/unseen_ctx_pert/k562/test.json",
+      "repo": "split",
+      "sha256": "2d155bdec7d7577ce85e0241b15275752e5504f2f52cc6e074f27b80e4801d8c",
+      "url": "https://huggingface.co/datasets/arcinstitute/PIE_splits/resolve/396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx_pert/k562/test.json",
+      "verified_against": "Git blob SHA-1"
+    }
+  ],
+  "measurement_lineage": [
+    "https://doi.org/10.1016/j.cell.2022.05.013",
+    "https://doi.org/10.25452/figshare.plus.20029387.v1",
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667",
+    "https://doi.org/10.1101/2025.06.11.659105",
+    "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion"
+  ],
+  "model_acceptable_use": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/MODEL_ACCEPTABLE_USE_POLICY.md",
+  "model_code": "https://github.com/ArcInstitute/pie/tree/e6eae9f78a05961edd6e090183e3bccb15950e8c",
+  "model_landing_page": "https://arcinstitute.org/tools/pie",
+  "model_license": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/MODEL_LICENSE.md",
+  "model_paper": "https://doi.org/10.64898/2026.10.02.756297",
+  "prediction_batches": [
+    {
+      "artifact": "0-16.npz",
+      "batch_size": 8,
+      "bytes": 474224,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/calibration/0-16.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 7.66,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6642,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 16,
+      "sha256": "a72de96fe164fb86f7f8b6e4d9c8ecd0d68cf743356747e8eb05c581ff3fe3ca",
+      "stage": "calibration",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "0-192.npz",
+      "batch_size": 8,
+      "bytes": 5208390,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/A/0-192.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 15.02,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "03445b755565b3366322904014ce3e05c6952de07cc9a49739e3f2d55ae157b3",
+      "stage": "A",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "192-384.npz",
+      "batch_size": 8,
+      "bytes": 5318929,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/A/192-384.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 14.06,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "fb650e85bd6147e000a1013948d58b3730fc6e0e2bfc784216d1c424e9e79a3d",
+      "stage": "A",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "384-576.npz",
+      "batch_size": 8,
+      "bytes": 5242013,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/A/384-576.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 13.79,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "023b072520d1e23a86883a2093b1b7bcdbd0add7e804693d06d8eab9259419b1",
+      "stage": "A",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "576-768.npz",
+      "batch_size": 8,
+      "bytes": 5320749,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/A/576-768.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 14.15,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "a9a4f59083a2109e79c7990ba9bc636a044fdffd53f5c1565f3303e340e55cac",
+      "stage": "A",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "768-960.npz",
+      "batch_size": 8,
+      "bytes": 5268912,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/A/768-960.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 13.98,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "7150ac59c2ea3a1d7a4620d2c5f3d8d18b9483e25ae4dee656cd9dcd4ca61661",
+      "stage": "A",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "960-998.npz",
+      "batch_size": 8,
+      "bytes": 1069818,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/A/960-998.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 4.78,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 38,
+      "sha256": "ed8819618f9c7c109d52a36bd4c65c08d80232bc1454be201f6329f20da0781a",
+      "stage": "A",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "0-192.npz",
+      "batch_size": 8,
+      "bytes": 4981115,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/B/0-192.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 14.06,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "0f37c20c98fbd155e7df140deb0a29864b9f39d503129a5e5781d2cb8baa8548",
+      "stage": "B",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "1152-1332.npz",
+      "batch_size": 8,
+      "bytes": 4658648,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/B/1152-1332.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 13.54,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 180,
+      "sha256": "c2a43c6b0e6a5c177eeda46c1801c715131595e1d6430cb088ae3e6376156094",
+      "stage": "B",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "192-384.npz",
+      "batch_size": 8,
+      "bytes": 5044132,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/B/192-384.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 14.3,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "fcba6ac6898d32b64447805c776091e7e566bb8b46ff78f02403246501af5fc9",
+      "stage": "B",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "384-576.npz",
+      "batch_size": 8,
+      "bytes": 4952731,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/B/384-576.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 13.89,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "7bda03ca5cd15336239d165ef53cde155c2d91e626e8c82ef65a62f6d60c8fcd",
+      "stage": "B",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "576-768.npz",
+      "batch_size": 8,
+      "bytes": 5010536,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/B/576-768.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 14.25,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "a6e1a66c7d9e83376e1ea7bc6b062a00c6f924b6fb35c443de61188000c5d8ab",
+      "stage": "B",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "768-960.npz",
+      "batch_size": 8,
+      "bytes": 5056112,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/B/768-960.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 14.22,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "01220ceb30961cc61e157deeccf105af7924d1167f644cdf12714e463e8a91ed",
+      "stage": "B",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    {
+      "artifact": "960-1152.npz",
+      "batch_size": 8,
+      "bytes": 4953852,
+      "cache_path": "$PIE_AUDIT_PREDICTIONS/B/960-1152.npz",
+      "cuda": "12.8",
+      "device": "cuda",
+      "elapsed_seconds": 14.08,
+      "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+      "genes": 6498,
+      "gpu": "NVIDIA GB10",
+      "role": "Fresh unmodified PIE model predictions",
+      "rows": 192,
+      "sha256": "af1597f201a23b91a3929239d8c402e9dd46d7c746a2c7170e1c346efedc72b2",
+      "stage": "B",
+      "torch": "2.10.0+cu128",
+      "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    }
+  ],
+  "prediction_source": "Fresh inference for the calibrated, common-axis analysis. Control-only query dirs, original model and readout, no fitting. Raw prediction caches are local. Four fixed witness coordinates/profile and all profile scores are included.",
+  "release_repositories": {
+    "A": {
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential",
+      "revision": "20c9faef76fc96fdc809871340bd93499413dfe7"
+    },
+    "B": {
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion",
+      "revision": "0950c8aa5ce5b33dc9d6f0c5eade3ae445ca0ffb"
+    },
+    "model": {
+      "repository": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset",
+      "revision": "055c7a2cabdaff5659121c64fa2b609c231fc5be"
+    },
+    "source": {
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_sources",
+      "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7"
+    },
+    "split": {
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_splits",
+      "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50"
+    }
+  },
+  "reproducibility_limits": [
+    "Raw original cell barcodes were not reprocessed. Released fixed pseudobulk measurements and published experimental lineage bind the analysis.",
+    "Public compendium and upstream assay licenses are distinct. No raw third-party matrices, KB vectors or weights are redistributed.",
+    "Floating-point details differ between PyTorch builds. Native-author calibration and recorded prediction-file hashes document the measured run.",
+    "The controller owns external hosting. Bundle-relative paths identify the per-profile score files pending any public URL."
+  ],
+  "semantic_roles": "The readout unit is a measured gene inside a context\u2013perturbation profile. Perturbation identity is the cluster. Official fold assignments, control expression, network embeddings and training-only response profiles determine the axes. No cell is treated as an independent accuracy replicate."
+}

@@ -1,0 +1,9 @@
+{
+  "above_tolerance": 0,
+  "basis": "The official training dataset serves linear fold_changes and tested. All historical labels used by the audit can be compared with their log2 transform. The metric below covers every tested readout in every actual training row.",
+  "finite_mask_disagreements": 0,
+  "max_abs_log2_difference": 8.597268096257894e-08,
+  "numerical_tolerance": 1e-05,
+  "tested_train_labels_compared": 17289126,
+  "training_profiles": 2603
+}

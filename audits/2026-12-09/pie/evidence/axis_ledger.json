@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "A_disposition": "discovery-supported",
+      "A_failed_checks": [],
+      "A_identities": 508,
+      "A_profiles": 508,
+      "A_result": "0.226 [0.199, 0.253]",
+      "B_disposition": "inadequate panel",
+      "B_failed_checks": [
+        "pre_score_panel"
+      ],
+      "B_identities": 260,
+      "B_profiles": 289,
+      "B_result": "0.123 [0.088, 0.159]",
+      "axis": "agreement",
+      "development": "Replogle K562",
+      "formula": "Mean pairwise rank correlation across the same identity\u2019s available training contexts",
+      "next_action": "The metadata-only repair was executed. Inspect the retained combined and per-context records. A new independent assay with adequately populated levels would be required to extend the scope.",
+      "qualified_for_replication": false,
+      "replication": "X-Atlas/Orion",
+      "status": "Inadequate replication panel",
+      "view": "full"
+    },
+    {
+      "A_disposition": "discovery-supported",
+      "A_failed_checks": [],
+      "A_identities": 508,
+      "A_profiles": 508,
+      "A_result": "0.226 [0.199, 0.253]",
+      "B_disposition": "replication passed",
+      "B_failed_checks": [],
+      "B_identities": 254,
+      "B_profiles": 254,
+      "B_result": "0.165 [0.128, 0.204]",
+      "axis": "agreement",
+      "development": "Replogle K562",
+      "formula": "Mean pairwise rank correlation across the same identity\u2019s available training contexts",
+      "next_action": "Source, exposure and numerical closure checks passed. Retain the two primary contexts and the frozen between-identity comparison in the reviewed finding.",
+      "qualified_for_replication": true,
+      "replication": "X-Atlas/Orion",
+      "status": "Replicated on the selected panel",
+      "view": "hct116"
+    },
+    {
+      "A_disposition": "discovery-supported",
+      "A_failed_checks": [],
+      "A_identities": 508,
+      "A_profiles": 508,
+      "A_result": "0.226 [0.199, 0.253]",
+      "B_disposition": "inadequate panel",
+      "B_failed_checks": [
+        "ordered_means",
+        "pre_score_panel"
+      ],
+      "B_identities": 35,
+      "B_profiles": 35,
+      "B_result": "0.076 [0.026, 0.125]",
+      "axis": "agreement",
+      "development": "Replogle K562",
+      "formula": "Mean pairwise rank correlation across the same identity\u2019s available training contexts",
+      "next_action": "The metadata-only repair was executed. Inspect the retained combined and per-context records. A new independent assay with adequately populated levels would be required to extend the scope.",
+      "qualified_for_replication": false,
+      "replication": "X-Atlas/Orion",
+      "status": "Inadequate replication panel",
+      "view": "hek293t"
+    },
+    {
+      "A_disposition": "discovery-supported",
+      "A_failed_checks": [],
+      "A_identities": 335,
+      "A_profiles": 335,
+      "A_result": "0.134 [0.097, 0.171]",
+      "B_disposition": "specified effect ruled out",
+      "B_failed_checks": [
+        "assay_adjustment",
+        "context_direction",
+        "effect",
+        "interval_positive",
+        "ordered_means",
+        "stability_halves"
+      ],
+      "B_identities": 600,
+      "B_profiles": 800,
+      "B_result": "0.001 [-0.008, 0.011]",
+      "axis": "network",
+      "development": "Replogle K562",
+      "formula": "Maximum STRING cosine to an actual training identity for identities unseen in training",
+      "next_action": "Preserve this attempt and its failed criteria. The registered plan precludes shopping for another replication of the same claim.",
+      "qualified_for_replication": true,
+      "replication": "X-Atlas/Orion",
+      "status": "Meaningful effect ruled out in replication",
+      "view": "full"
+    },
+    {
+      "A_disposition": "specified effect ruled out",
+      "A_failed_checks": [
+        "assay_adjustment",
+        "effect",
+        "interval_positive",
+        "ordered_means",
+        "stability_halves"
+      ],
+      "A_identities": 636,
+      "A_profiles": 636,
+      "A_result": "0.003 [-0.030, 0.038]",
+      "B_disposition": "exploratory",
+      "B_failed_checks": [
+        "effect",
+        "interval_positive",
+        "ordered_means",
+        "stability_halves"
+      ],
+      "B_identities": 321,
+      "B_profiles": 359,
+      "B_result": "0.011 [-0.027, 0.047]",
+      "axis": "basal",
+      "development": "Replogle K562",
+      "formula": "One minus the smallest basal-rank difference from an actual same-identity training context",
+      "next_action": "The one-look rule excluded this axis from confirmation. Preserve the independent study\u2019s descriptive estimate. A revised question would need a new plan and unused data.",
+      "qualified_for_replication": false,
+      "replication": "X-Atlas/Orion",
+      "status": "Development effect ruled out",
+      "view": "full"
+    }
+  ],
+  "exposure": "evidence/exposure.md",
+  "full_curves": [
+    "results/curves_A.csv",
+    "results/curves_B.csv"
+  ],
+  "interval": "98.333% family-adjusted perturbation-cluster bootstrap",
+  "original_failed_panel": "evidence/panel_gates_initial.json",
+  "repair": "specs/panel_amendment.md",
+  "replication_freeze": "evidence/release_B.json"
+}

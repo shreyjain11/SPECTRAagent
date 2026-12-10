@@ -1,0 +1,110 @@
+{
+  "B_measurements": {
+    "fdr": {
+      "file_last_write_utc": "2026-12-10T01:21:33.644901+00:00",
+      "sha256": "2219a0575405d8238eab02d9a7acc78b0d7573041e0cd7f858253fc60376d9de"
+    },
+    "lfc_true": {
+      "file_last_write_utc": "2026-12-10T01:30:36.803648+00:00",
+      "sha256": "078cb346a4e3a025edc3d4ca1e9ba6c8717ee7b54d73941591838b4d21b64ec8"
+    },
+    "tested": {
+      "file_last_write_utc": "2026-12-10T01:12:08.463920+00:00",
+      "sha256": "fcb837692e06e1e712c6b3d6cc3602497e2fdc1211598ce73fcafa0eedd79e57"
+    }
+  },
+  "earliest_estimated_B_forward_pass_utc": "2026-12-10T01:07:49.269126+00:00",
+  "latest_A_prediction_receipt_utc": "2026-12-10T01:05:20.738266+00:00",
+  "pre_release_check": "Immediately before the first release, the controller asserted the Orion LFC array and predictions/B directory were absent. The scoring and fetch entry points required the release receipt.",
+  "raw_batches": {
+    "A": [
+      {
+        "approximate_inference_start_utc": "2026-12-10T00:45:58.359817+00:00",
+        "artifact": "0-192.npz",
+        "receipt_written_utc": "2026-12-10T00:46:13.379817+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T00:50:31.785298+00:00",
+        "artifact": "192-384.npz",
+        "receipt_written_utc": "2026-12-10T00:50:45.845298+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:04:26.104384+00:00",
+        "artifact": "384-576.npz",
+        "receipt_written_utc": "2026-12-10T01:04:39.894384+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:04:42.541719+00:00",
+        "artifact": "576-768.npz",
+        "receipt_written_utc": "2026-12-10T01:04:56.691719+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:04:59.295063+00:00",
+        "artifact": "768-960.npz",
+        "receipt_written_utc": "2026-12-10T01:05:13.275063+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:05:15.958266+00:00",
+        "artifact": "960-998.npz",
+        "receipt_written_utc": "2026-12-10T01:05:20.738266+00:00",
+        "rows": 38
+      }
+    ],
+    "B": [
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:07:49.269126+00:00",
+        "artifact": "0-192.npz",
+        "receipt_written_utc": "2026-12-10T01:08:03.329126+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:10:43.773319+00:00",
+        "artifact": "1152-1332.npz",
+        "receipt_written_utc": "2026-12-10T01:10:57.313319+00:00",
+        "rows": 180
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:08:08.206659+00:00",
+        "artifact": "192-384.npz",
+        "receipt_written_utc": "2026-12-10T01:08:22.506659+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:09:25.763716+00:00",
+        "artifact": "384-576.npz",
+        "receipt_written_utc": "2026-12-10T01:09:39.653716+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:09:44.821634+00:00",
+        "artifact": "576-768.npz",
+        "receipt_written_utc": "2026-12-10T01:09:59.071634+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:10:05.299594+00:00",
+        "artifact": "768-960.npz",
+        "receipt_written_utc": "2026-12-10T01:10:19.519594+00:00",
+        "rows": 192
+      },
+      {
+        "approximate_inference_start_utc": "2026-12-10T01:10:24.351949+00:00",
+        "artifact": "960-1152.npz",
+        "receipt_written_utc": "2026-12-10T01:10:38.431949+00:00",
+        "rows": 192
+      }
+    ]
+  },
+  "record_type": "time evidence for the original run",
+  "release_utc": "2026-12-10T01:06:53.771236+00:00",
+  "timing_scope": "Start times subtract logged inference duration from receipt modification times. The response file times record local writes during retrieval and do not independently prove absence of earlier viewing. The documented access history and pre-release assertions supply that evidence.",
+  "unsealed_axes": [
+    "agreement",
+    "network"
+  ]
+}

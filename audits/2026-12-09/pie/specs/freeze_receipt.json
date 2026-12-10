@@ -1,0 +1,38 @@
+{
+  "specs/design.md": {
+    "sha256": "c7a3523d25f48e1de8fd2ac1f1f1274859e54c90c3f4ca4723cf7d234bf06892",
+    "recorded_utc": "2026-12-09T23:38:08+00:00"
+  },
+  "specs/panel_amendment.md": {
+    "sha256": "042020d3326abae60d422964e082f66be632c8a941f8ba694c1aa6850f7c4c27",
+    "recorded_utc": "2026-12-09T23:41:42+00:00"
+  },
+  "specs/scoring_details.md": {
+    "sha256": "8db3aed673daea3325233de25c41cbbbf2475b2095fe9dc85856592bee1879f6",
+    "recorded_utc": "2026-12-09T23:47:08+00:00"
+  },
+  "evidence/panel_gates_initial.json": {
+    "sha256": "49235a490ab9e68e354439b59f45c8d4734113a6dbbff4021d19d2f6e077c432",
+    "recorded_utc": "2026-12-09T23:41:42+00:00"
+  },
+  "evidence/panel_gates.json": {
+    "sha256": "05536d2b7a6c8b41fb3e06b11357b40092ef777b4f88265b74b4fb3cbf78e0d5",
+    "recorded_utc": "2026-12-09T23:41:46+00:00"
+  },
+  "evidence/qualified_panels.json": {
+    "sha256": "13e8f68b2fbc5397fa17527dadd2770383bbeb93da3b92b6fa4a829de1706750",
+    "recorded_utc": "2026-12-09T23:43:53+00:00"
+  },
+  "evidence/prospective_panel.csv.gz": {
+    "sha256": "0ddb6be909fe879cbfc430f91fc0161fe592964f4a5c46922ad3bb201856da49",
+    "recorded_utc": "2026-12-09T23:41:46+00:00"
+  },
+  "evidence/panel_levels.csv.gz": {
+    "sha256": "e67b702d3e7ab173fcfce9693981304919347843277f74e8b063c5db0947c2f1",
+    "recorded_utc": "2026-12-09T23:43:53+00:00"
+  },
+  "evidence/split_audit.json": {
+    "sha256": "0ae71d3395da60e25c1bf210b0c98f9da5b09a6c136c4fa0b13a9d9eedc9f267",
+    "recorded_utc": "2026-12-09T23:45:33+00:00"
+  }
+}

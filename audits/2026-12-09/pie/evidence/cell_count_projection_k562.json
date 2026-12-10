@@ -1,0 +1,10 @@
+{
+  "columns": [
+    "target",
+    "target_ncells"
+  ],
+  "counts_sha256": "b58cbbd744eb91b816b187fa96d823acddcb5417f10a438c157caad7c2d8dae2",
+  "rows_with_count": 1314,
+  "source_sha256": "36f0844469c08f66a859d57ac6d2b5927fd29d5adfe1f221260e0ab24029886c",
+  "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/de/K562.parquet"
+}
