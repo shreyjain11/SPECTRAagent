@@ -1,0 +1,228 @@
+{
+  "checkpoint": "alphagenome.models.v2 ModelVersion.FOLD_1, distilled student, reference lookup. Cache producer client 2.0.0. Serving-weight digest unavailable.",
+  "checkpoint_revision_gap": "Served weights inaccessible. Evidence binds the named model version via the archived calls, packer, interval rules and independent assay metadata. No fresh inference.",
+  "command": "python scripts/b_cells.py metadata && python scripts/panel.py",
+  "eligible_sources": {
+    "background_linkage": "GSE194122-derived background used solely to restore anonymous row IDs in source order; no expression outcome used for distances, binning or baseline",
+    "external_baseline": "GTEx v8 Whole Blood donor-median TPM, one lookup per eligible Ensembl gene",
+    "reference_conditions": 21,
+    "training_response_rows_used_for_axis_or_baseline": 0
+  },
+  "hashes": {
+    "ag_regions.bed.gz": "13724966c9378c2fd024c62e6bb72b94850e12d96d23a419f60040ae50b98ba3",
+    "assemble.py": "9949cddcd1ca4f648618cafc43eb20b442371f3bfdbe2191a6e064e2151df968",
+    "cl.obo": "f6c5911182da822693ac55e5cc3ca240301ac93e9a0b2494e87909705c852941",
+    "client_folds.py": "66c024ee35243677e93a325413dd44227827eabcd31e425b1e40d48afcbfbac2",
+    "conditions_upstream.py": "e8142b744623bfae9af21a17dfde0a325d94589a15202761ef5a8ed930a3b197",
+    "faq.md": "d7652459496d1b055c5e15ccd3c1ee5223c14e7fbda1c730bcde25c69571e028",
+    "genes.pkl": "52135193fc604329f5c99d610de327e2302a7229feae186c8a99bcbfa5582b15",
+    "gtex.gct.gz": "ee7201ff2f280b0de5657d4b08e9a240362d9757efed7f7bd5dba35a5f8617b8",
+    "model_access.py": "341f426c1b556b3d8bc0919e9ad82a5e607ddd1e3e6536e73e9e7184ebd48517",
+    "pack.py": "d7921ebd565d7ec1a0ac2d0122fe18c6e3196afc3e34878d3b28d574bea08f52",
+    "pbref.gz": "b936117e2c8d96e1886b996ef386ca5e1cd27f80871e3cc472434a3e6724ffc8",
+    "predict_ref.py": "fed6b45a634fb58146bf14e5530382babea6ed874c661658ac649d5e14454cae",
+    "reference_conditions.tsv": "d5a58381fe52329e9868ef663e5b3609e6589185205ced908fca603a3abdf721",
+    "scores_rna.pkl": "75875705cfe0d4bca17d04d553d72def2cdaa0f4e5d33650271c155b120637a5",
+    "val_genes.tsv": "0ba43c94b63619f9daf432e458ee5531187d055188ad9c747218666430afd4f2"
+  },
+  "panels": {
+    "A": {
+      "all_training_flank_overlaps": 0,
+      "baseline_unmapped": 0,
+      "blocks": 82,
+      "chromosomes": 15,
+      "effective_blocks": 46.396273892081766,
+      "exclusions": {
+        "baseline_missing": 72,
+        "included": 2147,
+        "nonautosome": 81,
+        "training_flank": 82
+      },
+      "genes": 2147,
+      "independent_donors": null,
+      "levels": [
+        {
+          "band": 0,
+          "counts": {
+            "0": 20,
+            "1": 4,
+            "2": 27
+          },
+          "max": 2,
+          "mean": 1.1372549019607843,
+          "min": 0,
+          "pairs": 51,
+          "sources": 21,
+          "targets": 20
+        },
+        {
+          "band": 1,
+          "counts": {
+            "3": 30,
+            "4": 48
+          },
+          "max": 4,
+          "mean": 3.6153846153846154,
+          "min": 3,
+          "pairs": 78,
+          "sources": 20,
+          "targets": 20
+        },
+        {
+          "band": 2,
+          "counts": {
+            "5": 61,
+            "6": 50
+          },
+          "max": 6,
+          "mean": 5.45045045045045,
+          "min": 5,
+          "pairs": 111,
+          "sources": 21,
+          "targets": 20
+        },
+        {
+          "band": 3,
+          "counts": {
+            "10": 20,
+            "11": 4,
+            "7": 38,
+            "8": 62,
+            "9": 56
+          },
+          "max": 11,
+          "mean": 8.38888888888889,
+          "min": 7,
+          "pairs": 180,
+          "sources": 21,
+          "targets": 20
+        }
+      ],
+      "passed": true,
+      "source_conditions": 21,
+      "targets": 20
+    },
+    "B": {
+      "all_training_flank_overlaps": 0,
+      "baseline_unmapped": 0,
+      "blocks": 85,
+      "chromosomes": 15,
+      "effective_blocks": 54.97232232137804,
+      "exclusions": {
+        "absent_B_feature": 34,
+        "baseline_missing": 50,
+        "included": 2414,
+        "nonautosome": 2,
+        "outside_central_fold": 1,
+        "row_key": 2,
+        "training_flank": 168,
+        "within_1Mb_of_A": 41
+      },
+      "genes": 2414,
+      "independent_donors": 9,
+      "levels": [
+        {
+          "band": 0,
+          "counts": {
+            "0": 2,
+            "1": 6,
+            "2": 28
+          },
+          "max": 2,
+          "mean": 1.7222222222222223,
+          "min": 0,
+          "pairs": 36,
+          "sources": 17,
+          "targets": 20
+        },
+        {
+          "band": 1,
+          "counts": {
+            "3": 26,
+            "4": 43
+          },
+          "max": 4,
+          "mean": 3.6231884057971016,
+          "min": 3,
+          "pairs": 69,
+          "sources": 19,
+          "targets": 20
+        },
+        {
+          "band": 2,
+          "counts": {
+            "5": 43,
+            "6": 48
+          },
+          "max": 6,
+          "mean": 5.527472527472527,
+          "min": 5,
+          "pairs": 91,
+          "sources": 17,
+          "targets": 20
+        },
+        {
+          "band": 3,
+          "counts": {
+            "10": 34,
+            "11": 7,
+            "7": 56,
+            "8": 72,
+            "9": 55
+          },
+          "max": 11,
+          "mean": 8.392857142857142,
+          "min": 7,
+          "pairs": 224,
+          "sources": 21,
+          "targets": 20
+        }
+      ],
+      "passed": true,
+      "source_conditions": 21,
+      "targets": 20
+    }
+  },
+  "row_linkage": [
+    {
+      "cache_rows": 2382,
+      "fold": 3,
+      "linkage": {
+        "verified": 2382
+      },
+      "matching_modal_votes": 165,
+      "max_absolute_log2_error": 4.897606871168136e-07,
+      "scale": 14.51092351652783,
+      "template_rows": 2408
+    },
+    {
+      "cache_rows": 2712,
+      "fold": 4,
+      "linkage": {
+        "ambiguous": 2,
+        "verified": 2710
+      },
+      "matching_modal_votes": 163,
+      "max_absolute_log2_error": 4.794923889051006e-07,
+      "scale": 11.508238611209435,
+      "template_rows": 2920
+    }
+  ],
+  "source_checks": {
+    "API_namespace": true,
+    "packed_arrays": true,
+    "published_checkpoint_split": true,
+    "ref_arm": true,
+    "version_passing": true
+  },
+  "test_fold": 4,
+  "training_folds": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7
+  ],
+  "validation_fold": 3
+}

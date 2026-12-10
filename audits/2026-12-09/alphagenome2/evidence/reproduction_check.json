@@ -1,0 +1,114 @@
+{
+  "checked_utc": "2026-12-10T00:17:38.920964+00:00",
+  "protocol_and_finish": {
+    "protocol": {
+      "version": "2026-11-02.1",
+      "url": "https://spectra.yashaektefaie.com/protocol.md",
+      "sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+      "last_fetched_utc": "2026-12-10T00:16:06.859101+00:00"
+    },
+    "finish": {
+      "version": "2026-10-29.1",
+      "url": "https://spectra.yashaektefaie.com/finish.md",
+      "sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+      "last_fetched_utc": "2026-12-10T00:18:53.446306+00:00"
+    }
+  },
+  "full_reconstruction": {
+    "command": "python scripts/reproduce.py full",
+    "exit_code": 0,
+    "starting_state": "Fresh result, panel and figure directories. Supplied frozen specifications, original input hashes and the archived public source cache. Rebuilt donor pseudobulks and variant measurements.",
+    "original_source_reads": "Published H5AD raw/X and reference score matrices; nominal eQTL BGZF ranges cached from the original indexed transfer.",
+    "earlier_isolated_replay": "All 19 numerical files and four figures also matched on a separate full replay.",
+    "completed_by_utc": "2026-12-10T00:14:43.181323+00:00",
+    "rebuilt_and_byte_identical": {
+      "results": [
+        "expression_A.json",
+        "expression_A_curve.tsv",
+        "expression_A_deletions.tsv",
+        "expression_A_integer_distances.tsv",
+        "expression_A_pair_scores.tsv.gz",
+        "expression_A_permutation.tsv.gz",
+        "expression_B.json",
+        "expression_B_curve.tsv",
+        "expression_B_deletions.tsv",
+        "expression_B_integer_distances.tsv",
+        "expression_B_pair_scores.tsv.gz",
+        "expression_B_permutation.tsv.gz",
+        "independent_recalculation.json",
+        "variant_cluster_totals.tsv",
+        "variant_contrasts.tsv",
+        "variant_curve.tsv",
+        "variant_overall.tsv",
+        "variant_pair_scores.tsv.gz",
+        "variant_summary.json"
+      ],
+      "figures": [
+        "expression_accuracy.png",
+        "expression_accuracy.svg",
+        "variant_direction.png",
+        "variant_direction.svg"
+      ],
+      "evidence": [
+        "b_cell_support.tsv",
+        "b_extraction.json",
+        "b_metadata.json",
+        "expression_gene_panel.tsv.gz",
+        "expression_pairs.tsv",
+        "review_diagnostics.json",
+        "source_recheck.json",
+        "split_audit.json",
+        "variant_gate.json",
+        "variant_panel.tsv.gz",
+        "variant_range_checks.json",
+        "variant_ranges.json",
+        "variant_reference_tracks.tsv",
+        "variant_sources.json"
+      ]
+    }
+  },
+  "compact_reconstruction": {
+    "command": "python scripts/reproduce.py compact && python scripts/execute_notebooks.py",
+    "exit_code": 0,
+    "starting_state": "Source cache initially empty; compact bundle included all compact scores, deletions and plot data.",
+    "results": "Both independent statistical recalculations and all four saved figures match. Both notebooks execute.",
+    "completed_by_utc": "2026-12-10T00:16:01.921777+00:00"
+  },
+  "notebook_validation": [
+    {
+      "notebook": "01_expression.ipynb",
+      "mode": "source cache",
+      "executed_code_cells": 5,
+      "table_outputs": 4,
+      "embedded_pngs": 1,
+      "embedded_png_matches_website": true
+    },
+    {
+      "notebook": "01_expression.ipynb",
+      "mode": "empty source cache",
+      "executed_code_cells": 5,
+      "table_outputs": 4,
+      "embedded_pngs": 1,
+      "embedded_png_matches_website": true
+    },
+    {
+      "notebook": "02_variants.ipynb",
+      "mode": "source cache",
+      "executed_code_cells": 5,
+      "table_outputs": 3,
+      "embedded_pngs": 1,
+      "embedded_png_matches_website": true
+    },
+    {
+      "notebook": "02_variants.ipynb",
+      "mode": "empty source cache",
+      "executed_code_cells": 5,
+      "table_outputs": 3,
+      "embedded_pngs": 1,
+      "embedded_png_matches_website": true
+    }
+  ],
+  "original_exposure_file_hashes_verified": 10,
+  "svg_and_png_dimensions": "9 by 4.75 inches in SVG; 1350 by 712 pixels in PNG",
+  "compute": "CPU, no new model inference"
+}

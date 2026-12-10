@@ -1,0 +1,266 @@
+{
+  "GSE194122.txt": {
+    "bytes": 4120,
+    "cache": "GSE194122.txt",
+    "role": "code_or_source_metadata",
+    "sha256": "807c06f2e721f61388cc3f6d585b769c89be0892153b9f1b80b316b42973c847",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194122&targ=self&form=text&view=brief",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "GSE308956.txt": {
+    "bytes": 3903,
+    "cache": "GSE308956.txt",
+    "role": "code_or_source_metadata",
+    "sha256": "c807fe94a81f83360b77293462928b92ec6c904bcb98682dbc7305a32cb0035c",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308956&targ=self&form=text&view=brief",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "ag2.pdf": {
+    "bytes": 21607899,
+    "cache": "ag2.pdf",
+    "role": "model_and_authors_results",
+    "sha256": "bf9a560ce501f252a397df40d1ebb28879a026ffc4b150aa7478bbafaede10e9",
+    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+    "use": "Gayoso et al. bioRxiv preprint, release November 2026, authoritative methods and model configurations"
+  },
+  "ag_regions.bed.gz": {
+    "bytes": 578904,
+    "cache": "ag_regions.bed.gz",
+    "role": "checkpoint_split",
+    "sha256": "13724966c9378c2fd024c62e6bb72b94850e12d96d23a419f60040ae50b98ba3",
+    "url": "https://raw.githubusercontent.com/calico/borzoi/5c9358222b5026abb733ed5fb84f3f6c77239b37/data/sequences_human.bed.gz",
+    "use": "GRCh38 training interval manifest pinned by released client and paper"
+  },
+  "assemble.py": {
+    "bytes": 11451,
+    "cache": "assemble.py",
+    "role": "code_or_source_metadata",
+    "sha256": "9949cddcd1ca4f648618cafc43eb20b442371f3bfdbe2191a6e064e2151df968",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/compare_ag2.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "attrs32.gz": {
+    "bytes": 5436459,
+    "cache": "attrs32.gz",
+    "role": "row_identity",
+    "sha256": "e0e5dddf2c2958449809cb5a44b1252d5aa7c5b0314a0cdef8af2939bf5d7a7e",
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/wgEncodeGencodeAttrsV32.txt.gz",
+    "use": "UCSC GENCODE v32 official table, gene IDs and measurement-era names"
+  },
+  "bmmc_samples.txt": {
+    "bytes": 109959,
+    "cache": "bmmc_samples.txt",
+    "role": "code_or_source_metadata",
+    "sha256": "cccb472efa50db3b4a894773f1f4c1016e121138bef06102f59b57577517e947",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194122&targ=gsm&form=text&view=brief",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "cl.obo": {
+    "bytes": 19846560,
+    "cache": "cl.obo",
+    "role": "prospective_feature",
+    "sha256": "f6c5911182da822693ac55e5cc3ca240301ac93e9a0b2494e87909705c852941",
+    "url": "https://raw.githubusercontent.com/obophenotype/cell-ontology/4c1a0bbd79dd148c85dbaf261c22f2a53be0d6fb/cl.obo",
+    "use": "Cell Ontology is_a edges with both endpoints in CL"
+  },
+  "client2.whl": {
+    "bytes": 358130,
+    "cache": "client2.whl",
+    "role": "code_or_source_metadata",
+    "sha256": "b76e97d69a806f19400e1d404345b180994e5c4d0ab9690c03380805fd65ee4d",
+    "url": "https://files.pythonhosted.org/packages/b3/b8/5bd5ac7f79dfc71f3f99597ed8225d7e64a6ff44b3c8c1c0e06a712388e2/alphagenome-2.0.0-py3-none-any.whl",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "client_folds.py": {
+    "bytes": 3445,
+    "cache": "client_folds.py",
+    "role": "code_or_source_metadata",
+    "sha256": "66c024ee35243677e93a325413dd44227827eabcd31e425b1e40d48afcbfbac2",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphagenome/7ab2cb17cf3af6b1db7fe690ca233bb5461808a7/src/alphagenome/data/fold_intervals.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "client_v2.py": {
+    "bytes": 48061,
+    "cache": "client_v2.py",
+    "role": "code_or_source_metadata",
+    "sha256": "a4a4f8995afc2539d7f6f0a6d6156febd451f98b3a4ee9724ea28551049b3473",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphagenome/7ab2cb17cf3af6b1db7fe690ca233bb5461808a7/src/alphagenome/models/v2/dna_client.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "conditions_upstream.py": {
+    "bytes": 3082,
+    "cache": "conditions_upstream.py",
+    "role": "code_or_source_metadata",
+    "sha256": "e8142b744623bfae9af21a17dfde0a325d94589a15202761ef5a8ed930a3b197",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/ag2_conditions.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "eqtl_catalogue.tsv": {
+    "bytes": 124058,
+    "cache": "eqtl_catalogue.tsv",
+    "role": "measurement_metadata",
+    "sha256": "61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890",
+    "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/cbbe51885ad00b7d3f77f3da480c2e6493c47d1b/data_tables/dataset_metadata_r8.tsv",
+    "use": "eQTL Catalogue r8 sample and study map"
+  },
+  "faq.md": {
+    "bytes": 13439,
+    "cache": "faq.md",
+    "role": "code_or_source_metadata",
+    "sha256": "d7652459496d1b055c5e15ccd3c1ee5223c14e7fbda1c730bcde25c69571e028",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphagenome/7ab2cb17cf3af6b1db7fe690ca233bb5461808a7/docs/source/faqs.md",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "femur.h5ad": {
+    "bytes": 3054425328,
+    "cache": "femur.h5ad",
+    "role": "independent_outcomes",
+    "sha256": "668d81bc464fd2ba7a491efb839ed3e66719fb38ca485ad78deca2fefbff1c7f",
+    "url": "https://datasets.cellxgene.cziscience.com/a43d1b30-44d6-403d-b0fb-e5502d3f47cd.h5ad",
+    "use": "Version-pinned CELLxGENE GSE308956 processed raw counts; normal primary femoral head cells only"
+  },
+  "femur_samples.txt": {
+    "bytes": 117194,
+    "cache": "femur_samples.txt",
+    "role": "code_or_source_metadata",
+    "sha256": "3a769204f05a506541b8193e489f238828e095349d31e5898e69a93e8630ad01",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308956&targ=gsm&form=text&view=brief",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "gencode.feather": {
+    "bytes": 333040258,
+    "cache": "gencode.feather",
+    "role": "external_annotation",
+    "sha256": "7b10f643d96e1142ef058d9c08487f4360552cea29c8339f195a5a96489dbb4c",
+    "url": "https://storage.googleapis.com/alphagenome/reference/gencode/hg38/gencode.v46.annotation.gtf.gz.feather",
+    "use": "Official v46 gene bodies and IDs; zero-based half-open coordinates"
+  },
+  "genes.pkl": {
+    "bytes": 3332746,
+    "cache": "genes.pkl",
+    "role": "row_identity",
+    "sha256": "52135193fc604329f5c99d610de327e2302a7229feae186c8a99bcbfa5582b15",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/scooby_bench/sets/genes.pkl",
+    "use": "Published fold3 ordered candidate gene records"
+  },
+  "gtex.gct.gz": {
+    "bytes": 6952331,
+    "cache": "gtex.gct.gz",
+    "role": "external_baseline",
+    "sha256": "ee7201ff2f280b0de5657d4b08e9a240362d9757efed7f7bd5dba35a5f8617b8",
+    "url": "https://storage.googleapis.com/adult-gtex/bulk-gex/v8/rna-seq/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz",
+    "use": "GTEx v8 median TPM in whole blood, identical forecast for all marrow reference choices"
+  },
+  "metrics_upstream.py": {
+    "bytes": 13526,
+    "cache": "metrics_upstream.py",
+    "role": "code_or_source_metadata",
+    "sha256": "a81ee72298f660a1945aada42d00d95278435d2783c15b6ee0dd362cc751ea9a",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/scooby_bench/score.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "model_access.py": {
+    "bytes": 2439,
+    "cache": "model_access.py",
+    "role": "code_or_source_metadata",
+    "sha256": "341f426c1b556b3d8bc0919e9ad82a5e607ddd1e3e6536e73e9e7184ebd48517",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/ag2_common.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "pack.py": {
+    "bytes": 16322,
+    "cache": "pack.py",
+    "role": "code_or_source_metadata",
+    "sha256": "d7921ebd565d7ec1a0ac2d0122fe18c6e3196afc3e34878d3b28d574bea08f52",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/fold4/compare_folds.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "pbref.gz": {
+    "bytes": 185755,
+    "cache": "pbref.gz",
+    "role": "row_identity",
+    "sha256": "b936117e2c8d96e1886b996ef386ca5e1cd27f80871e3cc472434a3e6724ffc8",
+    "url": "https://huggingface.co/datasets/arcinstitute/bolero-data/resolve/c0ef0b29454c59f0524145f74fb27aeeb5913619/gene_data/NeurIPSBMMC%2BNone.cond_pseudobulk.log1pCPM.reference.joblib.gz",
+    "use": "Cell-agnostic NeurIPS reference used to reconstruct anonymous row keys. Its values never define similarity or baseline."
+  },
+  "predict_ref.py": {
+    "bytes": 6966,
+    "cache": "predict_ref.py",
+    "role": "code_or_source_metadata",
+    "sha256": "fed6b45a634fb58146bf14e5530382babea6ed874c661658ac649d5e14454cae",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/run_ag2.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "qtl.tbi": {
+    "bytes": 2218831,
+    "cache": "qtl.tbi",
+    "role": "measurement_index",
+    "sha256": "ea3c20e9a6f1f4606779a20ff93a4f4f47b5d20172e47bd7d842c4a99762f134",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000231/QTD000231.all.tsv.gz.tbi",
+    "use": "Select published GTEx position ranges by genomic coordinates only"
+  },
+  "reference_conditions.tsv": {
+    "bytes": 2626,
+    "cache": "reference_conditions.tsv",
+    "role": "code_or_source_metadata",
+    "sha256": "d5a58381fe52329e9868ef663e5b3609e6589185205ced908fca603a3abdf721",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/celltype_map.tsv",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "reference_linkage.py": {
+    "bytes": 5431,
+    "cache": "reference_linkage.py",
+    "role": "code_or_source_metadata",
+    "sha256": "345013186d880e038a9ffc0870f9dac215142fa83f970f08d7ca64e589d0c002",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/fold4/prep_fold4.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "scores_rna.pkl": {
+    "bytes": 13774334,
+    "cache": "scores_rna.pkl",
+    "role": "target_model_outputs",
+    "sha256": "75875705cfe0d4bca17d04d553d72def2cdaa0f4e5d33650271c155b120637a5",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/fold4/cache/scores_rna.pkl",
+    "use": "External benchmark producers archived actual AG2 API predictions; calibrated log2 panel CPM and measured development pseudobulks. Use ref-FOLD_1 only."
+  },
+  "truth_upstream.py": {
+    "bytes": 11502,
+    "cache": "truth_upstream.py",
+    "role": "code_or_source_metadata",
+    "sha256": "086ece5bb7aabc23388f9632b9f1295180e3ff92842eecf12ea8e6f98b33c380",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/bmmc_fold3/gene/rna_compare.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "val_genes.tsv": {
+    "bytes": 98186,
+    "cache": "val_genes.tsv",
+    "role": "row_identity",
+    "sha256": "0ba43c94b63619f9daf432e458ee5531187d055188ad9c747218666430afd4f2",
+    "url": "https://raw.githubusercontent.com/gagneurlab/scooby/061b7a2275a5f8f5ffb53ae6f7f2d34e3622a7ee/docs/notebooks/val_gene_sequences.csv",
+    "use": "Scooby fold4 candidate gene names in source order"
+  },
+  "variant_call.py": {
+    "bytes": 4850,
+    "cache": "variant_call.py",
+    "role": "code_or_source_metadata",
+    "sha256": "41bcbfc37541cd8a342fbfa38ad0a66d36954b671222ede3f806e27d28ecfb36",
+    "url": "https://raw.githubusercontent.com/wzp24k/IBD-AlphaGenome2-Macrophage-Prioritization/ac460fc8686dacd08c4dc10eec681f8a6de35cb8/scripts/04_score_live_conditions.py",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "variant_run.json": {
+    "bytes": 304,
+    "cache": "variant_run.json",
+    "role": "code_or_source_metadata",
+    "sha256": "920e7a5c7a5e588b06767cff2e582f54f8596cfdb519235f21e685d65e60b954",
+    "url": "https://raw.githubusercontent.com/wzp24k/IBD-AlphaGenome2-Macrophage-Prioritization/ac460fc8686dacd08c4dc10eec681f8a6de35cb8/results/tables/live_score_run_metadata.json",
+    "use": "Pinned source code, release metadata or accession evidence for output binding, reference inputs or dataset lineage."
+  },
+  "variants.parquet": {
+    "bytes": 1763192,
+    "cache": "variants.parquet",
+    "role": "target_model_outputs",
+    "sha256": "cb532085e5f81a3890bdebbb2a539b3b91fb93508e5b039eed133be1844f86d7",
+    "url": "https://raw.githubusercontent.com/wzp24k/IBD-AlphaGenome2-Macrophage-Prioritization/ac460fc8686dacd08c4dc10eec681f8a6de35cb8/results/tables/live_condition_gene_scores.parquet",
+    "use": "Noncommercial reference-condition v2 signed scores. Evaluation uses all eligible colon natural SNVs."
+  }
+}

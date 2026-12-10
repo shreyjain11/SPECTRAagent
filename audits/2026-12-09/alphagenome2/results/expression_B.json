@@ -1,0 +1,37 @@
+{
+  "blocks": 85,
+  "centered_rank_curve": [
+    0.3213562405174075,
+    0.15378347163011524,
+    -0.008307559467030762,
+    -0.06493978883670706
+  ],
+  "chromosomes": 15,
+  "contrast": 0.03890607272627811,
+  "criteria": {
+    "all_chromosome_deletions_positive": true,
+    "four_band_trend": true,
+    "halfwidth_at_most_004": true,
+    "label_permutation": true,
+    "max_adjacent_increase": true,
+    "meaningful_lower_bound": true,
+    "point_at_least_003": true
+  },
+  "df": 8,
+  "donor_target_profiles": 136,
+  "donors": 9,
+  "genes": 2414,
+  "halfwidth": 0.005248706031780302,
+  "lower": 0.03365736669449781,
+  "min_chromosome_delete": 0.03835963590457214,
+  "no_exact_contrast": 0.03879122866751149,
+  "no_exact_targets": 20,
+  "pairs": 420,
+  "panel": "B",
+  "permutation_p": 0.0005,
+  "source": "verified publicly archived AG2 reference FOLD_1 outputs, no fresh inference",
+  "supported": true,
+  "targets": 20,
+  "trend": -1.0,
+  "upper": 0.044154778758058406
+}

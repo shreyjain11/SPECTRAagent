@@ -1,0 +1,53 @@
+{
+  "diagnostic": "Post-primary overlap audit, chromosome-level intervals and a sensitivity that removes every shared 5-Mb bin from both panels. The original decision uses the frozen, full eligible panels.",
+  "minimum_cross_panel_gene_body_gap_bp_on_shared_chromosomes": 1012431,
+  "panels": [
+    {
+      "chromosomes": 15,
+      "coarse_lower": 0.031593491947059876,
+      "coarse_upper": 0.041444099507362026,
+      "contrast": 0.03651879572721095,
+      "df": 14,
+      "integer_distance_levels": 12,
+      "max_distance": 11,
+      "min_distance": 0,
+      "panel": "A",
+      "reference_ties": 408
+    },
+    {
+      "chromosomes": 15,
+      "coarse_lower": 0.03470936528114057,
+      "coarse_upper": 0.043102780171415646,
+      "contrast": 0.03890607272627811,
+      "df": 8,
+      "integer_distance_levels": 12,
+      "max_distance": 11,
+      "min_distance": 0,
+      "panel": "B",
+      "reference_ties": 408
+    }
+  ],
+  "shared_5Mb_bins": 4,
+  "shared_chromosomes": 10,
+  "shared_gene_ids": 0,
+  "shared_reference_conditions": 21,
+  "shared_target_cell_ontology_ids": 2,
+  "strictly_disjoint_5Mb_sensitivity": [
+    {
+      "blocks": 78,
+      "estimate": 0.03717127393909099,
+      "genes": 2084,
+      "lower": 0.033135594066587296,
+      "panel": "A",
+      "upper": 0.041206953811594685
+    },
+    {
+      "blocks": 81,
+      "estimate": 0.03909312594626155,
+      "genes": 2373,
+      "lower": 0.03376197527083763,
+      "panel": "B",
+      "upper": 0.044424276621685466
+    }
+  ]
+}

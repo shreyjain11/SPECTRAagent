@@ -1,0 +1,8 @@
+biosample_curie	biosample_name	track_name	cellxgene_dataset_id	paper_doi
+UBERON:0001155_CL:0000235	colon macrophage	UBERON:0001155_CL:0000235_scRNA-seq 10X 3-cellranger-cell	80a2c5b6-02e7-4fc0-9f12-179f5247c1bc	10.1038/s41586-021-03852-1
+UBERON:0001155_CL:0000235	colon macrophage	UBERON:0001155_CL:0000235_scRNA-seq 10X 3-star_solo-nuclear	None	None
+UBERON:0001155_CL:0000235	colon macrophage	UBERON:0001155_CL:0000235_scRNA-seq 10X 5-cellranger-cell	80a2c5b6-02e7-4fc0-9f12-179f5247c1bc	10.1038/s41586-021-03852-1
+UBERON:0001155_CL:0000084	colon T cell	UBERON:0001155_CL:0000084_scRNA-seq 10X 3-star_solo-nuclear	None	None
+UBERON:0001155_CL:0000066	colon epithelial cell	UBERON:0001155_CL:0000066_scRNA-seq 10X 5-cellranger-cell	80a2c5b6-02e7-4fc0-9f12-179f5247c1bc	10.1038/s41586-021-03852-1
+UBERON:0001155_CL:0011108	colon colonic epithelial cell	UBERON:0001155_CL:0011108_scRNA-seq 10X 3-cellranger-cell	80a2c5b6-02e7-4fc0-9f12-179f5247c1bc	10.1038/s41586-021-03852-1
+UBERON:0001155_CL:0011108	colon colonic epithelial cell	UBERON:0001155_CL:0011108_scRNA-seq 10X 5-cellranger-cell	80a2c5b6-02e7-4fc0-9f12-179f5247c1bc	10.1038/s41586-021-03852-1

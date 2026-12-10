@@ -1,0 +1,13 @@
+{
+  "all_donors": 15,
+  "annotated_genes": 35458,
+  "dataset_version": "a43d1b30-44d6-403d-b0fb-e5502d3f47cd",
+  "donor_id_prefixes": [
+    "h-BMO"
+  ],
+  "normal_donors": 9,
+  "normal_primary_femoral_cells": 96472,
+  "observations": 190706,
+  "raw_slot": "raw/X",
+  "source_url": "https://datasets.cellxgene.cziscience.com/a43d1b30-44d6-403d-b0fb-e5502d3f47cd.h5ad"
+}

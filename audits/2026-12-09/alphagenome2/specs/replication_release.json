@@ -1,0 +1,12 @@
+{
+  "A_result": "4dc330851d9508c42063072d9bfd5411f748a36a3573bf20cbd5fc2b2958e772",
+  "A_supported": true,
+  "design": "38fabc95d72b5d8d8ba6868520605f615537ee636953f7c380147290c69dbf4b",
+  "gene_panel": "91788c3574173882d7c5e2c159dc3d9dbd376be49c978c3388a1da1dc7f0d66d",
+  "lineage": "GSE194122 multi-site assay of 12 healthy marrow donors vs GSE308956 primary arthroplasty collection. Independent procurement and study accessions. B contains only non-CHIP normal cells. Fold4 genes are distinct from and more than 1 Mb from A. Same cached reference model run, distinct input genes. No reserved observations accessed.",
+  "pairs": "2a08532568d1283f6147c974b405cc8f2ba69b3fdb4a89972a89f804a8f43ff5",
+  "remaining_unknown": "Cross-study personal identities unavailable for deidentified cohorts. Independent recruitment and geographically and temporally distinct sample protocols support study independence. The model used GSE194122 on training regions. No claim of unseen cell types.",
+  "reservation": "7e5f32bac79165bfa0e6c0cc3a2e908393146cc68d9ef8048a04bc4287242216",
+  "source_gate": "8a71d792f8abe8588e6db8dc28300c8821478f8296652c9abf1055e56f86e680",
+  "utc": "2026-12-09T23:54:35.178225+00:00"
+}

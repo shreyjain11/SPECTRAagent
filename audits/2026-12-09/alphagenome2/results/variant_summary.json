@@ -1,0 +1,12 @@
+{
+  "genes": 1907,
+  "genome_wide_claim": false,
+  "independent_B_opened": false,
+  "missing_scores": 0,
+  "retained": 3857,
+  "role": "exploratory",
+  "snvs": 352,
+  "unique_loci_1Mb": 161,
+  "upstream_noncommercial_scores_rebuild": "scripts/variants.py score regenerates local scored rows from archive and measured public data",
+  "zero_measured_beta": 0
+}

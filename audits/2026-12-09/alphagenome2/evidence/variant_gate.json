@@ -1,0 +1,41 @@
+{
+  "CEDAR": "Reserved, reference QTD000068, 286 transverse colon donors. Open only if the development gates and frozen scientific test pass.",
+  "cache_keys": 5076,
+  "chrom_verified_keys": 5076,
+  "levels": {
+    "0": {
+      "blocks": 6,
+      "max_bp": 4789,
+      "min_bp": 82,
+      "rows": 9,
+      "snvs": 8
+    },
+    "1": {
+      "blocks": 24,
+      "max_bp": 24684,
+      "min_bp": 5047,
+      "rows": 53,
+      "snvs": 37
+    },
+    "2": {
+      "blocks": 38,
+      "max_bp": 99972,
+      "min_bp": 25239,
+      "rows": 211,
+      "snvs": 76
+    },
+    "3": {
+      "blocks": 47,
+      "max_bp": 893769,
+      "min_bp": 100568,
+      "rows": 894,
+      "snvs": 110
+    }
+  },
+  "measured_exact_keys": 3857,
+  "passed": false,
+  "selection": "metadata only; no beta, p value or score enters level construction",
+  "split": "Full-genome baseline and model; eight benchmark chromosomes held out from benchmark tuning only",
+  "test_matched": 1167,
+  "unmatched_keys": 1219
+}

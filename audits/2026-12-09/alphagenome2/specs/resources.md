@@ -1,0 +1,5 @@
+# Bounded allocations
+
+The authorized node reported 110 GiB available and 2.5 TiB of temporary storage. The local shared machine had 16 GiB installed and sufficient working disk. Existing prediction caches make GPU use unnecessary. No model API key was present in the two documented environment variables locally or on the authorized node. The official AG2 variant ZIP returned HTTP 500 to HEAD, bounded GET and ordinary GET.
+
+Allow one 3.05 GB public H5AD in temporary storage, 8 GB peak memory and 45 minutes for transfer/chunked extraction. The first single-stream transfer is a throughput probe. Use byte ranges or the original accessions if the route is slow. Read only metadata for B before the panel gate. Keep only donor/type sufficient statistics locally for computation. Use a 333 MB official annotation file, two small released matrices and public summary associations. Bound QTL retrieval by the candidate loci with indexed ranges, chromosome shards or published exact-key lookups. Preserve coverage and data-access failures. Use static numerical results and compact scored evidence for the review package.

@@ -1,0 +1,49 @@
+{
+  "client_release": "2.0.0 wheel",
+  "client_wheel_sha256": "b76e97d69a806f19400e1d404345b180994e5c4d0ab9690c03380805fd65ee4d",
+  "command": "python scripts/verify.py --sources",
+  "eligible_alt_effect_rows_checked": 3857,
+  "eligible_rows": 4561,
+  "eligible_target_reference_lookups": 840,
+  "geographic_lineage": "NeurIPS data use independently procured AllCells donor marrow. GSE308956 is a prospective Canadian hip-replacement collection. The two use different assays and collection protocols.",
+  "identity_limits": "Independent biological collections plus disjoint genomic panels; no access to personal identities. A is measured in a reference study used on training regions. The named model release has no public weight checksum.",
+  "observed_reference_conditions": 21,
+  "public_sample_records": [
+    38,
+    25
+  ],
+  "recomputed_gene_rows": 5094,
+  "reconstructed_row_keys": [
+    {
+      "cache_rows": 2382,
+      "fold": 3,
+      "linkage": {
+        "verified": 2382
+      },
+      "matching_modal_votes": 165,
+      "max_absolute_log2_error": 4.897606871168136e-07,
+      "scale": 14.51092351652783,
+      "template_rows": 2408
+    },
+    {
+      "cache_rows": 2712,
+      "fold": 4,
+      "linkage": {
+        "ambiguous": 2,
+        "verified": 2710
+      },
+      "matching_modal_votes": 163,
+      "max_absolute_log2_error": 4.794923889051006e-07,
+      "scale": 11.508238611209435,
+      "template_rows": 2920
+    }
+  ],
+  "shared_GSM_accessions": 0,
+  "shared_eligible_gene_ids": 0,
+  "source_windows_and_baseline": {
+    "cross_panel_1Mb_overlap": 0,
+    "training_window_overlaps": 0,
+    "unmatched_external_baseline": 0,
+    "wrong_central_fold": 0
+  }
+}

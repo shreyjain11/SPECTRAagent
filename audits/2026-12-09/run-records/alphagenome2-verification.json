@@ -1,0 +1,82 @@
+{
+  "audited_model": "AlphaGenome 2",
+  "auditing_agent": "GPT-6.2 Astra with maximum reasoning effort",
+  "first_attempt_started_utc": "2026-12-09T23:31:26.353082+00:00",
+  "first_attempt_finished_utc": "2026-12-10T00:19:43.393734+00:00",
+  "first_attempt_exit_code": 0,
+  "archive_sha256": "4ad8deb12b45c48d2493197d9744669514e938d2c568b76ef82a301e833b01a7",
+  "verified_public_files": 70,
+  "reviewer_recalculation": {
+    "procedure": "Average sources within each donor, measured cell type and distance band. Average donors within measured cell type, then weight measured cell types equally within band.",
+    "panels": {
+      "A": {
+        "cell_types": 20,
+        "genes": 2147,
+        "curve": [
+          0.850467626432342,
+          0.8256722359981947,
+          0.8197942852172556,
+          0.8139488307051311
+        ],
+        "near_minus_far": 0.03651879572721084,
+        "maximum_curve_difference": 1.1102230246251565e-16
+      },
+      "B": {
+        "cell_types": 20,
+        "genes": 2414,
+        "curve": [
+          0.8254763004204199,
+          0.8077655505879284,
+          0.7964545215030716,
+          0.7865702276941418
+        ],
+        "near_minus_far": 0.03890607272627811,
+        "maximum_curve_difference": 2.220446049250313e-16
+      }
+    },
+    "genes_shared_between_studies": 0
+  },
+  "compact_replay": [
+    {
+      "invocation": [
+        "scripts/reproduce.py",
+        "compact"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 44.77
+    },
+    {
+      "invocation": [
+        "scripts/execute_notebooks.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 17.42
+    }
+  ],
+  "full_replay": {
+    "procedure": "Rebuilt the audit from copied, checksummed upstream inputs, with the result directory cleared and no derived model or measurement cache.",
+    "manifested_inputs_verified": 33,
+    "source_command": [
+      "python",
+      "scripts/reproduce.py",
+      "full"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 150.9,
+    "evaluation_origin": "Replay of archived AlphaGenome 2 predictions. Fresh model service inference was outside this replay.",
+    "comparisons": {
+      "A": {
+        "absolute_contrast_difference": 0.0,
+        "same_all_criteria": true
+      },
+      "B": {
+        "absolute_contrast_difference": 0.0,
+        "same_all_criteria": true
+      }
+    },
+    "variant_replay_identical_tables": {
+      "variant_overall.tsv": true,
+      "variant_contrasts.tsv": true
+    }
+  }
+}

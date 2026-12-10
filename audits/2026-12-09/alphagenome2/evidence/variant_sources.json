@@ -1,0 +1,26 @@
+{
+  "all_eligible_track_rows": 36456,
+  "all_release_rows": 444542,
+  "all_unique_variant_gene_keys": 5208,
+  "axis": "GRCh38 GENCODE v46 strand-aware outer gene 5-prime boundary, zero-based TSS vs POS\u22121; positional proxy, not training-locus holdout",
+  "baseline": "always ALT-up; no response-label sources",
+  "call_hash": "41bcbfc37541cd8a342fbfa38ad0a66d36954b671222ede3f806e27d28ecfb36",
+  "checkpoint": "v2 API client create(key, timeout=30) uses the documented all-folds default. No imputation split, no newly scored variants, weight hash unavailable.",
+  "client_hash": "a4a4f8995afc2539d7f6f0a6d6156febd451f98b3a4ee9724ea28551049b3473",
+  "non_snvs": 132,
+  "reference_tracks": 7,
+  "scope": "All reference-condition colon SC_GENE_EXPRESSION rows with observed track metadata, excluding the upstream author positive controls",
+  "score_sha256": "cb532085e5f81a3890bdebbb2a539b3b91fb93508e5b039eed133be1844f86d7",
+  "source_study": "IBD GWAS credible-set ascertainment of natural SNVs. Marker and target ranking outside the audit.",
+  "test_chromosomes": [
+    "chr3",
+    "chr6",
+    "chr9",
+    "chr12",
+    "chr16",
+    "chr18",
+    "chr19",
+    "chr21"
+  ],
+  "unknown_gene_or_wrong_chromosome": 0
+}

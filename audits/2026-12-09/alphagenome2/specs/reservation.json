@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-09T23:40:26.470865+00:00",
+  "A": "GSE194122 NeurIPS normal BMMC, fold3 development. Fold4 of this study is not a replication.",
+  "B": "Reserve GSE308956 non-CHIP normal femoral-head marrow, primary cells only, CELLxGENE dataset 228438db-5728-4e10-b660-56a54d9a24dd, version a43d1b30-44d6-403d-b0fb-e5502d3f47cd, disjoint fold4 genes. Selection used collection design, comparable labels, primary-data status, and asset metadata only.",
+  "axis": "Shortest is_a distance between supplied AG2 marrow reference condition and annotated measured cell identity. Use all eligible reference choices, no model confidence. Gene rank correlation across loci, assessed within target identity.",
+  "variant_B": "Reserve CEDAR independent normal cell/tissue eQTL outcomes. For the signed variant panel, inspect only public dataset metadata and inclusion keys until its specification and gates are saved.",
+  "exposure": "Read paper summaries and external methods, repositories, filenames, array shapes and metadata. No discovery performance calculated and no confirmation expression, eQTL effects, or confirmation model-versus-outcome metrics viewed."
+}

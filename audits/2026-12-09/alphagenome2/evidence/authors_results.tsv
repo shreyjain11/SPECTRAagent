@@ -1,0 +1,3 @@
+source	panel	metric	model	n_associations	estimate	uncertainty	role
+Gayoso et al. 10.64898/2026.11.11.765857 Fig 2e	TenK10K high-confidence single-cell eQTLs	recall at 90% pooled sign accuracy	AG2	6346	0.43	No interval transcribed	Authors' reported result
+Gayoso et al. 10.64898/2026.11.11.765857 Fig 2e	TenK10K high-confidence single-cell eQTLs	recall at 90% pooled sign accuracy	AG1-sc	6346	0.23	No interval transcribed	Authors' reported comparator

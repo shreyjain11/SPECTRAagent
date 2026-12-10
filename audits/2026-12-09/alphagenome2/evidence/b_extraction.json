@@ -1,0 +1,9 @@
+{
+  "bytes": 3054425328,
+  "genes": 2414,
+  "matrix_sha256": "c280b147582d633f3fa9899ba396f79ec0e669282c7c7a16e2285515c892cb5b",
+  "measure": "raw UMI sums within normal donor and cell type",
+  "retained_cells": 47873,
+  "retained_donor_targets": 136,
+  "source_sha256": "668d81bc464fd2ba7a491efb839ed3e66719fb38ca485ad78deca2fefbff1c7f"
+}
