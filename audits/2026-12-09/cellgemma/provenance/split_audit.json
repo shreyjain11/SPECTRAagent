@@ -1,0 +1,82 @@
+{
+  "arc_split_file_sha256": {
+    "Test": "c4f0ba439d7c3121562ca1f79fa3854d8f96fc7c3de24dca23eb9e7c41c8923a",
+    "Training": "633d202be221418bdbac16efd8cb169666de0ef6469a4e9bfdfb64666ea81a89",
+    "Validation": "9da5dec8c25aff1bddc01cf76897cf94ec65f8f877beee29482c543bf1e7e43b"
+  },
+  "card_sha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663",
+  "checks_against_actual_joined_groups": 195,
+  "command": "python scripts/validate_split.py",
+  "cross_study_shared_test_entities": 97,
+  "effective_fold": "single joint multitask run; VCC fixed test globally quarantined from all Nadig/Replogle SFT lines",
+  "lineage": "K562 genome-scale (Replogle 2022 day 8) and H1 hESC (Arc 2025), distinct tissues, assays and cell preparations. Separate day-6 K562 calibration. Shared identities constrain transport to new studies of this target collection.",
+  "model_id": "google/cellgemma-e4b",
+  "other_SFT_assignments": "not public; no complete fine-tuning loader, run manifest or per-example author predictions used",
+  "panels": {
+    "A": {
+      "ambiguous_source_groups": 0,
+      "control_overlap_by_role": 0,
+      "decoder": "k562",
+      "decoder_sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67",
+      "h1_bank_membership": "documented VCC training, same joint checkpoint",
+      "matched_calibration_conditions": 35,
+      "matched_calibration_membership": "permitted external day-6 measurements; exact SFT membership unknown",
+      "model_input_role": "untreated observed profile plus fixed mean of public calibration responses",
+      "nonempty_source_id_checks": true,
+      "output_checkpoint": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "reference_files": {
+        "inputs": "k562-bulk.h5ad",
+        "reference": "k562-ref.h5ad"
+      },
+      "source_group_file": "data/source_groups.tsv.gz",
+      "supervised_test_target_evidence": "report M.2.3 cross-dataset genetic holdout, Table A.2",
+      "test_perturbations_verified": 97,
+      "test_role": "Arc fixed test; all matching observations in this screen",
+      "unknown_membership_used_as_training": 0,
+      "unmatched_source_groups": 0,
+      "untreated_counts": {
+        "input": 113,
+        "label_control": 356,
+        "ref": 14
+      },
+      "violations": 0
+    },
+    "B": {
+      "ambiguous_source_groups": 0,
+      "control_overlap_by_role": 0,
+      "decoder": "vcc",
+      "decoder_sha256": "932aa16f3afadb9a5498d41fb8b4b87f398cfa9750488df62916e4657bfc4036",
+      "h1_bank_membership": "documented VCC training, same joint checkpoint",
+      "matched_calibration_conditions": 150,
+      "matched_calibration_membership": "documented fixed VCC training split, unfiltered",
+      "model_input_role": "untreated observed profile plus fixed mean of public calibration responses",
+      "nonempty_source_id_checks": true,
+      "output_checkpoint": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "reference_files": {
+        "inputs": "arc-test.h5ad",
+        "reference": "arc-train.h5ad"
+      },
+      "source_group_file": "data/source_groups.tsv.gz",
+      "supervised_test_target_evidence": "report M.2.3 cross-dataset genetic holdout, Table A.2",
+      "test_perturbations_verified": 100,
+      "test_role": "Arc fixed test; all matching observations in this screen",
+      "unknown_membership_used_as_training": 0,
+      "unmatched_source_groups": 0,
+      "untreated_counts": {
+        "input": 7621,
+        "label_control": 22746,
+        "ref": 7809
+      },
+      "violations": 0
+    }
+  },
+  "paper_sha256": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
+  "partition_id_overlap": 0,
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "shared_measurements": 0,
+  "training_validation_test_counts": {
+    "Test": 100,
+    "Training": 150,
+    "Validation": 50
+  }
+}

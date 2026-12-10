@@ -1,0 +1,39 @@
+{
+  "auditing_agent": "GPT-6.2 Astra, maximum reasoning",
+  "execution": "Three independent one-prompt scientific sessions. Two NVIDIA GB10 Sparks handled the remaining model inference and numerical work after production was moved off the Mac. Git publication and independent checks were coordinated separately.",
+  "runs": [
+    {
+      "model": "pie",
+      "start_utc": "2026-12-09T23:31:26.353082+00:00",
+      "finish_utc": "2026-12-10T01:42:10.995548+00:00",
+      "exit_code": 0,
+      "evaluation_mode": "Fresh inference with the released K562-held-out PIE checkpoint.",
+      "archive": "pie-audit.zip",
+      "archive_bytes": 1901333,
+      "archive_sha256": "71d52332d1133aff46da0123e3aea2447a7a47bd4b3c299a1b07f8dcdec8d444",
+      "archived_files": 118
+    },
+    {
+      "model": "cellgemma",
+      "start_utc": "2026-12-09T23:31:26.353088+00:00",
+      "finish_utc": "2026-12-10T02:40:43.400871+00:00",
+      "exit_code": 0,
+      "evaluation_mode": "Fresh BF16 inference with CellGemma E4B and its released study-specific decoders.",
+      "archive": "cellgemma-audit.zip",
+      "archive_bytes": 4533758,
+      "archive_sha256": "81b60e39a2b1f89d07c4d95eba016463f2216228071c2907e481a70f06bff584",
+      "archived_files": 162
+    },
+    {
+      "model": "alphagenome2",
+      "start_utc": "2026-12-09T23:31:26.353082+00:00",
+      "finish_utc": "2026-12-10T00:19:43.393734+00:00",
+      "exit_code": 0,
+      "evaluation_mode": "New scoring of archived DeepMind FOLD_1 V2 predictions. No fresh service inference.",
+      "archive": "alphagenome2-audit.zip",
+      "archive_bytes": 898834,
+      "archive_sha256": "4ad8deb12b45c48d2493197d9744669514e938d2c568b76ef82a301e833b01a7",
+      "archived_files": 70
+    }
+  ]
+}

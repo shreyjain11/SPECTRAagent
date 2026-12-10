@@ -1,0 +1,28 @@
+{
+  "publication": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+  "authors_claims": [
+    "A single multi-task checkpoint evaluated across 32 held-out settings; the published model card reports a mean-shift advantage in each.",
+    "Fine-tuning synchronizes genetic targets across the anchor benchmarks.",
+    "The language model predicts ranked residuals; a cell-line or study-specific numerical decoder restores continuous shifts."
+  ],
+  "published_rounded_values": [
+    {
+      "source": "model card, Pearson delta, mean \u00b1 published uncertainty",
+      "study": "Nadig/Replogle K562",
+      "model": 0.45,
+      "model_plus_minus": 0.02,
+      "mean_shift": 0.34,
+      "mean_shift_plus_minus": 0.01
+    },
+    {
+      "source": "model card, Pearson delta, mean \u00b1 published uncertainty",
+      "study": "VCC",
+      "model": 0.16,
+      "model_plus_minus": 0.02,
+      "mean_shift": 0.11,
+      "mean_shift_plus_minus": 0.01
+    }
+  ],
+  "comparison_limits": "Different preprocessing, control averaging, scoring genes, perturbation QC, calibration source and generation budget. Author aggregates are context only.",
+  "novelty_search": "Exact model name searched with readout variability, basal expression, response recurrence, absolute shift accuracy, K562 and H1. Authors discuss shared shifts, baseline conditioning and dataset-level accuracy. No exact two-study frozen reference-stratified tolerance test located in the reviewed sources. Registry model directory lacked a CellGemma entry at access."
+}

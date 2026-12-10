@@ -1,0 +1,26 @@
+{
+  "study": "B",
+  "reference": "pinned model-card PyTorch reconstruction, class docstring indentation normalized",
+  "card_sha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663",
+  "rtol": 2e-06,
+  "atol": 2e-06,
+  "torch": "2.10.0+cu130",
+  "checks": [
+    {
+      "budget": 256,
+      "conditions": 100,
+      "coordinates_compared": 1778300,
+      "maximum_absolute_discrepancy": 1.1920928955078125e-06,
+      "within_0_10_classification_changes_from_full_float32_reconstruction": 0,
+      "shift_sign_changes_from_full_float32_reconstruction": 24
+    },
+    {
+      "budget": 1024,
+      "conditions": 12,
+      "coordinates_compared": 213396,
+      "maximum_absolute_discrepancy": 1.430511474609375e-06,
+      "within_0_10_classification_changes_from_full_float32_reconstruction": 0,
+      "shift_sign_changes_from_full_float32_reconstruction": 0
+    }
+  ]
+}

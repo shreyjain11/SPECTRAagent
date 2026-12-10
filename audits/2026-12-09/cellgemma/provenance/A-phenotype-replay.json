@@ -1,0 +1,26 @@
+{
+  "absolute_tolerance": 1e-12,
+  "groups": {
+    "inputs": {
+      "groups": 4,
+      "maximum_absolute_discrepancy": 8.881784197001252e-16,
+      "native_assay_coordinates": 8248,
+      "values_compared": 32992
+    },
+    "outcomes": {
+      "groups": 97,
+      "maximum_absolute_discrepancy": 8.881784197001252e-16,
+      "native_assay_coordinates": 8248,
+      "values_compared": 800056
+    },
+    "reference": {
+      "groups": 36,
+      "maximum_absolute_discrepancy": 8.881784197001252e-16,
+      "native_assay_coordinates": 8563,
+      "values_compared": 308268
+    }
+  },
+  "relative_tolerance": 1e-10,
+  "source": "canonical source-file re-extraction",
+  "study": "A"
+}

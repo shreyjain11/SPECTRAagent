@@ -1,0 +1,14 @@
+{
+  "all_scored_examples_in_checkpoint_holdout": true,
+  "condition_keys_verified": 97,
+  "numerical_result": "data/A-decoded-256.npz",
+  "numerical_sha256": "886c2ecee639c18216d52ea16d6cc62c35048c263c99427c4d0c378ea205afd7",
+  "opaque_per_condition_receipts": "data/A-prediction-receipts-256.tsv",
+  "output_token_streams_and_decoder_recomputed": 97,
+  "prompt_hashes_recomputed": 97,
+  "raw_phenotype_row_memberships_verified": 102,
+  "recomputed_dispersion_readouts_and_three_resolutions": 7346,
+  "recomputed_reference_readout_features": 7346,
+  "study": "A",
+  "unknown_or_unmatched_output_keys": 0
+}

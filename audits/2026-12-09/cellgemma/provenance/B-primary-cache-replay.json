@@ -1,0 +1,55 @@
+{
+  "study": "B",
+  "scope": "Exact full-checkpoint repeat of primary batches already present when the controller checked their offsets",
+  "identical_token_streams": 8,
+  "conditions": [
+    {
+      "condition_key": "541781e25c8867e3",
+      "token_sha256": "0d528a65a7d5f7672e4a18d7b36572b59e557c55e776b081779e7138914a6fde",
+      "tokens": 256,
+      "batch_size": 8
+    },
+    {
+      "condition_key": "5453fba6da30c944",
+      "token_sha256": "a7d77cabb3581d29e4265a0b8f880d9f678551e0466e9a3d95eefc69aabbce8b",
+      "tokens": 256,
+      "batch_size": 8
+    },
+    {
+      "condition_key": "54ef6152c283f2c1",
+      "token_sha256": "4f0724e96be5962730847ee87e8ce95119d5cc91ce92b9184d770df7eb72ecd6",
+      "tokens": 256,
+      "batch_size": 8
+    },
+    {
+      "condition_key": "56044c52a0552fe6",
+      "token_sha256": "be528d61f7a81482b5b3f3ae6d6dbbf5c4a8b3b98d903208ba1a419582e57567",
+      "tokens": 256,
+      "batch_size": 8
+    },
+    {
+      "condition_key": "57baa8ee9346f7c9",
+      "token_sha256": "201a37a9ef803e5ed5db4dc3b83516cdc454304523cbfa14f670f73225041bdc",
+      "tokens": 256,
+      "batch_size": 8
+    },
+    {
+      "condition_key": "57df078280d3fcb4",
+      "token_sha256": "fb63d8cd46bd41ffbcf7bcd699bf55183528345957ef115eac1311dda1b7af45",
+      "tokens": 256,
+      "batch_size": 8
+    },
+    {
+      "condition_key": "5cac5c1793bbca0d",
+      "token_sha256": "f693f932bebf4a1e5b651bb2fc29efb94ca6fe7e6ebc470c7aafe5cadcad2b51",
+      "tokens": 256,
+      "batch_size": 8
+    },
+    {
+      "condition_key": "5d2fd77f0f1e628f",
+      "token_sha256": "dd54b75e6e6e8a324ccee4e0b86e0873c12ec0b2da1eab9661bf119b4b5dc710",
+      "tokens": 256,
+      "batch_size": 8
+    }
+  ]
+}

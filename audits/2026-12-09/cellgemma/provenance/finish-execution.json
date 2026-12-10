@@ -1,0 +1,72 @@
+[
+  {
+    "phase": "After retrieval and reading of the live finish review",
+    "live_finish_sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+    "start_utc": "2026-12-10T02:34:21.566837+00:00",
+    "commands": [
+      {
+        "command": "python scripts/validate_split.py",
+        "start_utc": "2026-12-10T02:34:21.591874+00:00",
+        "end_utc": "2026-12-10T02:34:23.017675+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/check_collections.py",
+        "start_utc": "2026-12-10T02:34:23.032990+00:00",
+        "end_utc": "2026-12-10T02:34:24.330025+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/check_features.py",
+        "start_utc": "2026-12-10T02:34:24.341969+00:00",
+        "end_utc": "2026-12-10T02:34:25.388139+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/source_replay.py A",
+        "start_utc": "2026-12-10T02:34:25.409220+00:00",
+        "end_utc": "2026-12-10T02:34:26.112997+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/verify_outputs.py A --runtime",
+        "start_utc": "2026-12-10T02:34:26.125027+00:00",
+        "end_utc": "2026-12-10T02:34:27.094993+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/source_replay.py B",
+        "start_utc": "2026-12-10T02:34:27.109920+00:00",
+        "end_utc": "2026-12-10T02:34:45.139572+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/verify_outputs.py B --runtime",
+        "start_utc": "2026-12-10T02:34:45.153791+00:00",
+        "end_utc": "2026-12-10T02:34:46.289370+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/summarize.py both",
+        "start_utc": "2026-12-10T02:34:46.307925+00:00",
+        "end_utc": "2026-12-10T02:34:47.507590+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/review_evidence.py",
+        "start_utc": "2026-12-10T02:34:47.522915+00:00",
+        "end_utc": "2026-12-10T02:34:48.334581+00:00",
+        "returncode": 0
+      },
+      {
+        "command": "python scripts/ledger.py",
+        "start_utc": "2026-12-10T02:34:48.347617+00:00",
+        "end_utc": "2026-12-10T02:34:48.425170+00:00",
+        "returncode": 0
+      }
+    ],
+    "end_utc": "2026-12-10T02:34:48.474700+00:00",
+    "confirmation_inputs_verified": 33,
+    "result": "Completed source and numerical replays on both finite panels; confirmation freeze preserved."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "source_revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "source_tensors": 665,
+  "parameters_checked_in_full": 665,
+  "numeric_mismatches": [],
+  "additional_derived_tensors": [
+    "rope_freqs.weight"
+  ],
+  "gguf_sha256": "0b8267c08da5c7202129b557ceff6209cecf6e811e045ae43db53e4843370295",
+  "runtime": "https://github.com/ggml-org/llama.cpp/tree/756aea708",
+  "precision": "BF16 matrices, lossless F32 upcast for vectors"
+}

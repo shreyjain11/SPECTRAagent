@@ -1,0 +1,486 @@
+{
+  "model_id": "google/cellgemma-e4b",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "model_implementation": "Transformers Gemma4ForCausalLM",
+  "model_code_reference": "https://github.com/huggingface/transformers/tree/v5.27.0/src/transformers/models/gemma4",
+  "activation_kernel": "https://huggingface.co/kernels-community/activation/tree/4f0a0db9ca95992e611290b1c22809ff9e261117",
+  "software": {
+    "torch": "2.10.0+cu130",
+    "transformers": "5.27.0",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "numpy": "2.5.5",
+    "huggingface_hub": "2.6.0"
+  },
+  "inference_python": "3.12.3",
+  "device": "NVIDIA GB10",
+  "cuda_build": "13.0",
+  "attention": "sdpa",
+  "inference_script_hashes_verified_on_scoring_host": {
+    "model.py": "154d6ab075b79047e3337bf9d38b7fe229eaab5217b2cc713df2e99d0820ce38",
+    "lookup_cache.py": "6db7dfb8d66ecd88e7218d27df7791d354f1e82d3a70c7585f3738a4b414875b"
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "top_k": 64,
+    "seed": 20261209,
+    "batch_seed_reset": true,
+    "primary_budget": 256,
+    "length_check_budget": 1024,
+    "length_check_conditions_per_study": 12,
+    "descriptive_K562_only_cap": 8192,
+    "descriptive_K562_cases": 12,
+    "padding": "left",
+    "dtype": "BF16",
+    "stops": [
+      "EOS",
+      "end of turn"
+    ]
+  },
+  "weight_source": "Primary and sensitivity inference used the complete official checkpoint. A dedicated Spark performed the main scoring, and a second Spark contributed complete frozen batches under the compute coordinator. The earlier eight-token engineering probe used a verified lookup for the per-layer input table. See full-checkpoint.json, full-checkpoint-pilot-check.json and cross-device verification.",
+  "config_tokenizer_graph_hashes_compared_across_hosts_and_pinned_release": {
+    "config.json": "5a5168fb3b261feb3af004084ee1f9335a113bbb3eaa065ba6abc6fdb73f595d",
+    "tokenizer.json": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe",
+    "tokenizer_config.json": "089594a3924fcfd4cb1c596a7906fbf476193519e5198f780912eed02b177e42",
+    "generation_config.json": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072",
+    "model.safetensors.index.json": "7b527e79e83963cb0665780e0a3ca4f4965004193285ca470f2a82bd75d98769",
+    "kg_sentences.json": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3"
+  },
+  "batch_history": {
+    "A-256": [
+      {
+        "offset": 0,
+        "end": 8,
+        "code": 255,
+        "seconds": 929.18
+      },
+      {
+        "offset": 0,
+        "end": 8,
+        "code": 0,
+        "seconds": 791.41,
+        "model_generation_seconds": [
+          26.86
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 8,
+        "end": 12,
+        "code": 0,
+        "seconds": 196.26,
+        "model_generation_seconds": [
+          20.47
+        ],
+        "generated_tokens": 1024,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 12,
+        "end": 20,
+        "code": 0,
+        "seconds": 118.44,
+        "model_generation_seconds": [
+          26.94
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 20,
+        "end": 28,
+        "code": 0,
+        "seconds": 129.16,
+        "model_generation_seconds": [
+          26.52
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 28,
+        "end": 36,
+        "code": 0,
+        "seconds": 145.66,
+        "model_generation_seconds": [
+          27.14
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 36,
+        "end": 44,
+        "code": 0,
+        "seconds": 140.46,
+        "model_generation_seconds": [
+          26.87
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 44,
+        "end": 52,
+        "code": 0,
+        "seconds": 142.99,
+        "model_generation_seconds": [
+          26.84
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 52,
+        "end": 60,
+        "code": 0,
+        "seconds": 140.74,
+        "model_generation_seconds": [
+          27.12
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 60,
+        "end": 68,
+        "code": 0,
+        "seconds": 153.34,
+        "model_generation_seconds": [
+          27.06
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 68,
+        "end": 76,
+        "code": 0,
+        "seconds": 144.76,
+        "model_generation_seconds": [
+          27.1
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 76,
+        "end": 84,
+        "code": 0,
+        "seconds": 148.55,
+        "model_generation_seconds": [
+          27.04
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 84,
+        "end": 92,
+        "code": 0,
+        "seconds": 3.68,
+        "model_generation_seconds": [
+          27.58
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": true
+      },
+      {
+        "offset": 92,
+        "end": 97,
+        "code": 0,
+        "seconds": 3.65,
+        "model_generation_seconds": [
+          22.91
+        ],
+        "generated_tokens": 1280,
+        "controller_found_existing_outputs": true
+      }
+    ],
+    "A-1024": [
+      {
+        "offset": 0,
+        "end": 8,
+        "code": 0,
+        "seconds": 182.09,
+        "model_generation_seconds": [
+          83.61
+        ],
+        "generated_tokens": 7690,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 8,
+        "end": 12,
+        "code": 0,
+        "seconds": 165.11,
+        "model_generation_seconds": [
+          71.1
+        ],
+        "generated_tokens": 4096,
+        "controller_found_existing_outputs": false
+      }
+    ],
+    "A-8192": [
+      {
+        "offset": 0,
+        "end": 8,
+        "code": 0,
+        "seconds": 794.76,
+        "model_generation_seconds": [
+          682.55
+        ],
+        "generated_tokens": 53574,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 8,
+        "end": 12,
+        "code": 0,
+        "seconds": 914.69,
+        "model_generation_seconds": [
+          581.92
+        ],
+        "generated_tokens": 28611,
+        "controller_found_existing_outputs": false
+      }
+    ],
+    "B-256": [
+      {
+        "offset": 0,
+        "end": 8,
+        "code": 0,
+        "seconds": 124.53,
+        "model_generation_seconds": [
+          27.24
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 8,
+        "end": 12,
+        "code": 0,
+        "seconds": 114.08,
+        "model_generation_seconds": [
+          20.73
+        ],
+        "generated_tokens": 1024,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 12,
+        "end": 20,
+        "code": 0,
+        "seconds": 119.32,
+        "model_generation_seconds": [
+          27.15
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 20,
+        "end": 28,
+        "code": 0,
+        "seconds": 127.07,
+        "model_generation_seconds": [
+          26.65
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 28,
+        "end": 36,
+        "code": 0,
+        "seconds": 905.08,
+        "model_generation_seconds": [
+          27.28
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 36,
+        "end": 44,
+        "code": 0,
+        "seconds": 793.22,
+        "model_generation_seconds": [
+          27.79
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 44,
+        "end": 52,
+        "code": 0,
+        "seconds": 246.46,
+        "model_generation_seconds": [
+          27.96
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 52,
+        "end": 60,
+        "code": 0,
+        "seconds": 5.45,
+        "model_generation_seconds": [
+          28.21
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": true
+      },
+      {
+        "offset": 60,
+        "end": 68,
+        "code": 0,
+        "seconds": 3.4,
+        "model_generation_seconds": [
+          28.25
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": true
+      },
+      {
+        "offset": 68,
+        "end": 76,
+        "code": 0,
+        "seconds": 3.61,
+        "model_generation_seconds": [
+          27.93
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": true
+      },
+      {
+        "offset": 76,
+        "end": 84,
+        "code": 0,
+        "seconds": 3.41,
+        "model_generation_seconds": [
+          28.08
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": true
+      },
+      {
+        "offset": 84,
+        "end": 92,
+        "code": 0,
+        "seconds": 3.53,
+        "model_generation_seconds": [
+          27.81
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": true
+      },
+      {
+        "offset": 92,
+        "end": 100,
+        "code": 0,
+        "seconds": 3.45,
+        "model_generation_seconds": [
+          27.77
+        ],
+        "generated_tokens": 2048,
+        "controller_found_existing_outputs": true
+      }
+    ],
+    "B-1024": [
+      {
+        "offset": 0,
+        "end": 8,
+        "code": 0,
+        "seconds": 508.7,
+        "model_generation_seconds": [
+          86.38
+        ],
+        "generated_tokens": 8192,
+        "controller_found_existing_outputs": false
+      },
+      {
+        "offset": 8,
+        "end": 12,
+        "code": 0,
+        "seconds": 123.47,
+        "model_generation_seconds": [
+          72.95
+        ],
+        "generated_tokens": 4096,
+        "controller_found_existing_outputs": false
+      }
+    ]
+  },
+  "batch_wall_seconds_include_lock_and_environment_readiness_waits": true,
+  "output_evidence": {
+    "A-256": {
+      "n": 97,
+      "tokens": 24832,
+      "early_ends": 0,
+      "verified_lookups_cases": 0,
+      "all_other_cases_full_canonical_embedding_shard": 97,
+      "maximum_unchecked_rows_used": 0,
+      "verified_embedding_block_count_range": null
+    },
+    "A-1024": {
+      "n": 12,
+      "tokens": 11786,
+      "early_ends": 1,
+      "verified_lookups_cases": 0,
+      "all_other_cases_full_canonical_embedding_shard": 12,
+      "maximum_unchecked_rows_used": 0,
+      "verified_embedding_block_count_range": null
+    },
+    "A-8192": {
+      "n": 12,
+      "tokens": 82185,
+      "early_ends": 3,
+      "verified_lookups_cases": 0,
+      "all_other_cases_full_canonical_embedding_shard": 12,
+      "maximum_unchecked_rows_used": 0,
+      "verified_embedding_block_count_range": null
+    },
+    "B-256": {
+      "n": 100,
+      "tokens": 25600,
+      "early_ends": 0,
+      "verified_lookups_cases": 0,
+      "all_other_cases_full_canonical_embedding_shard": 100,
+      "maximum_unchecked_rows_used": 0,
+      "verified_embedding_block_count_range": null
+    },
+    "B-1024": {
+      "n": 12,
+      "tokens": 12288,
+      "early_ends": 0,
+      "verified_lookups_cases": 0,
+      "all_other_cases_full_canonical_embedding_shard": 12,
+      "maximum_unchecked_rows_used": 0,
+      "verified_embedding_block_count_range": null
+    }
+  },
+  "eight_token_gpu_probe": {
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "key": "07a4b8082a87ec6d",
+    "seconds": 5.31,
+    "token_count": 8,
+    "token_sha256": "5c02515d58cc42f424349431edf0f15933dc44146749ac8d62338755a9f138a4",
+    "prompt_sha256": "0f859d7ef97caeaeb13da91cf6acd0d55615b62c7d64f552f4fe15af3baacb24",
+    "dtype": "bfloat16",
+    "backend": "transformers"
+  },
+  "cache_check_replay_results": {
+    "B-primary-cache-replay.json": 8,
+    "A-primary-cache-replay.json": 13
+  },
+  "local_cpu_comparison": "cpu-pilot.json and native-weights.json; timing only",
+  "execution_limits": "Shared GPU acquired and released per batch. Per-batch command timeout 1500 seconds. The first full attempt encountered a shared-filesystem RPC stall after loading, exited with code 255 after 929.18 seconds, and supplied zero primary receipts. The original order, batch sizes and seed were retained across both verified accelerators.",
+  "raw_material": "Raw generation texts, token streams, execution transcripts and private infrastructure settings retained outside the redistributable bundle."
+}

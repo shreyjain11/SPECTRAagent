@@ -1,0 +1,20 @@
+{
+  "protocol": {
+    "url": "https://spectra.yashaektefaie.com/protocol.md",
+    "retrieved_utc": "2026-12-10T01:53:54.540857+00:00",
+    "http_status": 200,
+    "bytes": 38348,
+    "sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+    "provided_copy_sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+    "byte_identical_to_provided_copy": true
+  },
+  "finish": {
+    "url": "https://spectra.yashaektefaie.com/finish.md",
+    "retrieved_utc": "2026-12-10T02:31:54.840769+00:00",
+    "http_status": 200,
+    "bytes": 19698,
+    "sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+    "provided_copy_sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+    "byte_identical_to_provided_copy": true
+  }
+}

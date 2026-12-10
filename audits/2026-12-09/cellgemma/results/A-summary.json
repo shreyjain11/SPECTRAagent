@@ -1,0 +1,294 @@
+{
+  "additional_family_intervals": {
+    "E": [
+      -0.18047642240320677,
+      0.07218408863890122
+    ],
+    "H": [
+      0.006640597045176725,
+      0.01906062668391016
+    ],
+    "K": [
+      0.02844557444055746,
+      0.21584628241708995
+    ],
+    "R": [
+      0.011372560506369662,
+      0.04707059946616346
+    ],
+    "V": [
+      0.004135033217452136,
+      0.01966996485622238
+    ]
+  },
+  "coverage": {
+    "backend": [
+      "transformers"
+    ],
+    "cases": 97,
+    "eos_before_cap": 0,
+    "median_changed_readouts": 113.0,
+    "median_tokens": 256.0,
+    "no_valid_update": 0,
+    "verified_revision": [
+      "6212145e0131d3744171739ea5232afc6aaa7c76"
+    ]
+  },
+  "final_eight_candidate_intervals": {
+    "E": [
+      -0.18351515265416404,
+      0.0752502512700838
+    ],
+    "H": [
+      0.00650540933682345,
+      0.01913546575918169
+    ],
+    "K": [
+      0.02766090963584919,
+      0.21838532315410578
+    ],
+    "M": [
+      0.024622004365462236,
+      0.028805290969003087
+    ],
+    "R": [
+      0.010842247522519327,
+      0.04752084130422032
+    ],
+    "S": [
+      0.11824552156436857,
+      0.15027681706259657
+    ],
+    "S2": [
+      0.11824552156436857,
+      0.15027681706259657
+    ],
+    "V": [
+      0.004023592227641751,
+      0.019838395545231924
+    ]
+  },
+  "length_sensitivity": {
+    "baseline_recurrence_curve": "data/A-length-curves.tsv",
+    "budgets": [
+      256,
+      1024
+    ],
+    "cases": 12,
+    "early_stops_at_1024": 1,
+    "fixed_subset": "first 12 by frozen condition hash",
+    "identical_primary_token_prefixes": 12,
+    "interval": [
+      -0.01820971371303234,
+      -0.011447649572649576
+    ],
+    "mean_accuracy_change": -0.015248468345813495,
+    "other_metrics": {
+      "Delta MAE": {
+        "interval": [
+          0.003007743696037322,
+          0.004560490008216182
+        ],
+        "long": 0.03964206456478423,
+        "paired_change": 0.003937687329867808,
+        "short": 0.035704377234916415
+      },
+      "Pearson delta": {
+        "interval": [
+          -0.0741565231162334,
+          0.004872417731946935
+        ],
+        "long": 0.04262138211578375,
+        "paired_change": -0.027864901156817293,
+        "short": 0.07048628327260105
+      },
+      "Sign accuracy": {
+        "interval": [
+          -0.005468714545041992,
+          0.0007147719537099936
+        ],
+        "long": 0.5110959836623553,
+        "paired_change": -0.0018152938506920911,
+        "short": 0.5129112775130474
+      }
+    }
+  },
+  "profile": [
+    {
+      "interval": [
+        0.03679173338986684,
+        0.04228628643018041
+      ],
+      "mean": 0.03928790361649485,
+      "method": "Calibration mean",
+      "metric": "Delta MAE",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.03718772529159364,
+        0.04267517595517612
+      ],
+      "mean": 0.03967151428556701,
+      "method": "CellGemma",
+      "metric": "Delta MAE",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.03126609809136169,
+        0.03786882298032648
+      ],
+      "mean": 0.03423297951752577,
+      "method": "No change",
+      "metric": "Delta MAE",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.000339526776207045,
+        0.0004269888062371136
+      ],
+      "mean": 0.00038361066907216507,
+      "method": "CellGemma minus calibration",
+      "metric": "Delta MAE",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.0338645722004567,
+        0.10341977736666629
+      ],
+      "mean": 0.06730028717897937,
+      "method": "Calibration mean",
+      "metric": "Pearson delta",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.029909430133953693,
+        0.09361908135973027
+      ],
+      "mean": 0.06070742863306185,
+      "method": "CellGemma",
+      "metric": "Pearson delta",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        null,
+        null
+      ],
+      "mean": null,
+      "method": "No change",
+      "metric": "Pearson delta",
+      "n": 0,
+      "study": "A"
+    },
+    {
+      "interval": [
+        -0.010398975165237976,
+        -0.0031445600175815723
+      ],
+      "mean": -0.006592858545917527,
+      "method": "CellGemma minus calibration",
+      "metric": "Pearson delta",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.5071072213535224,
+        0.5263055963957903
+      ],
+      "mean": 0.5160439107835051,
+      "method": "Calibration mean",
+      "metric": "Sign accuracy",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.5068455783960052,
+        0.5254187436650343
+      ],
+      "mean": 0.5155119643505155,
+      "method": "CellGemma",
+      "metric": "Sign accuracy",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "mean": 0.5,
+      "method": "No change",
+      "metric": "Sign accuracy",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        -0.0010063332006443335,
+        -9.962718951889968e-05
+      ],
+      "mean": -0.0005319464329896942,
+      "method": "CellGemma minus calibration",
+      "metric": "Sign accuracy",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.9234055663480669,
+        0.953449715674227
+      ],
+      "mean": 0.9400931167628866,
+      "method": "Calibration mean",
+      "metric": "Within 0.10",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.9210042925170104,
+        0.9511437058258592
+      ],
+      "mean": 0.9377898843298969,
+      "method": "CellGemma",
+      "metric": "Within 0.10",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        0.9406215534590637,
+        0.9723835914867698
+      ],
+      "mean": 0.9584530381340206,
+      "method": "No change",
+      "metric": "Within 0.10",
+      "n": 97,
+      "study": "A"
+    },
+    {
+      "interval": [
+        -0.002656921854295529,
+        -0.0019495192938144374
+      ],
+      "mean": -0.0023032324329896894,
+      "method": "CellGemma minus calibration",
+      "metric": "Within 0.10",
+      "n": 97,
+      "study": "A"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "file": "arc-test.h5ad",
+  "file_columns": 18080,
+  "file_rows": 170846,
+  "role": "inputs",
+  "source_groups": [
+    {
+      "group": "@input_control",
+      "rows": 7621,
+      "source_ids_sha256": "d0819bbb9b8742ef9786fa99465e865dfba9948685f44fcdc13ec4b74adb5f4d"
+    },
+    {
+      "group": "@outcome_control2",
+      "rows": 7436,
+      "source_ids_sha256": "4bcfd44da31e3778a85d7325a7a83bcc3c0f0afa75a2a5d414798a4b9a60addb"
+    },
+    {
+      "group": "@outcome_control3",
+      "rows": 7569,
+      "source_ids_sha256": "c85a65c7969282635efce18aafb80e4b249018b100b3c628572222798e4a9a1d"
+    },
+    {
+      "group": "@outcome_control4",
+      "rows": 7741,
+      "source_ids_sha256": "89658b1b47f2d6139f3c4aa21432c7f3b3cec417da56900f8f47ab2221a43358"
+    }
+  ]
+}

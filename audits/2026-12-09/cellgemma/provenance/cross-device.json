@@ -1,0 +1,34 @@
+{
+  "source": "Run controller compute update, checked against the retained primary receipts and independent exact repeats.",
+  "attested_peer_validation": {
+    "model": "same full checkpoint, native runner, BF16, frozen batches and identical seed resets",
+    "initial_K562_primary_cases": 8,
+    "matching_tokens": 2048
+  },
+  "import_rule": "Complete disjoint batches, with the checkpoint, case identifiers, prompts and token hashes checked. Overlapping native batches are compared by complete streams.",
+  "H1_primary_origin": {
+    "main_GPU_offsets_half_open": [
+      0,
+      36
+    ],
+    "peer_GPU_offsets_half_open": [
+      36,
+      100
+    ]
+  },
+  "H1_1024": "Two prespecified peer batches; all 12 prefixes are checked against the audited primary outputs.",
+  "K562_cached_primary": "The main polling controller found the last 13 results already present. Both entire batches were subsequently re-executed from full weights.",
+  "K562_8192": "Main GPU completed both fixed batches. The coordinator also scheduled the four-case second batch on the peer.",
+  "direct_repeat_artifacts": [
+    "provenance/A-primary-cache-replay.json",
+    "provenance/B-primary-cache-replay.json"
+  ],
+  "all_scored_token_and_decoder_checks": [
+    "provenance/A-token-check.json",
+    "provenance/B-token-check.json",
+    "provenance/A-publisher-token-check.json",
+    "provenance/A-decoder-check.json",
+    "provenance/B-decoder-check.json",
+    "provenance/A-publisher-decoder-check.json"
+  ]
+}

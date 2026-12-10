@@ -1,0 +1,80 @@
+{
+  "A": {
+    "all_primary_level_scores_reconstructed": 485,
+    "common_nuisance_strata": 11,
+    "conditions": 97,
+    "diagnostic_scope": "Matched and upper-expression intervals are supplementary checks on previously frozen comparisons.",
+    "evaluated_coordinates": 712476,
+    "level_readouts": [
+      1569,
+      1187,
+      1822,
+      1167,
+      1601
+    ],
+    "readouts": 7346,
+    "reconstructed": {
+      "expression and noise matched": {
+        "endpoint_difference": 0.10683752298726698,
+        "interval_99_375": [
+          0.09560029354278216,
+          0.12048971726884755
+        ]
+      },
+      "high basal expression": {
+        "endpoint_difference": 0.10677657683720462,
+        "interval_99_375": [
+          0.0946027805443669,
+          0.12249440741501266
+        ]
+      },
+      "primary": {
+        "endpoint_difference": 0.13266683451428915,
+        "interval_99_375": [
+          0.11824552161897683,
+          0.15027681713264962
+        ]
+      }
+    },
+    "study": "A"
+  },
+  "B": {
+    "all_primary_level_scores_reconstructed": 500,
+    "common_nuisance_strata": 5,
+    "conditions": 100,
+    "diagnostic_scope": "Matched and upper-expression intervals are supplementary checks on previously frozen comparisons.",
+    "evaluated_coordinates": 1778200,
+    "level_readouts": [
+      3640,
+      3539,
+      3477,
+      2073,
+      5054
+    ],
+    "readouts": 17783,
+    "reconstructed": {
+      "expression and noise matched": {
+        "endpoint_difference": 0.11630692920136523,
+        "interval_99_375": [
+          0.07759019227619711,
+          0.15752861026152143
+        ]
+      },
+      "high basal expression": {
+        "endpoint_difference": 0.13028956783739512,
+        "interval_99_375": [
+          0.0901941511476002,
+          0.17273855467022972
+        ]
+      },
+      "primary": {
+        "endpoint_difference": 0.14260263236359053,
+        "interval_99_375": [
+          0.09759115757821218,
+          0.19072674086713656
+        ]
+      }
+    },
+    "study": "B"
+  }
+}

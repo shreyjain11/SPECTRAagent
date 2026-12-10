@@ -1,0 +1,9 @@
+# Descriptive check at the model card's token budget
+
+The 256-token K562 run reached the cap on 97 of 97 conditions. On its fixed 12-case length panel, 11 of 12 outputs reached 1,024 tokens. The published model card's example sets the cap to 8,192. This motivates a descriptive K562 check of the effect of allowing the model to complete its response.
+
+This plan was written after K562 primary and length results and after the signed H1 opening. The H1 primary generation was in progress. H1 primary scores and accuracy curves had not been examined. The additional check uses exactly the same 12 K562 cases, official weights, seed resets, sampling parameters, groups of eight and four, paired reconstruction, direct-readout exclusion and two fixed baselines. No additional H1 evaluation forms part of this check. The selected 12 were fixed by the original condition hash before measuring any K562 accuracy.
+
+Generate up to 8,192 tokens with the original EOS and end-of-turn rules. Use the allocated GPU lock in two separate batches. The measured 256-token generation time was about 27 seconds per batch of eight, implying about 15 minutes at 8,192 tokens before loading, with bounded variation from context length. Allocate up to 25 minutes per initial batch. Record any incomplete batch or changed prefix. Preserve all 12 outcomes. Compare the capped token streams, fraction naturally terminated, within-0.10 accuracy, mean absolute error, sign accuracy, and Pearson delta at all three budgets. Report paired 99% percentile intervals over the 12 conditions as descriptive uncertainty. Retain the five-level recurrence curve with its original five assignments.
+
+The fixed 256-token test controls acceptance. This additional result describes generation length in this small development sample. It supplies no external confirmation for the 8,192-token setting and cannot change the original testing decisions.

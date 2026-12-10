@@ -1,0 +1,30 @@
+{
+  "accuracy_within_0.10": 0.9716814159292035,
+  "backend": "llama.cpp-b13132",
+  "dtype": "bfloat16",
+  "key": "07a4b8082a87ec6d",
+  "measured_readouts": 7345,
+  "observed_shift_pearson": 0.03227920373639595,
+  "prompt_sha256": "0f859d7ef97caeaeb13da91cf6acd0d55615b62c7d64f552f4fe15af3baacb24",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "runtime_stop": "Mac CPU BF16 throughput measured at 0.0445 generated tokens/s; moved batch evaluation to coordinated GPU.",
+  "seconds": 613.7,
+  "status": "feasibility only; one first-by-hash condition, 8 generated tokens",
+  "stopped": false,
+  "timings": {
+    "cache_n": 0,
+    "predicted_ms": 157298.447,
+    "predicted_n": 8,
+    "predicted_per_second": 0.04450139294763667,
+    "predicted_per_token_ms": 22471.206714285712,
+    "prompt_ms": 456154.489,
+    "prompt_n": 4479,
+    "prompt_per_second": 9.819041811512239,
+    "prompt_per_token_ms": 101.84293123465059
+  },
+  "token_count": 8,
+  "token_sha256": "203c9e26d53d4476fb105852f5e0c1cbec70ca5a5270dd79810b137859ee752f",
+  "updated_readouts": 4,
+  "used_for_axis_acceptance": false,
+  "valid_signed_mentions": 4
+}

@@ -1,0 +1,14 @@
+{
+  "all_cross_dataset_condition_pairs": 9700,
+  "development": "Replogle 2022, K562 day-8 genome-wide screen",
+  "independent_measurement_lineage": true,
+  "maximum_for_matching_condition_identities": 0.4576155460463359,
+  "maximum_observed_cross_dataset_profile_correlation": 0.4576155460463359,
+  "pearson_over_0.99": 0,
+  "replication": "Arc 2025, H1 embryonic stem cells",
+  "same_donor_or_cell_line": false,
+  "scope": "independently collected cells and measured responses conditional on a substantially shared finite perturbation library",
+  "selection": "H1 chosen before K562 outcome assessment; see frozen/chronology.jsonl and frozen/confirmation.json",
+  "shared_condition_identities": 97,
+  "shared_measured_readouts_for_check": 6962
+}

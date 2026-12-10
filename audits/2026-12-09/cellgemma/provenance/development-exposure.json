@@ -1,0 +1,40 @@
+{
+  "matched_directional_recurrence_original_mean_baseline": {
+    "far": 0.50580506,
+    "near": 0.536487068
+  },
+  "tolerance_baselines": {
+    "Calibration mean": {
+      "far": 0.857785394,
+      "near": 0.982688135
+    },
+    "No change": {
+      "far": 0.919208175,
+      "near": 0.984510567
+    },
+    "Untreated placebo": {
+      "far": 0.943594646,
+      "near": 0.982753126
+    }
+  },
+  "continuous_error_baselines": {
+    "Calibration mean": {
+      "far": 0.05378034942,
+      "near": 0.02867131588
+    },
+    "No change": {
+      "far": 0.04318755816,
+      "near": 0.02631274255
+    },
+    "Untreated placebo": {
+      "far": 0.03914643363,
+      "near": 0.02774874299
+    }
+  },
+  "baseline_file_sha256": {
+    "A-curves.tsv.gz": "b421dfe365e5bf77a816a88ed71e451534d2f72c8430c6e19ef4afb1525c7343",
+    "A-S-curves.tsv": "9699de72d8f827ac759114d42433c6146f5f82d1fff1e7d436b84c61c94f3c5b",
+    "A-M-curves.tsv": "7af4160070b53d67262d7497d1cd8a5c099b75f2a11db49699914ee3f7256302"
+  },
+  "provenance": "Baseline-only snapshots for K562. R was inspected before S and S2, the tolerance baseline before M, and the continuous-error baseline after M was frozen. No H1 test perturbation outcomes used."
+}

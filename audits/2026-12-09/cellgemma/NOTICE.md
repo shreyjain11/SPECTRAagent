@@ -1,0 +1,9 @@
+# Attribution
+
+The K562 data are from Replogle et al., *Mapping information-rich genotype–phenotype landscapes with genome-scale Perturb-seq*, Cell (2022). The archived day-6 essential and day-8 genome-wide pseudobulks are distributed under CC BY 4.0. This analysis transforms those measurements into normalized shifts, anonymous per-condition scores and aggregate summaries. [Original study](https://doi.org/10.1016/j.cell.2022.05.013) · [Versioned archive](https://doi.org/10.6084/m9.figshare.20029387.v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Arc Institute generated the 2025 Virtual Cell Challenge H1 hESC data. The institute designates this dataset CC0 1.0. This audit uses the challenge training and held-out test matrices and all three split manifests. [Virtual Cell Atlas](https://arcinstitute.org/tools/virtualcellatlas) · [Source repository](https://github.com/ArcInstitute/arc-virtual-cell-atlas/tree/fae0c04a95ce2e175d6ab6301535136377cb1629/virtual-cell-challenge)
+
+Google DeepMind and collaborators released CellGemma E4B and its numerical decoders. The prompt template and reconstruction math follow their Apache-2.0 model example. The audit redistributes its own measurements of the model, source identifiers and compact derived numerical evidence. [Pinned model release](https://huggingface.co/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76) · [Technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) · [Apache 2.0 license text](provenance/Apache-2.0.txt)
+
+The SPECTRA protocol and finish review are credited to their publisher. Checksums and live retrieval evidence appear in the review. [Protocol](https://spectra.yashaektefaie.com/protocol.md) · [Finish review](https://spectra.yashaektefaie.com/finish.md)

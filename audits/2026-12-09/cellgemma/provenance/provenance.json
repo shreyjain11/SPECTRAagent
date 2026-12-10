@@ -1,0 +1,170 @@
+{
+  "Arc_docs": "https://github.com/ArcInstitute/arc-virtual-cell-atlas/blob/fae0c04a95ce2e175d6ab6301535136377cb1629/virtual-cell-challenge/README.md",
+  "access": {
+    "Arc": "CC0 1.0 per Arc Virtual Cell Atlas; external retrieval",
+    "Replogle": "CC BY 4.0, Replogle et al.; external retrieval",
+    "model": "Apache-2.0; weights and decoder files retrieved by immutable commit, omitted here"
+  },
+  "figshare": "https://doi.org/10.6084/m9.figshare.20029387.v1",
+  "inference_reference": "https://huggingface.co/google/cellgemma-e4b/blob/6212145e0131d3744171739ea5232afc6aaa7c76/README.md",
+  "known_gaps": [
+    "Entire internal fine-tuning manifest and private QC loader are unavailable.",
+    "Membership of the external day-6 calibration measurements in supervised fine-tuning is unknown.",
+    "CellGemma pretraining contains broad single-cell and text corpora; no universal pretraining-absence claim.",
+    "Scope is fixed measured readouts and two historical screens; target identities partly recur."
+  ],
+  "model": "google/cellgemma-e4b",
+  "model_page": "https://deepmind.google/models/gemma/cellgemma/",
+  "original_K562_study": "https://doi.org/10.1016/j.cell.2022.05.013",
+  "raw_logs": "private, outside this package",
+  "retrieval": "python scripts/retrieve.py --source <source-cache> --weights <weights-cache>",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "source_files": [
+    {
+      "bytes": 11950739168,
+      "cache_name": "arc-test.h5ad",
+      "role": "measurements and record identifiers",
+      "sha256": "ba5ce66729e4c8e50b6f147c7d73d3f9f28f76c91fa43ff33e3f6bc2ed831f03",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/test/adata_Test.h5ad?generation=1765905295402700"
+    },
+    {
+      "bytes": 15482497461,
+      "cache_name": "arc-train.h5ad",
+      "role": "measurements and record identifiers",
+      "sha256": "a09977104fefb622368ca74b50c9d3c1e891733e6c83db07acfca49b0219c02b",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/train/adata_Training.h5ad?generation=1765904883947296"
+    },
+    {
+      "bytes": 11402,
+      "cache_name": "figshare.json",
+      "role": "publisher parameters or metadata",
+      "sha256": "4d7abba9bdedf8b8484aab0aacdce9fbbb21b32fb10b6ef62c633385449f8968",
+      "url": "https://api.figshare.com/v2/articles/20029387/versions/1"
+    },
+    {
+      "bytes": 374587922,
+      "cache_name": "k562-bulk.h5ad",
+      "role": "measurements and record identifiers",
+      "sha256": "7cec96b3b76169abbf6b6ab9d10bf00d71d942d89e63292351f745e130b154db",
+      "url": "https://api.figshare.com/v2/file/download/35774443"
+    },
+    {
+      "bytes": 68,
+      "cache_name": "k562-config.json",
+      "role": "publisher parameters or metadata",
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/k562/config.json"
+    },
+    {
+      "bytes": 590062,
+      "cache_name": "k562-mean_delta_global.json",
+      "role": "publisher parameters or metadata",
+      "sha256": "4ad1790a79ce45ee77a1b6b6d022492433d4837a11a8b2e758e969acbfb3d69c",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/k562/mean_delta_global.json"
+    },
+    {
+      "bytes": 12100,
+      "cache_name": "k562-model.safetensors",
+      "role": "publisher parameters or metadata",
+      "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/k562/model.safetensors"
+    },
+    {
+      "bytes": 79766954,
+      "cache_name": "k562-ref.h5ad",
+      "role": "measurements and record identifiers",
+      "sha256": "80de95e54fcbca0e0537d569b43ec92fde6bd0482801505504baebe3118dcadf",
+      "url": "https://api.figshare.com/v2/file/download/35773070"
+    },
+    {
+      "bytes": 30786275,
+      "cache_name": "kg.json",
+      "role": "model-supplied descriptor and externally inspectable graph",
+      "sha256": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/kg_sentences.json"
+    },
+    {
+      "bytes": 28148,
+      "cache_name": "model-card.md",
+      "role": "model, split or processing documentation",
+      "sha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663",
+      "url": "https://huggingface.co/google/cellgemma-e4b/raw/6212145e0131d3744171739ea5232afc6aaa7c76/README.md"
+    },
+    {
+      "bytes": 11724,
+      "cache_name": "model-tree.json",
+      "role": "pinned model-file inventory",
+      "sha256": "ddb089e51583eaa87cee95e3f97075b4a490734e966a6ec9d367aabd61ac02df",
+      "url": "https://huggingface.co/api/models/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76?recursive=true&expand=false"
+    },
+    {
+      "bytes": 18031525,
+      "cache_name": "paper.pdf",
+      "role": "model, split or processing documentation",
+      "sha256": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
+      "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+    },
+    {
+      "bytes": 1894,
+      "cache_name": "pert_counts_Test.csv",
+      "role": "checkpoint-anchored split manifest; only target_gene used",
+      "sha256": "c4f0ba439d7c3121562ca1f79fa3854d8f96fc7c3de24dca23eb9e7c41c8923a",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/test/pert_counts_Test.csv?generation=1765906557881304"
+    },
+    {
+      "bytes": 2824,
+      "cache_name": "pert_counts_Training.csv",
+      "role": "checkpoint-anchored split manifest; only target_gene used",
+      "sha256": "633d202be221418bdbac16efd8cb169666de0ef6469a4e9bfdfb64666ea81a89",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/train/pert_counts_Training.csv?generation=1765906581937013"
+    },
+    {
+      "bytes": 978,
+      "cache_name": "pert_counts_Validation.csv",
+      "role": "checkpoint-anchored split manifest; only target_gene used",
+      "sha256": "9da5dec8c25aff1bddc01cf76897cf94ec65f8f877beee29482c543bf1e7e43b",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/validation/pert_counts_Validation.csv?generation=1765906468730692"
+    },
+    {
+      "bytes": 68,
+      "cache_name": "vcc-config.json",
+      "role": "publisher parameters or metadata",
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/vcc/config.json"
+    },
+    {
+      "bytes": 617673,
+      "cache_name": "vcc-mean_delta_global.json",
+      "role": "publisher parameters or metadata",
+      "sha256": "60a249dce136279f255bbd0893ad2b22b3a5a08ad4ec6503e22d9287443dfa9b",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/vcc/mean_delta_global.json"
+    },
+    {
+      "bytes": 12100,
+      "cache_name": "vcc-model.safetensors",
+      "role": "publisher parameters or metadata",
+      "sha256": "932aa16f3afadb9a5498d41fb8b4b87f398cfa9750488df62916e4657bfc4036",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/vcc/model.safetensors"
+    }
+  ],
+  "weights": [
+    {
+      "bytes": 4953075430,
+      "path": "model-00001-of-00003.safetensors",
+      "sha256": "d32c67754e1bf17fe98d5905fe069f31e4d713dd22851bb8e45ee54ff8bbe5b9",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/model-00001-of-00003.safetensors"
+    },
+    {
+      "bytes": 6069289112,
+      "path": "model-00002-of-00003.safetensors",
+      "sha256": "1169c1e380b2058920ef491f7d2ce07349d29ff0d7e8b7d628b65a287eeed088",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/model-00002-of-00003.safetensors"
+    },
+    {
+      "bytes": 4438775486,
+      "path": "model-00003-of-00003.safetensors",
+      "sha256": "8ca25d2f8050af10a6837ff7b281f2e7a890b800f39284ec2c50687eeb5bae37",
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/model-00003-of-00003.safetensors"
+    }
+  ]
+}

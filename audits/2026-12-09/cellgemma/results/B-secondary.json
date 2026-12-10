@@ -1,0 +1,36 @@
+{
+  "calibration_half_rank_correlation": 0.900556997430892,
+  "calibration_halves": [
+    {
+      "counts": [
+        3281,
+        3598,
+        3259,
+        1585,
+        6060
+      ],
+      "observed_gap": 0.1440663931114047,
+      "reference_conditions": 75
+    },
+    {
+      "counts": [
+        3743,
+        2883,
+        4495,
+        1177,
+        5485
+      ],
+      "observed_gap": 0.13868847966652023,
+      "reference_conditions": 75
+    }
+  ],
+  "conditional_99_interval": [
+    -0.0004792710289406922,
+    0.0026555420933392347
+  ],
+  "matched_pearson": 0.15193595804855525,
+  "other_condition_pearson": 0.15093614957332085,
+  "paired_difference": 0.0009998084752343974,
+  "study": "B",
+  "wrong_condition_comparisons": 9900
+}

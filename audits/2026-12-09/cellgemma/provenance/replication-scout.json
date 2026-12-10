@@ -1,0 +1,48 @@
+{
+  "selected_before_evaluation": "Arc H1; fixed 100 official test conditions, distinct experimental collection and matching released decoder. No outcomes from any alternative dataset used to choose it.",
+  "RPE1_alternative_metadata_only": {
+    "source": "https://api.figshare.com/v2/file/download/35775581",
+    "sha256": "603c655f1cfa41d649baf3ae63fca224cc11f297e40d4ed59d390b1e8d2e2db2",
+    "Arc_fixed_training_validation_test_overlap": [
+      50,
+      18,
+      31
+    ],
+    "minimum_for_readout_axes": 75,
+    "perturbed_rows_read": 0,
+    "decision": "Below the frozen condition support"
+  },
+  "other_public_routes": {
+    "X_Atlas_Orion": "HCT116 and HEK293T have genome-wide human measurements. Neither cell line has a matching released CellGemma decoder. Using a transferred decoder would test a different deployment. Metadata only.",
+    "Orion_source": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion",
+    "Nadig_HepG2_and_Jurkat": {
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667",
+      "metadata_screen": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/tree/5119439699a8a02b0f6ebe593cf0dd373891bd37",
+      "processed_context_split_intersections": {
+        "hepg2": {
+          "Training": 22,
+          "Validation": 6,
+          "Test": 20
+        },
+        "jurkat": {
+          "Training": 36,
+          "Validation": 14,
+          "Test": 25
+        }
+      },
+      "numeric_phenotypes_inspected": false,
+      "limitation": "The available processed identifier panels are each below 75. Counts refer to this preprocessed release; full GEO files would require their own screen if independently needed."
+    },
+    "X_Atlas_Pisces_HepG2": {
+      "model_compatible_cell_line": true,
+      "primary_repository": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Pisces/tree/8ace335dfe4d23d8fb36cf0df55f7a643991475e",
+      "complete_file_inventory": [
+        ".gitattributes",
+        "LICENSE.md",
+        "README.md"
+      ],
+      "outcomes_accessed": false,
+      "status": "Publisher repository announces planned data uploads. No numeric HepG2 matrix at this revision."
+    }
+  }
+}

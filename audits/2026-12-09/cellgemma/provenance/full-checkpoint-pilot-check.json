@@ -1,0 +1,16 @@
+{
+  "study": "A",
+  "condition_code": "07a4b8082a87ec6d",
+  "purpose": "Numerical-path verification only; first-by-hash 8-token pilot",
+  "checkpoint": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "prompt_sha256": "0f859d7ef97caeaeb13da91cf6acd0d55615b62c7d64f552f4fe15af3baacb24",
+  "verified_lookup_token_sha256": "5c02515d58cc42f424349431edf0f15933dc44146749ac8d62338755a9f138a4",
+  "full_shard_token_sha256": "5c02515d58cc42f424349431edf0f15933dc44146749ac8d62338755a9f138a4",
+  "equal_token_stream": true,
+  "verified_lookup_count": {
+    "unique_token_ids": 1107,
+    "available_blocks": 405,
+    "unchecked_rows_used": 0
+  },
+  "published_perturbation_outcomes_used": false
+}

@@ -1,0 +1,3 @@
+study	conditions	assay_unit	condition_measurement_units	min_units_per_condition	median_units_per_condition	max_units_per_condition	calibration_conditions	readouts	direct_coordinates_omitted	scored_condition_readout_pairs	reference_control_units	input_control_units	outcome_control_units
+A	97	promoter pseudobulk	102	1	1.0	2	35	7346	86	712476	14	113	356
+B	100	cell	132670	67	1141.5	4074	150	17783	100	1778200	7809	7621	22746

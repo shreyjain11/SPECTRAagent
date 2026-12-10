@@ -1,0 +1,245 @@
+{
+  "ambiguous_evaluation_symbols": [],
+  "ambiguous_reference_symbols": [],
+  "assayed": 18080,
+  "common_training_conditions": 150,
+  "gates": {
+    "E": {
+      "discrete_values": 88,
+      "distinct_conditions": 100,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.7003595132743363,
+          "median": 0.6404452433628318,
+          "min": 0.4311117256637168,
+          "units": 20
+        },
+        {
+          "level": 2,
+          "max": 0.8176714601769911,
+          "median": 0.7879563053097345,
+          "min": 0.7275995575221239,
+          "units": 20
+        },
+        {
+          "level": 3,
+          "max": 0.874087389380531,
+          "median": 0.8582134955752212,
+          "min": 0.8260232300884955,
+          "units": 20
+        },
+        {
+          "level": 4,
+          "max": 0.9625276548672567,
+          "median": 0.9194413716814159,
+          "min": 0.8790652654867257,
+          "units": 20
+        },
+        {
+          "level": 5,
+          "max": 0.999695796460177,
+          "median": 0.9859513274336282,
+          "min": 0.9649059734513274,
+          "units": 20
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.14662849054668742,
+      "resolution": 0.001,
+      "tied_units": 24,
+      "unknown": 0
+    },
+    "H": {
+      "discrete_values": 52,
+      "distinct_conditions": 100,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "units": 3366
+        },
+        {
+          "level": 2,
+          "max": 0.02,
+          "median": 0.013333333333333334,
+          "min": 0.006666666666666667,
+          "units": 3143
+        },
+        {
+          "level": 3,
+          "max": 0.07333333333333333,
+          "median": 0.04666666666666667,
+          "min": 0.02666666666666667,
+          "units": 4295
+        },
+        {
+          "level": 4,
+          "max": 0.14,
+          "median": 0.10666666666666667,
+          "min": 0.08,
+          "units": 3436
+        },
+        {
+          "level": 5,
+          "max": 0.5266666666666666,
+          "median": 0.2,
+          "min": 0.14666666666666667,
+          "units": 3543
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.033488000000000004,
+      "resolution": 0.01,
+      "tied_units": 17778,
+      "unknown": 0
+    },
+    "K": {
+      "discrete_values": 36,
+      "distinct_conditions": 100,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.02702702702702703,
+          "median": 0.0,
+          "min": 0.0,
+          "units": 24
+        },
+        {
+          "level": 2,
+          "max": 0.05555555555555555,
+          "median": 0.05,
+          "min": 0.02857142857142857,
+          "units": 17
+        },
+        {
+          "level": 3,
+          "max": 0.1,
+          "median": 0.08108108108108109,
+          "min": 0.058823529411764705,
+          "units": 17
+        },
+        {
+          "level": 4,
+          "max": 0.1935483870967742,
+          "median": 0.13142857142857142,
+          "min": 0.1111111111111111,
+          "units": 22
+        },
+        {
+          "level": 5,
+          "max": 0.7391304347826086,
+          "median": 0.455026455026455,
+          "min": 0.21212121212121213,
+          "units": 20
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.1403860916187925,
+      "resolution": 0.005,
+      "tied_units": 82,
+      "unknown": 0
+    },
+    "R": {
+      "discrete_values": 52,
+      "distinct_conditions": 100,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "units": 3366
+        },
+        {
+          "level": 2,
+          "max": 0.02,
+          "median": 0.013333333333333334,
+          "min": 0.006666666666666667,
+          "units": 3143
+        },
+        {
+          "level": 3,
+          "max": 0.07333333333333333,
+          "median": 0.04666666666666667,
+          "min": 0.02666666666666667,
+          "units": 4295
+        },
+        {
+          "level": 4,
+          "max": 0.14,
+          "median": 0.10666666666666667,
+          "min": 0.08,
+          "units": 3436
+        },
+        {
+          "level": 5,
+          "max": 0.5266666666666666,
+          "median": 0.2,
+          "min": 0.14666666666666667,
+          "units": 3543
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.033488000000000004,
+      "resolution": 0.01,
+      "tied_units": 17778,
+      "unknown": 0
+    },
+    "V": {
+      "discrete_values": 856,
+      "distinct_conditions": 100,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.20107853982300886,
+          "median": 0.10365044247787611,
+          "min": 0.024751106194690266,
+          "units": 3559
+        },
+        {
+          "level": 2,
+          "max": 0.4024889380530973,
+          "median": 0.30196349557522123,
+          "min": 0.20204646017699116,
+          "units": 3556
+        },
+        {
+          "level": 3,
+          "max": 0.6024612831858407,
+          "median": 0.5026686946902654,
+          "min": 0.40257190265486725,
+          "units": 3556
+        },
+        {
+          "level": 4,
+          "max": 0.8014657079646018,
+          "median": 0.7021294247787611,
+          "min": 0.602516592920354,
+          "units": 3551
+        },
+        {
+          "level": 5,
+          "max": 0.9999723451327434,
+          "median": 0.9010785398230089,
+          "min": 0.801521017699115,
+          "units": 3561
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.033488000000000004,
+      "resolution": 0.001,
+      "tied_units": 17783,
+      "unknown": 0
+    }
+  },
+  "readouts": 17783,
+  "reference_conditions": 150,
+  "scored_candidate_counts": 100,
+  "source_split_training_ids": 150,
+  "study": "B",
+  "unique_eligible": 17783,
+  "unmeasured_test_keys": []
+}

@@ -1,0 +1,59 @@
+{
+  "audit_id": "cellgemma-e4b-retrospective-k562-h1-20261209",
+  "model": "google/cellgemma-e4b",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "analysis": "new audit calculation",
+  "primary_generated_tokens": 256,
+  "resampling_unit": "unique perturbation in each experiment",
+  "bootstrap_resamples": 12000,
+  "endpoint_interval_coverage": 0.99375,
+  "planned_candidates": [
+    "R",
+    "H",
+    "V",
+    "K",
+    "E",
+    "S",
+    "S2",
+    "M"
+  ],
+  "confirmatory_candidates": {
+    "S2": {
+      "frozen_claim": "Higher basal-state recurrence in the matched calibration bank predicts at least ten percentage points greater accuracy within 0.10 log units, with the uniform tie-preserving eight-level sensitivity.",
+      "replicated": true,
+      "panels": {
+        "A": {
+          "role": "development",
+          "conditions": 97,
+          "effect": 0.13266683451428915,
+          "interval": [
+            0.11824552156436857,
+            0.15027681706259657
+          ],
+          "failed_checks": "",
+          "disposition": "discovery supported, sent to frozen independent test",
+          "curve": "data/A-S-curves.tsv",
+          "decision": "results/A-S2-decision.json"
+        },
+        "B": {
+          "role": "confirmation",
+          "conditions": 100,
+          "effect": 0.14260263236359053,
+          "interval": [
+            0.09759115755371875,
+            0.19072674087143746
+          ],
+          "failed_checks": "",
+          "disposition": "replicated for the frozen comparison",
+          "curve": "data/B-S-curves.tsv",
+          "decision": "results/B-S2-decision.json"
+        }
+      }
+    }
+  },
+  "full_attempt_ledger": "results/axis-ledger.tsv",
+  "scope": "Two independently collected human screens, fixed readout populations and calibration banks, substantially shared perturbation identities, one decoding seed.",
+  "independence": "provenance/independence.json",
+  "freeze": "frozen/confirmation.json",
+  "overall_accuracy": "results/profile-metrics.tsv"
+}

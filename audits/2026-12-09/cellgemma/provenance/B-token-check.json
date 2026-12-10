@@ -1,0 +1,22 @@
+{
+  "study": "B",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "config_top_k": 64,
+  "config_top_p": 0.95,
+  "checks": [
+    {
+      "budget": 256,
+      "conditions": 100,
+      "decoded_tokens": 25600,
+      "valid_end_markers": 0,
+      "text_or_hash_mismatches": 0
+    },
+    {
+      "budget": 1024,
+      "conditions": 12,
+      "decoded_tokens": 12288,
+      "valid_end_markers": 0,
+      "text_or_hash_mismatches": 0
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "8192_minus_shorter": {
+    "1024": {
+      "Delta MAE": {
+        "interval99": [
+          0.01700828564466447,
+          0.03610580292766668
+        ],
+        "mean": 0.02726604316421093
+      },
+      "Pearson delta": {
+        "interval99": [
+          -0.04373529997151761,
+          0.018425591562651774
+        ],
+        "mean": -0.012480632828256491
+      },
+      "Sign accuracy": {
+        "interval99": [
+          -0.006818867710460636,
+          0.004787894259133194
+        ],
+        "mean": -0.0012480145223508071
+      },
+      "Within 0.10": {
+        "interval99": [
+          -0.10894054912638984,
+          -0.05346029044701614
+        ],
+        "mean": -0.0834581347855684
+      }
+    },
+    "256": {
+      "Delta MAE": {
+        "interval99": [
+          0.020300707398203284,
+          0.04016466169380027
+        ],
+        "mean": 0.03120373049407875
+      },
+      "Pearson delta": {
+        "interval99": [
+          -0.11516066104836291,
+          0.02051069501603405
+        ],
+        "mean": -0.04034553398507378
+      },
+      "Sign accuracy": {
+        "interval99": [
+          -0.010857953256183363,
+          0.004288745178125681
+        ],
+        "mean": -0.003063308373042898
+      },
+      "Within 0.10": {
+        "interval99": [
+          -0.1246995688677105,
+          -0.06625811209439535
+        ],
+        "mean": -0.09870660313138191
+      }
+    }
+  },
+  "budget_or_baseline_means": {
+    "1024": {
+      "Delta MAE": 0.03964206456478423,
+      "Pearson delta": 0.04262138211578375,
+      "Sign accuracy": 0.5110959836623553,
+      "Within 0.10": 0.9440435670524167
+    },
+    "256": {
+      "Delta MAE": 0.035704377234916415,
+      "Pearson delta": 0.07048628327260105,
+      "Sign accuracy": 0.5129112775130474,
+      "Within 0.10": 0.9592920353982302
+    },
+    "8192": {
+      "Delta MAE": 0.06690810772899516,
+      "Pearson delta": 0.03014074928752725,
+      "Sign accuracy": 0.5098479691400045,
+      "Within 0.10": 0.8605854322668484
+    },
+    "Calibration mean": {
+      "Delta MAE": 0.03535324852270642,
+      "Pearson delta": 0.07626326211058948,
+      "Sign accuracy": 0.5131041524846834,
+      "Within 0.10": 0.9614136600862264
+    },
+    "No change": {
+      "Delta MAE": 0.029833511148342654,
+      "Pearson delta": null,
+      "Sign accuracy": 0.5,
+      "Within 0.10": 0.9766394372589063
+    }
+  },
+  "conditions": 12,
+  "end_markers": 3,
+  "matching_1024_prefixes": 12,
+  "matching_primary_prefixes": 12,
+  "maximum_budget": 8192,
+  "median_tokens": 8192.0,
+  "role": "descriptive K562 development check, 12 conditions fixed in original design",
+  "source_specification": "frozen/publisher_length.md",
+  "token_count_range": [
+    522,
+    8192
+  ]
+}

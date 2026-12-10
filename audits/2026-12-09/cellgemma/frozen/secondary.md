@@ -1,0 +1,5 @@
+# Secondary diagnostics
+
+Before either full target-model panel was scored, two diagnostics were fixed. They characterize interpretation of the original decisions. Evaluate numerical sensitivity of the recurrence feature by splitting the matched calibration conditions in two in stable hash order, recomputing basal-state recurrence and reassigning five midrank levels in each half. Keep the actual model predictions fixed. Report missing levels, readout-rank agreement and endpoint gaps. This checks the stability of the readout predictor under less prior data.
+
+Compare each condition's measured shift with every condition's model prediction in its own screen, withholding the measured condition's direct readout each time. Report the matched Pearson delta and the average across other conditions, with a query-cluster bootstrap for their paired difference conditional on the same frozen prediction pool. This tests condition specificity, a stronger question than the prediction of absolute accuracy by readout difficulty.

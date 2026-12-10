@@ -1,0 +1,255 @@
+{
+  "ambiguous_evaluation_symbols": [
+    "HSPA14",
+    "TBCE"
+  ],
+  "ambiguous_reference_symbols": [
+    "HSPA14",
+    "TBCE"
+  ],
+  "assayed": 8248,
+  "common_training_conditions": 150,
+  "gates": {
+    "E": {
+      "discrete_values": 87,
+      "distinct_conditions": 97,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.30959020368574197,
+          "median": 0.16840446168768186,
+          "min": 0.025036372453928226,
+          "units": 18
+        },
+        {
+          "level": 2,
+          "max": 0.48914888457807953,
+          "median": 0.42792192046556743,
+          "min": 0.34135548011639183,
+          "units": 18
+        },
+        {
+          "level": 3,
+          "max": 0.6816804073714839,
+          "median": 0.5755334626576141,
+          "min": 0.5064864209505334,
+          "units": 18
+        },
+        {
+          "level": 4,
+          "max": 0.8299587778855481,
+          "median": 0.7375121241513094,
+          "min": 0.6974418040737148,
+          "units": 18
+        },
+        {
+          "level": 5,
+          "max": 0.9872090203685742,
+          "median": 0.936226964112512,
+          "min": 0.8485087293889427,
+          "units": 18
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.15456,
+      "resolution": 0.001,
+      "tied_units": 6,
+      "unknown": 7
+    },
+    "H": {
+      "discrete_values": 48,
+      "distinct_conditions": 97,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.03333333333333333,
+          "median": 0.013333333333333334,
+          "min": 0.0,
+          "units": 1583
+        },
+        {
+          "level": 2,
+          "max": 0.07333333333333333,
+          "median": 0.05333333333333334,
+          "min": 0.04,
+          "units": 1424
+        },
+        {
+          "level": 3,
+          "max": 0.11333333333333333,
+          "median": 0.09333333333333334,
+          "min": 0.08,
+          "units": 1240
+        },
+        {
+          "level": 4,
+          "max": 0.17333333333333334,
+          "median": 0.14666666666666667,
+          "min": 0.12,
+          "units": 1348
+        },
+        {
+          "level": 5,
+          "max": 0.4866666666666667,
+          "median": 0.22666666666666666,
+          "min": 0.18,
+          "units": 1428
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.03400191237799464,
+      "resolution": 0.01,
+      "tied_units": 7020,
+      "unknown": 323
+    },
+    "K": {
+      "discrete_values": 36,
+      "distinct_conditions": 97,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.02702702702702703,
+          "median": 0.0,
+          "min": 0.0,
+          "units": 23
+        },
+        {
+          "level": 2,
+          "max": 0.05555555555555555,
+          "median": 0.04673913043478261,
+          "min": 0.02857142857142857,
+          "units": 16
+        },
+        {
+          "level": 3,
+          "max": 0.1,
+          "median": 0.08108108108108109,
+          "min": 0.058823529411764705,
+          "units": 16
+        },
+        {
+          "level": 4,
+          "max": 0.1935483870967742,
+          "median": 0.13142857142857142,
+          "min": 0.1111111111111111,
+          "units": 22
+        },
+        {
+          "level": 5,
+          "max": 0.7391304347826086,
+          "median": 0.455026455026455,
+          "min": 0.21212121212121213,
+          "units": 20
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.14176651903746526,
+      "resolution": 0.005,
+      "tied_units": 78,
+      "unknown": 0
+    },
+    "R": {
+      "discrete_values": 31,
+      "distinct_conditions": 97,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.05714285714285714,
+          "median": 0.02857142857142857,
+          "min": 0.0,
+          "units": 1545
+        },
+        {
+          "level": 2,
+          "max": 0.11428571428571428,
+          "median": 0.08571428571428572,
+          "min": 0.08571428571428572,
+          "units": 1228
+        },
+        {
+          "level": 3,
+          "max": 0.2,
+          "median": 0.17142857142857143,
+          "min": 0.14285714285714285,
+          "units": 1602
+        },
+        {
+          "level": 4,
+          "max": 0.3142857142857143,
+          "median": 0.2571428571428571,
+          "min": 0.22857142857142856,
+          "units": 1515
+        },
+        {
+          "level": 5,
+          "max": 0.8571428571428571,
+          "median": 0.42857142857142855,
+          "min": 0.34285714285714286,
+          "units": 1456
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.03400191237799464,
+      "resolution": 0.01,
+      "tied_units": 7345,
+      "unknown": 0
+    },
+    "V": {
+      "discrete_values": 791,
+      "distinct_conditions": 97,
+      "levels": [
+        {
+          "level": 1,
+          "max": 0.569441371681416,
+          "median": 0.4697732300884956,
+          "min": 0.024751106194690266,
+          "units": 1405
+        },
+        {
+          "level": 2,
+          "max": 0.7054480088495575,
+          "median": 0.6437223451327434,
+          "min": 0.569662610619469,
+          "units": 1407
+        },
+        {
+          "level": 3,
+          "max": 0.8114214601769911,
+          "median": 0.7600663716814159,
+          "min": 0.7055033185840708,
+          "units": 1408
+        },
+        {
+          "level": 4,
+          "max": 0.9074944690265486,
+          "median": 0.8608683628318584,
+          "min": 0.8115320796460177,
+          "units": 1401
+        },
+        {
+          "level": 5,
+          "max": 0.9999723451327434,
+          "median": 0.953816371681416,
+          "min": 0.9075497787610619,
+          "units": 1402
+        }
+      ],
+      "passed": true,
+      "planned_99pct_half_width": 0.03400191237799464,
+      "resolution": 0.001,
+      "tied_units": 6941,
+      "unknown": 323
+    }
+  },
+  "readouts": 7346,
+  "reference_conditions": 35,
+  "scored_candidate_counts": 97,
+  "source_split_training_ids": 150,
+  "study": "A",
+  "unique_eligible": 7346,
+  "unmeasured_test_keys": [
+    "54ef6152c283f2c1",
+    "b15b01c5472b6579",
+    "cd6d923c9a617cab"
+  ]
+}

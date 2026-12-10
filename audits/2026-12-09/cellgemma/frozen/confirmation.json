@@ -1,0 +1,69 @@
+{
+  "B_perturbed_outcome_access_at_freeze": false,
+  "confirmatory_candidates": [
+    "S2"
+  ],
+  "confirmatory_claims": {
+    "S2": {
+      "discovery_effect": 0.13266683451428915,
+      "discovery_final_interval": [
+        0.11824552156436857,
+        0.15027681706259657
+      ],
+      "replication_interval_coverage": 0.99375,
+      "required_controls": "All original controls and positive, precise final family interval in frozen specification",
+      "statement": "Higher basal-state recurrence in the matched calibration bank predicts at least ten percentage points greater accuracy within 0.10 log units, with the uniform tie-preserving eight-level sensitivity."
+    }
+  },
+  "development": "Replogle day-8 K562; 97 measured held-out conditions",
+  "independent_panel": "Arc Virtual Cell Challenge 2025, fixed H1 test, full 100 conditions",
+  "new_model_scoring_in_B": false,
+  "original_nonpassing_attempts": {
+    "E": "meaningful effect not supported",
+    "H": "meaningful effect not supported",
+    "K": "frozen conjunction not supported",
+    "M": "frozen conjunction not supported",
+    "R": "frozen conjunction not supported",
+    "S": "discovery supported, original H1 eight-level gate inadequate",
+    "V": "meaningful effect not supported"
+  },
+  "preopening_exposure": "public authors' aggregates, B experimental metadata and untreated controls, H1 training responses, prospective features and gate results only",
+  "rules": "Exactly the signed plans and pre-outcome repair. All permitted descriptive analyses are displayed once. No additional H1 look for revised hypotheses.",
+  "sha256": {
+    "data/A-M-curves.tsv": "763bfe42de1caa89efd54dd2f98ced3db0524aea2bf5a737559ff5054138959c",
+    "data/A-S-curves.tsv": "d5498ba10651faefcdfda7acff5b582982cc685a742d8bb10f54c6af0a537a0a",
+    "data/A-curves.tsv.gz": "12abad617003294dba75415f71891443763158d8eb3c97107c6ea632e2090c17",
+    "data/A-length-curves.tsv": "b676f242827616c719739e2313d8526d052178e8de0639172a729a0265c90dd2",
+    "data/A-prediction-receipts-1024.tsv": "5bf68ad3666fdcec358c7b8bbb476a49cb83c99ff48a244f84d77e5d817c0831",
+    "data/A-prediction-receipts-256.tsv": "c5a382f4739892a96951759a9310b0d4dec78bc77c840c33faddcd0d333d402f",
+    "data/B-M-prospective.tsv.gz": "951cf407ff6632558ffba354b55d15cb6d6ef9aaf0f309cc76b3c47df4f5b420",
+    "data/B-S-prospective.tsv.gz": "284957938507fe1f3984ac50ce8935c4383c9f30bdd2808a9a2014f1fa448e25",
+    "data/B-prospective.tsv.gz": "3ccc80eb7a451517169d05804194512f338140d4f9ed36faabfd72c77746f4db",
+    "frozen/amplitude.md": "f46bff3e475a1e5e4e09700be6a3bb4f54586d79e36cca45ff5b3019d5635ddd",
+    "frozen/design.md": "0f8365d9664a0f2313e3c9efe601db5d965fafead0b2f57978a6174dc5b3f29f",
+    "frozen/dispersion.md": "3234feea6a33a6f50ccbaea7b60e95ac3aaa474effe8416b50f45b631d6f2938",
+    "frozen/secondary.md": "26ae72f3c9f7949c460ffb1183cefae851b5cd22b8fcb2455355430e04cbe6fd",
+    "frozen/tie_repair.md": "06149d9e5e8b2471980c77e810958fccfaf588df81272c07faaf1f4fb17350fb",
+    "provenance/A-M-panel.json": "fb0b1c18c0d859394cbd70455d94622b9c23c552980e0283eef186a48f4c82ab",
+    "provenance/A-S-panel.json": "19cf3bb2aec1a4499875ba78a671e093f32e8b58f10c748bc322c47380da2543",
+    "provenance/A-decoder-check.json": "de2af1c5bdf7808240b5e7a31a94df842ad4575f1a492c011453cdc90756553c",
+    "provenance/A-output-check.json": "5f9b15bc9fb6a435a88ca73eeb4c1414840f1f23e63f5d341671f0aa050ec8ce",
+    "provenance/A-panel.json": "eaa86b9649392c89ab2451de2f1ac4da06ed3bcf4586525995b296504b44a7d5",
+    "provenance/A-phenotype-replay.json": "59d65e017ba508fe4bcaa27d7c0b2825ce2c73799045ee55afbcc17e305e3612",
+    "provenance/A-token-check.json": "9219724ede22630dd3752edcaa787df97cf329c0fa0cd5cc6a3606e46b3bf8fd",
+    "provenance/B-M-panel.json": "1f8b3111656b680bc6fa21cb57c02b42b654bd9dd9afa9c3341639a95c0f9e30",
+    "provenance/B-S-panel.json": "17ea3a0bfa655f25b39f3ca1f7ca4307fcd3410cc44a71c804ef1edd870e767a",
+    "provenance/B-panel.json": "0b37337a2a6968bfa32d1aef7cba67963c294409f0c0bfc3257bbc9e33d11fc8",
+    "provenance/collection-check.json": "98843f2287868194b10db87dc886d17917876d572b43b27b0e4ba57552787d3d",
+    "provenance/full-checkpoint.json": "097613f8c448df304d9a68d783f6051de31b30e67205635d9e87829d73f2f124",
+    "provenance/split_audit.json": "54d48120da74bbc9844d879bf1190d425fa4d3c8ca111e871d3515572e4e47af",
+    "results/A-M-decision.json": "80fedee0947bbf271aa5a83e3c81cd4ea366f7232bb0abce278ade7ab9349747",
+    "results/A-S-decision.json": "02d5b484b471dac71f8bda35bb0771c3840e51da4bd539fc3ca318a3ff6f7a04",
+    "results/A-S2-decision.json": "729ac253a0c79d812e78dc4cc235758015c089a2fdf61f9e2dd2b1d7ce0a2d59",
+    "results/A-decisions.json": "ec2036ffda6400a14e475b0dcab0dd4869a99de315915f8a8129790b57088570",
+    "results/A-secondary.json": "5d9c0c7d1aa3d46e1f031b3e5ae96268d07ffae90f4bcb966c839fe719764e5e",
+    "results/A-summary.json": "87e8f0080bcdf12e9fe47a65d7bf7a17af8160d43727b7c29ae1abe21224e60f"
+  },
+  "source_reference_roles": "Fixed Arc training bank, disjoint H1 control roles and checkpoint-specific holdout",
+  "time_utc": "2026-12-10T01:49:45.308706+00:00"
+}

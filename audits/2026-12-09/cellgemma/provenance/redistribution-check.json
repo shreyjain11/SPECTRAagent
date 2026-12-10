@@ -1,0 +1,57 @@
+{
+  "start_utc": "2026-12-10T02:39:21.992200+00:00",
+  "commands": [
+    {
+      "command": "python scripts/verify_package.py",
+      "start_utc": "2026-12-10T02:39:22.058184+00:00",
+      "end_utc": "2026-12-10T02:39:22.091676+00:00",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/figures.py",
+      "start_utc": "2026-12-10T02:39:22.091691+00:00",
+      "end_utc": "2026-12-10T02:39:23.057337+00:00",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/notebooks.py panels",
+      "start_utc": "2026-12-10T02:39:23.057361+00:00",
+      "end_utc": "2026-12-10T02:39:24.129911+00:00",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/notebooks.py accuracy",
+      "start_utc": "2026-12-10T02:39:24.129925+00:00",
+      "end_utc": "2026-12-10T02:39:25.920020+00:00",
+      "returncode": 0
+    }
+  ],
+  "scientific_payload_sha256": "67a3681d02b3241a630ecfe9e6340057685cb239be3a22efe3353d5322a4af1c",
+  "end_utc": "2026-12-10T02:39:25.923968+00:00",
+  "source_inputs_needed": false,
+  "byte_identical_regenerated_figures": [
+    "A-axis-curves.png",
+    "A-axis-curves.svg",
+    "B-axis-curves.png",
+    "B-axis-curves.svg",
+    "absolute-accuracy.png",
+    "absolute-accuracy.svg",
+    "continuous-error.png",
+    "continuous-error.svg",
+    "five-axes.png",
+    "five-axes.svg",
+    "profile-accuracy.png",
+    "profile-accuracy.svg"
+  ],
+  "notebooks": {
+    "01_source_and_panels.ipynb": {
+      "executed_code_cells": 5,
+      "embedded_png_outputs": 1
+    },
+    "02_accuracy.ipynb": {
+      "executed_code_cells": 8,
+      "embedded_png_outputs": 6
+    }
+  },
+  "scope": "Fingerprint covers the original data, figures, frozen specifications, notebooks, results and scripts in the archive."
+}

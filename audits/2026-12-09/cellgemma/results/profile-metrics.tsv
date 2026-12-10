@@ -1,0 +1,33 @@
+study	metric	method	n	mean	lower	upper	interval_coverage	resampling_unit	source
+A	Delta MAE	Calibration mean	97	0.0392879036	0.0367917334	0.0422862864	0.991666667	perturbation	new audit calculation
+A	Delta MAE	CellGemma	97	0.0396715143	0.0371877253	0.042675176	0.991666667	perturbation	new audit calculation
+A	Delta MAE	No change	97	0.0342329795	0.0312660981	0.037868823	0.991666667	perturbation	new audit calculation
+A	Delta MAE	CellGemma minus calibration	97	0.000383610669	0.000339526776	0.000426988806	0.991666667	perturbation	new audit calculation
+A	Pearson delta	Calibration mean	97	0.0673002872	0.0338645722	0.103419777	0.991666667	perturbation	new audit calculation
+A	Pearson delta	CellGemma	97	0.0607074286	0.0299094301	0.0936190814	0.991666667	perturbation	new audit calculation
+A	Pearson delta	No change	0				0.991666667	perturbation	new audit calculation
+A	Pearson delta	CellGemma minus calibration	97	-0.00659285855	-0.0103989752	-0.00314456002	0.991666667	perturbation	new audit calculation
+A	Sign accuracy	Calibration mean	97	0.516043911	0.507107221	0.526305596	0.991666667	perturbation	new audit calculation
+A	Sign accuracy	CellGemma	97	0.515511964	0.506845578	0.525418744	0.991666667	perturbation	new audit calculation
+A	Sign accuracy	No change	97	0.5	0.5	0.5	0.991666667	perturbation	new audit calculation
+A	Sign accuracy	CellGemma minus calibration	97	-0.000531946433	-0.0010063332	-9.96271895e-05	0.991666667	perturbation	new audit calculation
+A	Within 0.10	Calibration mean	97	0.940093117	0.923405566	0.953449716	0.991666667	perturbation	new audit calculation
+A	Within 0.10	CellGemma	97	0.937789884	0.921004293	0.951143706	0.991666667	perturbation	new audit calculation
+A	Within 0.10	No change	97	0.958453038	0.940621553	0.972383591	0.991666667	perturbation	new audit calculation
+A	Within 0.10	CellGemma minus calibration	97	-0.00230323243	-0.00265692185	-0.00194951929	0.991666667	perturbation	new audit calculation
+B	Delta MAE	Calibration mean	100	0.0253909905	0.0210586447	0.0301806676	0.991666667	perturbation	new audit calculation
+B	Delta MAE	CellGemma	100	0.0254343077	0.0211078881	0.0302157566	0.991666667	perturbation	new audit calculation
+B	Delta MAE	No change	100	0.024124804	0.0192742122	0.0293332158	0.991666667	perturbation	new audit calculation
+B	Delta MAE	CellGemma minus calibration	100	4.3317186e-05	3.36726081e-05	5.32056665e-05	0.991666667	perturbation	new audit calculation
+B	Pearson delta	Calibration mean	100	0.153717217	0.109000826	0.200269647	0.991666667	perturbation	new audit calculation
+B	Pearson delta	CellGemma	100	0.151935958	0.10846643	0.19806239	0.991666667	perturbation	new audit calculation
+B	Pearson delta	No change	0				0.991666667	perturbation	new audit calculation
+B	Pearson delta	CellGemma minus calibration	100	-0.00178125925	-0.00379501528	0.000308330559	0.991666667	perturbation	new audit calculation
+B	Sign accuracy	Calibration mean	100	0.515568834	0.505621093	0.526128754	0.991666667	perturbation	new audit calculation
+B	Sign accuracy	CellGemma	100	0.515428804	0.505532482	0.52591991	0.991666667	perturbation	new audit calculation
+B	Sign accuracy	No change	100	0.5	0.5	0.5	0.991666667	perturbation	new audit calculation
+B	Sign accuracy	CellGemma minus calibration	100	-0.0001400292	-0.000247443543	-3.31771573e-05	0.991666667	perturbation	new audit calculation
+B	Within 0.10	Calibration mean	100	0.951374424	0.931494097	0.9690093	0.991666667	perturbation	new audit calculation
+B	Within 0.10	CellGemma	100	0.951163536	0.931324118	0.968784171	0.991666667	perturbation	new audit calculation
+B	Within 0.10	No change	100	0.949444382	0.928818332	0.968074267	0.991666667	perturbation	new audit calculation
+B	Within 0.10	CellGemma minus calibration	100	-0.00021088741	-0.00027612194	-0.00014902704	0.991666667	perturbation	new audit calculation

@@ -1,0 +1,106 @@
+{
+  "time_utc": "2026-12-10T01:11:12.516710+00:00",
+  "queries": {
+    "registry": {
+      "url": "https://spectra.yashaektefaie.com/api/models",
+      "contains_CellGemma": false
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works?query.bibliographic=CellGemma&rows=30&select=title%2CDOI",
+      "top_records_screened": 4,
+      "exact_model_titles_before_scope_filter": 4,
+      "model_benchmark_or_method_titles": [
+        {
+          "title": "Towards Causal CellGemma: Learning What to Measure, Not Just What to Predict in Virtual Cell Models",
+          "doi": "10.20944/preprints202612.0864.v1"
+        },
+        {
+          "title": "AuditCell: Forensic Auditing of the CellGemma Virtual Cell Foundation Model \u2014 Serialization Fragility, Null-Perturbation Drift, Quantization Fidelity, and Calibrated Drug Repurposing",
+          "doi": "10.26434/chemrxiv.15013466/v1"
+        },
+        {
+          "title": "Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model",
+          "doi": "10.64898/2026.12.06.771668"
+        },
+        {
+          "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+          "doi": "10.64898/2026.12.02.770332"
+        }
+      ]
+    },
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=CellGemma&per_page=30&select=id%2Cdisplay_name%2Cdoi",
+      "top_records_screened": 30,
+      "exact_model_titles_before_scope_filter": 25,
+      "model_benchmark_or_method_titles": [
+        {
+          "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+          "doi": "https://doi.org/10.64898/2026.12.02.770332"
+        },
+        {
+          "title": "Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model",
+          "doi": "https://doi.org/10.64898/2026.12.06.771668"
+        },
+        {
+          "title": "AuditCell: Forensic Auditing of the CellGemma Virtual Cell Foundation Model \u2014 Serialization Fragility, Null-Perturbation Drift, Quantization Fidelity, and Calibrated Drug Repurposing",
+          "doi": "https://doi.org/10.26434/chemrxiv.15013466/v1"
+        }
+      ]
+    }
+  },
+  "paper_and_model_card": "Reviewed for perturbation holdouts, mean-shift dependence, readout abundance, error and recurrence stratification. See model-context.json.",
+  "scope": "Targeted search of the exact model. Indexing lag and unpublished work remain possible.",
+  "audit_prior_screen": {
+    "10.64898/2026.12.06.771668": {
+      "title": "Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model",
+      "abstract_available": true,
+      "abstract_terms": {
+        "K562": false,
+        "H1": false,
+        "VCC": false,
+        "Replogle": false,
+        "absolute error": false,
+        "recurrence": false,
+        "readout": false,
+        "dispersion": false,
+        "CRISPRi": true,
+        "ANOVA": false,
+        "GTEx": false
+      }
+    },
+    "10.20944/preprints202612.0864.v1": {
+      "title": "Towards Causal CellGemma: Learning What to Measure, Not Just What to Predict in Virtual Cell Models",
+      "abstract_available": true,
+      "abstract_terms": {
+        "K562": false,
+        "H1": false,
+        "VCC": false,
+        "Replogle": false,
+        "absolute error": false,
+        "recurrence": false,
+        "readout": false,
+        "dispersion": false,
+        "CRISPRi": false,
+        "ANOVA": false,
+        "GTEx": false
+      }
+    },
+    "10.26434/chemrxiv.15013466/v1": {
+      "title": "AuditCell: Forensic Auditing of the CellGemma Virtual Cell Foundation Model \u2014 Serialization Fragility, Null-Perturbation Drift, Quantization Fidelity, and Calibrated Drug Repurposing",
+      "abstract_available": true,
+      "abstract_terms": {
+        "K562": true,
+        "H1": true,
+        "VCC": false,
+        "Replogle": false,
+        "absolute error": false,
+        "recurrence": false,
+        "readout": false,
+        "dispersion": false,
+        "CRISPRi": false,
+        "ANOVA": false,
+        "GTEx": false
+      }
+    }
+  }
+}

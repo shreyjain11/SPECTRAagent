@@ -1,0 +1,476 @@
+{
+  "audited_model": "Google DeepMind CellGemma E4B",
+  "auditing_agent": "GPT-6.2 Astra, maximum reasoning",
+  "checkpoint_revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "full_weight_shards_verified": 3,
+  "model_execution": "Fresh native BF16 inference on the frozen experimental panels using the corresponding published decoder. Two NVIDIA GB10 Spark machines shared complete native batches.",
+  "independently_observed_confirmation": {
+    "opened_utc": "2026-12-10T01:49:45.308706+00:00",
+    "frozen_files_verified": 33,
+    "sha256": "628d018dfaaaacf170851ecf8a4f35a8e2df842ac9b5db9acc98bfea4e377756",
+    "candidates": [
+      "S2"
+    ],
+    "public_fingerprint_commit": "572c1bdc9d5d2048b9fc3b371e0081288322ea71",
+    "independent_study_status": "supported",
+    "decision_checks": {
+      "above_placebo": true,
+      "high_expression": true,
+      "matched": true,
+      "meaningful": true,
+      "ordered": true,
+      "positive_interval": true,
+      "precision": true,
+      "prospective_eight_level_gate": true,
+      "prospective_panel": true,
+      "seven_family_interval": true,
+      "stability": true
+    }
+  },
+  "independent_primary_score_recalculation": {
+    "unit": "Experimental condition. Readouts and calibration experiments treated as fixed.",
+    "method": "Join native token streams to their receipts and released decoded corrections. Reconstruct observed expression shifts, recompute whole-profile and per-condition quintile scores, and resample complete conditions for the high-minus-low contrast.",
+    "A": {
+      "conditions": 97,
+      "readouts_before_self_exclusion": 7346,
+      "ambiguous_raw_readout_identifiers": 2,
+      "retained_ambiguous_readout_identifiers": 0,
+      "token_streams_bound_to_receipts": 97,
+      "tokens_min_median_max": [
+        256,
+        256.0,
+        256
+      ],
+      "finite_whole_profile_scores_checked": 1067,
+      "max_absolute_whole_profile_difference": 4.989789692544377e-10,
+      "condition_by_stability_or_dispersion_level_scores_checked": 2910,
+      "max_absolute_level_score_difference": 4.995787117323403e-10,
+      "independent_quintile_endpoints": {
+        "S": {
+          "CellGemma": {
+            "low_stability": 0.8498667382527315,
+            "high_stability": 0.9825335727670206,
+            "contrast": 0.13266683451428915,
+            "family_adjusted_99_375pct_interval": [
+              0.11824552161897683,
+              0.15027681713264962
+            ]
+          },
+          "Calibration mean": {
+            "low_stability": 0.857785393532943,
+            "high_stability": 0.9826881354758945,
+            "contrast": 0.12490274194295163,
+            "family_adjusted_99_375pct_interval": [
+              0.11022382775449314,
+              0.14286098518317242
+            ]
+          },
+          "No change": {
+            "low_stability": 0.919208174783978,
+            "high_stability": 0.9845105668493275,
+            "contrast": 0.06530239206534943,
+            "family_adjusted_99_375pct_interval": [
+              0.047197476785904274,
+              0.08887283970418164
+            ]
+          }
+        },
+        "M": {
+          "CellGemma": {
+            "low_stability": 0.05502476024053485,
+            "high_stability": 0.02868606082758797,
+            "contrast": 0.02633869941294689,
+            "family_adjusted_99_375pct_interval": [
+              0.02462200436546223,
+              0.028805290969003097
+            ]
+          },
+          "Calibration mean": {
+            "low_stability": 0.05378034942326782,
+            "high_stability": 0.02867131587691808,
+            "contrast": 0.025109033546349743,
+            "family_adjusted_99_375pct_interval": [
+              0.023373387567318063,
+              0.027603896207423786
+            ]
+          },
+          "No change": {
+            "low_stability": 0.04318755815948295,
+            "high_stability": 0.02631274254907451,
+            "contrast": 0.016874815610408437,
+            "family_adjusted_99_375pct_interval": [
+              0.014084931311784267,
+              0.020653098630428145
+            ]
+          }
+        }
+      },
+      "endpoint_definitions": {
+        "S": "Fraction of errors within 0.10, high stability minus low stability.",
+        "M": "Mean absolute error, low stability minus high stability. Confidence intervals resample complete conditions."
+      },
+      "mean_over_conditions": {
+        "CellGemma": {
+          "Delta MAE": 0.03967151428547395,
+          "Within 0.10": 0.9377898842969132,
+          "Sign accuracy": 0.5155119643641667,
+          "Pearson delta": 0.06070742863908127
+        },
+        "Calibration mean": {
+          "Delta MAE": 0.03928790362057459,
+          "Within 0.10": 0.9400931167392677,
+          "Sign accuracy": 0.516043910766551,
+          "Pearson delta": 0.06730028721127423
+        },
+        "No change": {
+          "Delta MAE": 0.03423297951878937,
+          "Within 0.10": 0.958453038122789,
+          "Sign accuracy": 0.5
+        }
+      }
+    },
+    "B": {
+      "conditions": 100,
+      "readouts_before_self_exclusion": 17783,
+      "ambiguous_raw_readout_identifiers": 0,
+      "retained_ambiguous_readout_identifiers": 0,
+      "token_streams_bound_to_receipts": 100,
+      "tokens_min_median_max": [
+        256,
+        256.0,
+        256
+      ],
+      "finite_whole_profile_scores_checked": 1100,
+      "max_absolute_whole_profile_difference": 4.999438085739882e-10,
+      "condition_by_stability_or_dispersion_level_scores_checked": 3000,
+      "max_absolute_level_score_difference": 4.997173785881159e-10,
+      "independent_quintile_endpoints": {
+        "S": {
+          "CellGemma": {
+            "low_stability": 0.8569719620170979,
+            "high_stability": 0.9995745943806885,
+            "contrast": 0.14260263236359053,
+            "family_adjusted_99_375pct_interval": [
+              0.09759115757821218,
+              0.19072674086713656
+            ]
+          },
+          "Calibration mean": {
+            "low_stability": 0.8579143852163229,
+            "high_stability": 0.9995745943806885,
+            "contrast": 0.14166020916436597,
+            "family_adjusted_99_375pct_interval": [
+              0.09649033673394528,
+              0.18991544084976658
+            ]
+          },
+          "No change": {
+            "low_stability": 0.8542359217451961,
+            "high_stability": 0.999572615749901,
+            "contrast": 0.1453366940047048,
+            "family_adjusted_99_375pct_interval": [
+              0.09799899070507845,
+              0.19590350938577533
+            ]
+          }
+        },
+        "M": {
+          "CellGemma": {
+            "low_stability": 0.054732270439469266,
+            "high_stability": 0.0010878161491921568,
+            "contrast": 0.053644454290277095,
+            "family_adjusted_99_375pct_interval": [
+              0.04382225081616529,
+              0.06442217976398765
+            ]
+          },
+          "Calibration mean": {
+            "low_stability": 0.054552478785616525,
+            "high_stability": 0.0010876474186473058,
+            "contrast": 0.0534648313669692,
+            "family_adjusted_99_375pct_interval": [
+              0.04358822812721704,
+              0.06428526102087762
+            ]
+          },
+          "No change": {
+            "low_stability": 0.05174477839598098,
+            "high_stability": 0.0009226467715475984,
+            "contrast": 0.05082213162443337,
+            "family_adjusted_99_375pct_interval": [
+              0.03946128979086668,
+              0.0629878374983345
+            ]
+          }
+        }
+      },
+      "endpoint_definitions": {
+        "S": "Fraction of errors within 0.10, high stability minus low stability.",
+        "M": "Mean absolute error, low stability minus high stability. Confidence intervals resample complete conditions."
+      },
+      "mean_over_conditions": {
+        "CellGemma": {
+          "Delta MAE": 0.025434307692790554,
+          "Within 0.10": 0.951163536160162,
+          "Sign accuracy": 0.5154288044089528,
+          "Pearson delta": 0.15193595804855545
+        },
+        "Calibration mean": {
+          "Delta MAE": 0.02539099050304676,
+          "Within 0.10": 0.9513744235744013,
+          "Sign accuracy": 0.5155688336520076,
+          "Pearson delta": 0.15371721728766619
+        },
+        "No change": {
+          "Delta MAE": 0.024124804007724935,
+          "Within 0.10": 0.9494443819592848,
+          "Sign accuracy": 0.5
+        }
+      }
+    }
+  },
+  "independent_generation_length_recalculation": {
+    "A": {
+      "256": {
+        "conditions": 12,
+        "stopped": 0,
+        "minimum_tokens": 256,
+        "median_tokens": 256.0,
+        "maximum_tokens": 256,
+        "scores": {
+          "Within 0.10": 0.9592920353982302,
+          "Delta MAE": 0.035704377234916415,
+          "Sign accuracy": 0.5129112775130474,
+          "Pearson delta": 0.07048628327260104
+        }
+      },
+      "1024": {
+        "conditions": 12,
+        "stopped": 1,
+        "minimum_tokens": 522,
+        "median_tokens": 1024.0,
+        "maximum_tokens": 1024,
+        "scores": {
+          "Within 0.10": 0.9440435670524167,
+          "Delta MAE": 0.03964206456478423,
+          "Sign accuracy": 0.5110959836623553,
+          "Pearson delta": 0.04262138211578375
+        }
+      },
+      "8192": {
+        "conditions": 12,
+        "stopped": 3,
+        "minimum_tokens": 522,
+        "median_tokens": 8192.0,
+        "maximum_tokens": 8192,
+        "scores": {
+          "Within 0.10": 0.8605854322668484,
+          "Delta MAE": 0.06690810772899516,
+          "Sign accuracy": 0.5098479691400045,
+          "Pearson delta": 0.03014074928752726
+        }
+      },
+      "reproduced_1024_minus_256_within_tolerance": -0.015248468345813495,
+      "longer_outputs_match_complete_shorter_prefixes": 12
+    },
+    "B": {
+      "256": {
+        "conditions": 12,
+        "stopped": 0,
+        "minimum_tokens": 256,
+        "median_tokens": 256.0,
+        "maximum_tokens": 256,
+        "scores": {
+          "Within 0.10": 0.9605640535372849,
+          "Delta MAE": 0.02456608826516077,
+          "Sign accuracy": 0.5266631987402992,
+          "Pearson delta": 0.22818432024816537
+        }
+      },
+      "1024": {
+        "conditions": 12,
+        "stopped": 0,
+        "minimum_tokens": 1024,
+        "median_tokens": 1024.0,
+        "maximum_tokens": 1024,
+        "scores": {
+          "Within 0.10": 0.953140816556068,
+          "Delta MAE": 0.02612342961275622,
+          "Sign accuracy": 0.5241653544783114,
+          "Pearson delta": 0.16182951792806843
+        }
+      },
+      "reproduced_1024_minus_256_within_tolerance": -0.007423236981216978,
+      "longer_outputs_match_complete_shorter_prefixes": 12
+    }
+  },
+  "source_and_decoder_checks_from_audit": {
+    "A": {
+      "native_source_values_reextracted": 1141316,
+      "maximum_absolute_source_discrepancy": 8.881784197001252e-16,
+      "model_output_streams_redecoded": 97,
+      "publisher_decoder_checks": [
+        {
+          "budget": 256,
+          "conditions": 97,
+          "coordinates_compared": 712562,
+          "maximum_absolute_discrepancy": 1.1920928955078125e-06,
+          "within_0_10_classification_changes_from_full_float32_reconstruction": 0,
+          "shift_sign_changes_from_full_float32_reconstruction": 0
+        },
+        {
+          "budget": 1024,
+          "conditions": 12,
+          "coordinates_compared": 88152,
+          "maximum_absolute_discrepancy": 9.5367431640625e-07,
+          "within_0_10_classification_changes_from_full_float32_reconstruction": 0,
+          "shift_sign_changes_from_full_float32_reconstruction": 0
+        }
+      ]
+    },
+    "B": {
+      "native_source_values_reextracted": 4610400,
+      "maximum_absolute_source_discrepancy": 8.881784197001252e-16,
+      "model_output_streams_redecoded": 100,
+      "publisher_decoder_checks": [
+        {
+          "budget": 256,
+          "conditions": 100,
+          "coordinates_compared": 1778300,
+          "maximum_absolute_discrepancy": 1.1920928955078125e-06,
+          "within_0_10_classification_changes_from_full_float32_reconstruction": 0,
+          "shift_sign_changes_from_full_float32_reconstruction": 24
+        },
+        {
+          "budget": 1024,
+          "conditions": 12,
+          "coordinates_compared": 213396,
+          "maximum_absolute_discrepancy": 1.430511474609375e-06,
+          "within_0_10_classification_changes_from_full_float32_reconstruction": 0,
+          "shift_sign_changes_from_full_float32_reconstruction": 0
+        }
+      ]
+    }
+  },
+  "measurement_independence": {
+    "all_cross_dataset_condition_pairs": 9700,
+    "development": "Replogle 2022, K562 day-8 genome-wide screen",
+    "independent_measurement_lineage": true,
+    "maximum_for_matching_condition_identities": 0.4576155460463359,
+    "maximum_observed_cross_dataset_profile_correlation": 0.4576155460463359,
+    "pearson_over_0.99": 0,
+    "replication": "Arc 2025, H1 embryonic stem cells",
+    "same_donor_or_cell_line": false,
+    "scope": "independently collected cells and measured responses conditional on a substantially shared finite perturbation library",
+    "selection": "H1 chosen before K562 outcome assessment; see frozen/chronology.jsonl and frozen/confirmation.json",
+    "shared_condition_identities": 97,
+    "shared_measured_readouts_for_check": 6962
+  },
+  "cross_device_reference_batch": {
+    "matching_full_token_streams": 8,
+    "budget": 256,
+    "matched": [
+      "condition identity",
+      "prompt hash",
+      "checkpoint",
+      "native batch size",
+      "complete token stream"
+    ]
+  },
+  "peer_outputs_compared_with_final_runtime_store": {
+    "native_peer_files_compared_with_final_runtime_store": 93,
+    "matching_fields": [
+      "condition key",
+      "prompt hash",
+      "checkpoint revision",
+      "complete generated tokens",
+      "batch size",
+      "token budget",
+      "backend",
+      "dtype"
+    ],
+    "by_panel_and_budget": {
+      "A_8192": {
+        "verified_streams": 4,
+        "tokens": 28611,
+        "matching_streams_with_different_runtime_seconds": 4
+      },
+      "A_256": {
+        "verified_streams": 13,
+        "tokens": 3328,
+        "matching_streams_with_different_runtime_seconds": 0
+      },
+      "B_1024": {
+        "verified_streams": 12,
+        "tokens": 12288,
+        "matching_streams_with_different_runtime_seconds": 0
+      },
+      "B_256": {
+        "verified_streams": 64,
+        "tokens": 16384,
+        "matching_streams_with_different_runtime_seconds": 0
+      }
+    }
+  },
+  "public_release": {
+    "archive": "cellgemma-audit.zip",
+    "sha256": "81b60e39a2b1f89d07c4d95eba016463f2216228071c2907e481a70f06bff584",
+    "archive_bytes": 4533758,
+    "files": 162,
+    "checksummed_manifest_rows": 161,
+    "independent_notebook_and_figure_replay": {
+      "notebooks": [
+        {
+          "name": "01_source_and_panels.ipynb",
+          "executed_code_cells": 5,
+          "embedded_images": 1
+        },
+        {
+          "name": "02_accuracy.ipynb",
+          "executed_code_cells": 8,
+          "embedded_images": 6
+        }
+      ],
+      "figures": [
+        {
+          "name": "A-axis-curves.png",
+          "equal_pixels": true,
+          "original_sha256": "7f18d594432e920ec204c5bcbf95cfc953606fd76651210382b425b9389e059e",
+          "replay_sha256": "7f18d594432e920ec204c5bcbf95cfc953606fd76651210382b425b9389e059e"
+        },
+        {
+          "name": "B-axis-curves.png",
+          "equal_pixels": true,
+          "original_sha256": "c46d62da1cec233fb25c8cda44544dbc699d1e8a3ad2a177b98f64fe0baa74ba",
+          "replay_sha256": "c46d62da1cec233fb25c8cda44544dbc699d1e8a3ad2a177b98f64fe0baa74ba"
+        },
+        {
+          "name": "absolute-accuracy.png",
+          "equal_pixels": true,
+          "original_sha256": "43674431ddd2c5b6e9a98788e9a257e9478c8fe8fa0f40cba349d5a0ced1cc83",
+          "replay_sha256": "43674431ddd2c5b6e9a98788e9a257e9478c8fe8fa0f40cba349d5a0ced1cc83"
+        },
+        {
+          "name": "continuous-error.png",
+          "equal_pixels": true,
+          "original_sha256": "017db2ae262433232b603528cbd15047445559f2c921b9d7a3e0a698d10cfa00",
+          "replay_sha256": "017db2ae262433232b603528cbd15047445559f2c921b9d7a3e0a698d10cfa00"
+        },
+        {
+          "name": "five-axes.png",
+          "equal_pixels": true,
+          "original_sha256": "c8f5f43adb2ca40cc0cebfec6f0d14b53abb908e5059943070cdd14f4ad900e7",
+          "replay_sha256": "c8f5f43adb2ca40cc0cebfec6f0d14b53abb908e5059943070cdd14f4ad900e7"
+        },
+        {
+          "name": "profile-accuracy.png",
+          "equal_pixels": true,
+          "original_sha256": "86bcd7455bd34549d7b07196c1f804d0e03174611d402dbb52fefbe9b891b425",
+          "replay_sha256": "86bcd7455bd34549d7b07196c1f804d0e03174611d402dbb52fefbe9b891b425"
+        }
+      ]
+    }
+  },
+  "repeat_primary_check": "Use the public audit README to reconstruct the source panels and raw generations. Run verify_cellgemma_scores.py A <audit-directory> <result-file> --materials <work-cache>, then repeat for B.",
+  "repeat_length_check": "Run verify_cellgemma_length.py <audit-directory> <result-file> --materials <work-cache> with the fixed 12-case generations at each released length."
+}

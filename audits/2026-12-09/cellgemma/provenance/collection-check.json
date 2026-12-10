@@ -1,0 +1,29 @@
+{
+  "cross_study_intersection_of_evaluated_source_record_ids": 0,
+  "interpretation": "Different units and independently collected human K562 and H1 experiments. Cross-archive construct labels do not identify physical K562 cells. Matched target identities recur across the two studies.",
+  "metadata_only": true,
+  "studies": {
+    "A": {
+      "all_reference_evaluation_row_key_intersection": 2276,
+      "control_key_intersection_across_files": 109,
+      "evaluation_perturbed_rows_sharing_reference_control_keys": 0,
+      "overlap_between_assigned_control_roles": 0,
+      "reference_evaluation_files_individually_unique": true,
+      "reference_perturbed_rows_sharing_evaluation_control_keys": 0,
+      "reference_test_perturbed_row_keys": 0,
+      "row_id_definition": "promoter-construct aggregate within an archive",
+      "source_collections": "Replogle essential day 6 and genome-wide day 8, different libraries"
+    },
+    "B": {
+      "all_reference_evaluation_row_key_intersection": 38176,
+      "control_key_intersection_across_files": 38176,
+      "evaluation_perturbed_rows_sharing_reference_control_keys": 0,
+      "overlap_between_assigned_control_roles": 0,
+      "reference_evaluation_files_individually_unique": true,
+      "reference_perturbed_rows_sharing_evaluation_control_keys": 0,
+      "reference_test_perturbed_row_keys": 0,
+      "row_id_definition": "single-cell barcode with collection suffix",
+      "source_collections": "Arc fixed training and test files, common non-targeting cells identified by barcode"
+    }
+  }
+}

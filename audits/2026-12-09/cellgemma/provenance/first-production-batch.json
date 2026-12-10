@@ -1,0 +1,9 @@
+{
+  "actual_signed_updates": 940,
+  "all_primary_weights_full": true,
+  "conditions": 8,
+  "generated_tokens": 2048,
+  "nonempty_decoded_profiles": 8,
+  "role": "first production batch identity and decoder check, without comparison to measurements",
+  "study": "A"
+}

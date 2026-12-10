@@ -1,0 +1,143 @@
+[
+  {
+    "axis": "R",
+    "ci99": [
+      0.011630529891829661,
+      0.04612577808716429
+    ],
+    "conditions": {
+      "adjacent_reversals": true,
+      "controls_and_expansion": true,
+      "effect": false,
+      "positive_lower_bound": true,
+      "positive_slope": true,
+      "pre_gate": true,
+      "precision": true
+    },
+    "diagnostics": {
+      "3 levels": 0.020708586530647555,
+      "8 levels": 0.0356405783055167,
+      "absolute shift at least 0.10": 0.0632538075757153,
+      "direction balanced": 0.029691605312069602,
+      "hash half 0": 0.027349052299506016,
+      "hash half 1": 0.030485986212236416,
+      "nuisance matched": 0.023196273973670967
+    },
+    "difference": 0.028836670443687318,
+    "meaningful": 0.04,
+    "status": "frozen conjunction not supported",
+    "study": "A"
+  },
+  {
+    "axis": "H",
+    "ci99": [
+      0.006936695647227955,
+      0.018915979876618843
+    ],
+    "conditions": {
+      "adjacent_reversals": true,
+      "controls_and_expansion": false,
+      "effect": false,
+      "positive_lower_bound": true,
+      "positive_slope": true,
+      "pre_gate": true,
+      "precision": true
+    },
+    "diagnostics": {
+      "3 levels": 0.01071032591644483,
+      "8 levels": 0.013913072547746319,
+      "absolute shift at least 0.10": -0.0041787159166742915,
+      "direction balanced": 0.013323472459562002,
+      "hash half 0": 0.013602717683327437,
+      "hash half 1": 0.012091328341538587,
+      "nuisance matched": 0.011338480772945636
+    },
+    "difference": 0.012885976345984096,
+    "meaningful": 0.04,
+    "status": "meaningful effect not supported",
+    "study": "A"
+  },
+  {
+    "axis": "V",
+    "ci99": [
+      0.004301500946028368,
+      0.019207942522589814
+    ],
+    "conditions": {
+      "adjacent_reversals": true,
+      "controls_and_expansion": false,
+      "effect": false,
+      "positive_lower_bound": true,
+      "positive_slope": true,
+      "pre_gate": true,
+      "precision": true
+    },
+    "diagnostics": {
+      "3 levels": 0.009267705468011922,
+      "8 levels": 0.013602092234841545,
+      "absolute shift at least 0.10": 0.005940276641590803,
+      "direction balanced": 0.011339745128471024,
+      "hash half 0": 0.006073716317376854,
+      "hash half 1": 0.0180030861245426,
+      "nuisance matched": 0.010546649701010713
+    },
+    "difference": 0.011730943236238911,
+    "meaningful": 0.04,
+    "status": "meaningful effect not supported",
+    "study": "A"
+  },
+  {
+    "axis": "K",
+    "ci99": [
+      0.03293200553544999,
+      0.2130669318097686
+    ],
+    "conditions": {
+      "adjacent_reversals": true,
+      "controls_and_expansion": true,
+      "effect": false,
+      "positive_lower_bound": true,
+      "positive_slope": true,
+      "pre_gate": true,
+      "precision": true
+    },
+    "diagnostics": {
+      "3 levels": 0.06774318280327699,
+      "8 levels": 0.17227475663229175,
+      "hash half 0": 0.15089703681156916,
+      "hash half 1": 0.08229797968935554,
+      "partial rank correlation": 0.16883295680783977
+    },
+    "difference": 0.11753271241714916,
+    "meaningful": 0.2,
+    "status": "frozen conjunction not supported",
+    "study": "A"
+  },
+  {
+    "axis": "E",
+    "ci99": [
+      -0.17607824445948503,
+      0.06788634270074785
+    ],
+    "conditions": {
+      "adjacent_reversals": false,
+      "controls_and_expansion": false,
+      "effect": false,
+      "positive_lower_bound": false,
+      "positive_slope": false,
+      "pre_gate": true,
+      "precision": true
+    },
+    "diagnostics": {
+      "3 levels": 0.006482408244603902,
+      "8 levels": 0.030559399793887825,
+      "hash half 0": -0.039437102717091756,
+      "hash half 1": -0.05421706797814002,
+      "partial rank correlation": 0.0022829141900818964
+    },
+    "difference": -0.046827085347615906,
+    "meaningful": 0.2,
+    "status": "meaningful effect not supported",
+    "study": "A"
+  }
+]

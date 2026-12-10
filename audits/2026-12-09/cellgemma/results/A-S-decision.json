@@ -1,0 +1,50 @@
+{
+  "axis": "S",
+  "baseline_endpoint_gaps": {
+    "Calibration mean": 0.12490274194295163,
+    "No change": 0.06530239206534943
+  },
+  "common_strata": 11,
+  "conditions": {
+    "above_placebo": true,
+    "high_expression": true,
+    "matched": true,
+    "meaningful": true,
+    "ordered": true,
+    "positive_interval": true,
+    "precision": true,
+    "prospective_panel": true,
+    "stability": true
+  },
+  "diagnostics": {
+    "3 levels": 0.09433876664789917,
+    "8 levels": 0.18162869184554675,
+    "expression and noise matched": 0.10683752298726698,
+    "hash half 0": 0.1272077049126684,
+    "hash half 1": 0.13871934776825998,
+    "high basal expression": 0.10677657683720462,
+    "mean absolute error": -0.02842367253338457,
+    "scaled absolute error": -0.15670024047692743,
+    "tolerance 0.20": 0.017155406794261373
+  },
+  "difference": 0.13266683451428915,
+  "excess_over_placebo": 0.09350835455092096,
+  "excess_placebo_diagnostic_99_375_interval": [
+    0.07574706321598688,
+    0.11360660371618558
+  ],
+  "interval": [
+    0.11867982439333354,
+    0.1496132580287956
+  ],
+  "matched_coverage": "common input-expression quintile by control-variability tertile strata",
+  "matched_endpoint_readouts": [
+    1283,
+    778
+  ],
+  "placebo_gap": 0.039158479963368194,
+  "placebo_group_size": 1,
+  "placebo_units": 98,
+  "status": "supported",
+  "study": "A"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "k562-bulk.h5ad",
+  "file_columns": 8248,
+  "file_rows": 11258,
+  "role": "inputs",
+  "source_groups": [
+    {
+      "group": "@input_control",
+      "rows": 113,
+      "source_ids_sha256": "22b079a2dc6efa6e7c27c2493d04e910834b6fd7548eb868761f0d9105987f35"
+    },
+    {
+      "group": "@outcome_control2",
+      "rows": 129,
+      "source_ids_sha256": "75862a57e7ecf3896727b55cb7dfb233f9ac5ff941d58b96fb79c03cca76daa6"
+    },
+    {
+      "group": "@outcome_control3",
+      "rows": 129,
+      "source_ids_sha256": "ad91d704bb4d01dd670b06595719c27606366f2253a6af59a631fcdfe3079bf0"
+    },
+    {
+      "group": "@outcome_control4",
+      "rows": 98,
+      "source_ids_sha256": "a024db085d6a08117c7aa6ce49147a72d076d09135e36d3035110e648fcf9b58"
+    }
+  ]
+}

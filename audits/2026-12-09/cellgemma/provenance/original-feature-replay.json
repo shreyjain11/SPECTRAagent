@@ -1,0 +1,72 @@
+{
+  "H1_training_entities": 150,
+  "five_level_source_reconstructions": {
+    "A": {
+      "E": {
+        "finite": 90,
+        "level_disagreements": 0,
+        "rows_checked": 97,
+        "unknown": 7
+      },
+      "H": {
+        "finite": 7023,
+        "level_disagreements": 0,
+        "rows_checked": 7346,
+        "unknown": 323
+      },
+      "K": {
+        "finite": 97,
+        "level_disagreements": 0,
+        "rows_checked": 97,
+        "unknown": 0
+      },
+      "R": {
+        "finite": 7346,
+        "level_disagreements": 0,
+        "rows_checked": 7346,
+        "unknown": 0
+      },
+      "V": {
+        "finite": 7023,
+        "level_disagreements": 0,
+        "rows_checked": 7346,
+        "unknown": 323
+      }
+    },
+    "B": {
+      "E": {
+        "finite": 100,
+        "level_disagreements": 0,
+        "rows_checked": 100,
+        "unknown": 0
+      },
+      "H": {
+        "finite": 17783,
+        "level_disagreements": 0,
+        "rows_checked": 17783,
+        "unknown": 0
+      },
+      "K": {
+        "finite": 100,
+        "level_disagreements": 0,
+        "rows_checked": 100,
+        "unknown": 0
+      },
+      "R": {
+        "finite": 17783,
+        "level_disagreements": 0,
+        "rows_checked": 17783,
+        "unknown": 0
+      },
+      "V": {
+        "finite": 17783,
+        "level_disagreements": 0,
+        "rows_checked": 17783,
+        "unknown": 0
+      }
+    }
+  },
+  "graph_training_entity_entries_absent": 1,
+  "missingness": "Readouts without a unique source coordinate retain their unknown status.",
+  "sources": "Measured calibration profiles and untreated inputs, fixed Arc training manifest, frozen publisher graph"
+}

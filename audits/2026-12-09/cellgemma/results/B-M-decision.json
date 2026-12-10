@@ -1,0 +1,39 @@
+{
+  "axis": "M",
+  "conditions": {
+    "3 levels": true,
+    "8 levels": true,
+    "above_placebo": true,
+    "adjacent": true,
+    "expression and noise matched": true,
+    "hash half 0": true,
+    "hash half 1": true,
+    "high expression": false,
+    "meaningful": true,
+    "positive_interval": true,
+    "precision": true,
+    "prospective_panel": true,
+    "slope": true,
+    "winsorized errors": true
+  },
+  "diagnostics": {
+    "3 levels": 0.04248424544057081,
+    "8 levels": 0.06317195900545566,
+    "expression and noise matched": 0.04840810290883128,
+    "hash half 0": 0.04991420751271023,
+    "hash half 1": 0.05785090278412908,
+    "high expression": null,
+    "winsorized errors": 0.050138169193152254
+  },
+  "difference": 0.05364445429027708,
+  "interval": [
+    0.04382225081616529,
+    0.06442217976398765
+  ],
+  "meaningful": 0.03,
+  "model_minus_calibration_gap": 0.0001796229233078869,
+  "placebo_gap": 0.011344628189433973,
+  "placebo_units": 6,
+  "status": "frozen conjunction not supported",
+  "study": "B"
+}
