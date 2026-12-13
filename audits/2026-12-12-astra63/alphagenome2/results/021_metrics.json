@@ -1,0 +1,46 @@
+{
+  "band": {
+    "balanced": 0.2509920634920635,
+    "gap": 0.25157563025210083,
+    "half": 0.281421869498234,
+    "hi": 0.5219801214234663,
+    "lo": -0.04086361757300168,
+    "max_chr_delete": 0.3291316526610644,
+    "min_chr_delete": 0.19892473118279574,
+    "n_chr_deletes": 8,
+    "precision": false,
+    "rule": "descriptive"
+  },
+  "binary": {
+    "balanced": 0.15831597527821784,
+    "gap": 0.1540084388185654,
+    "half": 0.11852797456601626,
+    "hi": 0.2733237333141425,
+    "lo": 0.03626778418211,
+    "max_chr_delete": 0.1888357256778309,
+    "min_chr_delete": 0.08890987587695631,
+    "n_chr_deletes": 8,
+    "precision": false,
+    "rule": "descriptive"
+  },
+  "measured_ties": 0,
+  "model_ties": 0,
+  "n": 321,
+  "nonfinite_label": 0,
+  "nonfinite_model": 2,
+  "overall": {
+    "accuracy": 0.6137071651090342,
+    "balanced": 0.613807563873573,
+    "base_hi": 0.5633871633711062,
+    "base_lo": 0.4487073004514865,
+    "chance": 0.5,
+    "clusters": 171,
+    "grouping": "all",
+    "hi": 0.6697559981365012,
+    "level": 1,
+    "lo": 0.5585527085527086,
+    "mean_sim": 0.42520820352902,
+    "n": 321,
+    "positive_baseline": 0.5077881619937694
+  }
+}

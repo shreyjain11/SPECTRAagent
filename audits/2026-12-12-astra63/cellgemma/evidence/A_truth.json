@@ -1,0 +1,24 @@
+{
+  "derived": {
+    "half": "066fe80e52920255518b5b6e28527b6a73a3a86f16e520766ddad0b7feee87ed",
+    "null": "c372c7bfe49ea170635d6584a7edfb2dc3a526ebeab7e8ff572568ecd66ad7c2",
+    "truth": "12e2241a744d3c0702f1e64a25a4a0ed455136b14d0ac9f6d52716d26eaa4cb7"
+  },
+  "phase": "truth",
+  "source_list_sha256": "a7d305bb56f4dc97a222f72413d4a304853d902708a9a0cfcbf656068200c8bb",
+  "source_stats": {
+    "A": {
+      "integer_fraction": 1.0,
+      "max": 2406.0,
+      "min_nonzero": 1.0,
+      "n": 132670
+    },
+    "H": {
+      "integer_fraction": 1.0,
+      "max": 1989.0,
+      "min_nonzero": 1.0,
+      "n": 15270
+    }
+  },
+  "utc": "2026-12-13T00:56:06+00:00"
+}

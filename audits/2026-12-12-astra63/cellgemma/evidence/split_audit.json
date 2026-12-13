@@ -1,0 +1,225 @@
+{
+  "bindings": {
+    "A": {
+      "all_features": 18080,
+      "cells_in_files": {
+        "A": 170846,
+        "H": 221273
+      },
+      "classifier": "From provider obs keys intersect official metadata, fixed report quarantine minus its three named exceptions. Public train arm defines reference lookup only. All active H/T keys disjoint. Control pools c0,c1 history c2 input c3,c4 truth. All roles linked via file + observation-index and ID digest.",
+      "command": "python src/membership.py A check",
+      "controls_repeated_across_files": 38176,
+      "decoder": "vcc",
+      "distinct_used_cells": 353943,
+      "genes_sha256": "0783e9806ff2f08cf16cedfc87e3ed6bb397c50b61b831ec95e8cb23d791a3ab",
+      "library": 52343,
+      "limitations": "No row-level training manifest or exact authors loader, base model corpus, training data revisions or contributors to packaged global prior. Internal exposure unknown at row level. The question conditions on released state. No train-only derived axis or baseline.",
+      "mapped": 17612,
+      "output_binding": {
+        "generation": {
+          "count": 100,
+          "decoder": "vcc",
+          "receipt": "A_generation.csv",
+          "sha256": "12ee37e2b47e17119c49c4ca6be2420313262201f2698119c47fc1cca1ad8e5d"
+        },
+        "long": {
+          "count": 12,
+          "decoder": "vcc",
+          "receipt": "A_long.csv",
+          "sha256": "0867263017f4691d46d9fc4fab9ecc9726546ecaee500ff4311c2cd731ef2ac9"
+        }
+      },
+      "query_batch_range": [
+        38,
+        48
+      ],
+      "query_exposure": "documented fixed public test",
+      "retained": {
+        "archive": 150,
+        "test": 100
+      },
+      "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "run": "joint ten datasets, genetic synchronization M.2.3, no per-target refits",
+      "screened": {
+        "archive": 150,
+        "test": 100,
+        "validation_excluded": 50
+      },
+      "sources": "A_sources.csv",
+      "sources_sha256": "a7d305bb56f4dc97a222f72413d4a304853d902708a9a0cfcbf656068200c8bb",
+      "unmapped_or_nonunique": 468,
+      "unresolved_or_excluded": {
+        "history": [],
+        "test": []
+      },
+      "used_ambiguous": 0,
+      "used_membership": {
+        "prompt_controls": 7638,
+        "public_reference": 183097,
+        "reference_controls": 15268,
+        "test_response": 132670,
+        "truth_controls": 15270
+      },
+      "used_unmatched": 0,
+      "used_violations": 0
+    },
+    "B": {
+      "all_features": 8248,
+      "cells_in_files": {
+        "B": 1989578
+      },
+      "classifier": "From provider obs keys intersect official metadata, fixed report quarantine minus its three named exceptions. Public train arm defines reference lookup only. All active H/T keys disjoint. Control pools c0,c1 history c2 input c3,c4 truth. All roles linked via file + observation-index and ID digest.",
+      "command": "python src/membership.py B check",
+      "controls_repeated_across_files": 0,
+      "decoder": "k562",
+      "distinct_used_cells": 120463,
+      "genes_sha256": "d0e699121147ec3893dc42010cf6084421756e546af839397e517bc6447348e4",
+      "library": 12142,
+      "limitations": "No row-level training manifest or exact authors loader, base model corpus, training data revisions or contributors to packaged global prior. Internal exposure unknown at row level. The question conditions on released state. No train-only derived axis or baseline.",
+      "mapped": 7387,
+      "output_binding": {
+        "generation": {
+          "count": 97,
+          "decoder": "k562",
+          "receipt": "B_generation.csv",
+          "sha256": "718d36f5deddc090d60d92bff1063361d7bc709ddb9882d3766cc8c0f9334d17"
+        },
+        "long": {
+          "count": 12,
+          "decoder": "k562",
+          "receipt": "B_long.csv",
+          "sha256": "ba4a90f07b957a38ad920c796137d247e8f56ff3892e4a8fb5a178b700fd0291"
+        }
+      },
+      "query_batch_range": [
+        20,
+        224
+      ],
+      "query_exposure": "documented test projection by identity, authors response filtering not applied",
+      "retained": {
+        "archive": 135,
+        "test": 97
+      },
+      "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "run": "joint ten datasets, genetic synchronization M.2.3, no per-target refits",
+      "screened": {
+        "archive": 150,
+        "test": 100,
+        "validation_excluded": 50
+      },
+      "sources": "B_sources.csv",
+      "sources_sha256": "2f2a78f328eb3e855e2d61dbc3fc1eb0a31d73d8e4e2ff0650bc672e68fcd52c",
+      "unmapped_or_nonunique": 861,
+      "unresolved_or_excluded": {
+        "history": [
+          {
+            "id": "33e10939ddaa2669",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "8af36ba0b118590b",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "0844126d629d2675",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "762aacc8e0601e2f",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "332068fd27dfcc0b",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "ea5ed312183d72ba",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "a0300a757d89dd1d",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "17a7e4294d6c9169",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "4f3f56ea2350a5d8",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "b37283f7120dc1d4",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "2443bdf7be6fb106",
+            "n": 7,
+            "reason": "under 9"
+          },
+          {
+            "id": "58836253710262a1",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "a6faa991a8769100",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "650878c1df881d39",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "4d7df760adafd315",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          }
+        ],
+        "test": [
+          {
+            "id": "b3518f95a3f0255e",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "276d3ba218963411",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          },
+          {
+            "id": "22e0b98bc93d16f7",
+            "n": 0,
+            "reason": "not present by exact symbol"
+          }
+        ]
+      },
+      "used_ambiguous": 0,
+      "used_membership": {
+        "prompt_controls": 15059,
+        "public_reference": 26614,
+        "reference_controls": 30140,
+        "test_response": 18521,
+        "truth_controls": 30129
+      },
+      "used_unmatched": 0,
+      "used_violations": 0
+    }
+  },
+  "gate": "Original provider records and source-index arrays, marker and duplicate joins, prompt regeneration, hashes for every token stream and decoded vector. See paired parity checks. Independent archive baseline uses exactly the same response rows as the axis. No training-only assertion.",
+  "rechecked": "2026-12-13T01:28:01+00:00",
+  "release": "8f211e839c3143baa9f33e720827a1a453e34f5ef447784249f7d6cbfeb5d5da",
+  "rerun": "python src/provenance.py closure"
+}

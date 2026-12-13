@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "00-scout.md": "f88bd2953122007f1e7d3e14e1856becc49e92be4098e6a52bde91e285a1e15a",
+    "01-contract.md": "7b79894ee7dd3d546602e9626b30a3f230f2fd2bf18c0030a1ec8fb49e8f3a41"
+  },
+  "exposure": "Only public aggregates and screening metadata for this study, no scored cases or matrix outcomes.",
+  "implementation": {
+    "acquire.py": "b3917ebdc587c162146aacc87ba44ab7c2224e94204effa23bc391039f202fe1",
+    "gate.py": "f84e20473e2753b2919e2ab35539a5f5351ffa2ab0c9ae33f40a64477436c950",
+    "generate.py": "568c08725a385366094d3c0bd9f47e2615d9ef0e011120e425378d8976cc2f87",
+    "membership.py": "09b96ae913656c64dcb6cb8650bdff0cebd859980007149d1888214b11dc0bb8",
+    "reduce.py": "df2bb284baf9341285663112def01293a3bd99d181cd24adb000897df73d6851",
+    "schema.py": "919ad7a0c18339597e5973a6438f9505b18d2dd5a1c9bcbf3a93bc5201f87104",
+    "score.py": "5f58400a96b5bffadd67f1d524ed19a05d2bda578d7a9e47052f004b351d42fc",
+    "sources.py": "eee4fbff267f54ada59a28d9a8618c085c12101ac58b64643c0d3850381faabc"
+  },
+  "panel": "A",
+  "release_sha256": "8f211e839c3143baa9f33e720827a1a453e34f5ef447784249f7d6cbfeb5d5da",
+  "utc": "2026-12-13T00:25:55+00:00"
+}

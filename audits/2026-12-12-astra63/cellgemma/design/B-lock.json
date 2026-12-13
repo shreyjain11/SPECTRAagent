@@ -1,0 +1,30 @@
+{
+  "development": "52f5fce21b3ffe7d35b7f5a09d4ab21558d39681c2e9bdec5cfb4553e63c7e1d",
+  "documents": {
+    "00-scout.md": "f88bd2953122007f1e7d3e14e1856becc49e92be4098e6a52bde91e285a1e15a",
+    "01-contract.md": "7b79894ee7dd3d546602e9626b30a3f230f2fd2bf18c0030a1ec8fb49e8f3a41",
+    "02-replication.md": "b6a51ec28fab16a4f57a88d313a8bb0a9110284da59e4f77547a30ad4f12163c"
+  },
+  "exposure": "Only public aggregates and screening metadata for this study, no scored cases or matrix outcomes.",
+  "implementation": {
+    "acquire.py": "b3917ebdc587c162146aacc87ba44ab7c2224e94204effa23bc391039f202fe1",
+    "gate.py": "f84e20473e2753b2919e2ab35539a5f5351ffa2ab0c9ae33f40a64477436c950",
+    "generate.py": "568c08725a385366094d3c0bd9f47e2615d9ef0e011120e425378d8976cc2f87",
+    "membership.py": "c37500326151ade68bdfeb007303c3d458370d2a166054c17a95e9ca4b6ce032",
+    "notebooks.py": "df66bd2a079abe9dec1b062e6240504ad12d5c46eee0447e666c120b1050fcac",
+    "package.py": "11281ade4555d0b6dd06e9d5bc043ed7b9464283b09ff21e8dae2696e5177116",
+    "parity.py": "45dcba186c0676ec9e71361a90e9adf15d0838a386251c553bb600e601631949",
+    "plots.py": "88327d35e3078be6d01accb8e48da305be980804de4b923c12a5a3f63ee7fe0e",
+    "provenance.py": "06505eefef3f1dfa0fd7a5c9aab3f6ce8383a2f5ae34ef7a483e4fef352e88a4",
+    "recheck.py": "3a25a7b1ab4a4c8e21829d841d2e9785f3894a0383420403fb706ec6f57b2f96",
+    "reduce.py": "df2bb284baf9341285663112def01293a3bd99d181cd24adb000897df73d6851",
+    "reference.py": "b1cb5487744f8b5001a5cedd574996cfca6810a307c8f9c06341863524b71225",
+    "robust.py": "f3758187f9415609e8a28ef74104c803770321694c22b111ab1bb1af0457745a",
+    "schema.py": "919ad7a0c18339597e5973a6438f9505b18d2dd5a1c9bcbf3a93bc5201f87104",
+    "score.py": "5f58400a96b5bffadd67f1d524ed19a05d2bda578d7a9e47052f004b351d42fc",
+    "sources.py": "eee4fbff267f54ada59a28d9a8618c085c12101ac58b64643c0d3850381faabc"
+  },
+  "panel": "B",
+  "release_sha256": "8f211e839c3143baa9f33e720827a1a453e34f5ef447784249f7d6cbfeb5d5da",
+  "utc": "2026-12-13T00:56:53+00:00"
+}

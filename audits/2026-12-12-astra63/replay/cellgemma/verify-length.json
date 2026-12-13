@@ -1,0 +1,75 @@
+{
+  "A": {
+    "256": {
+      "conditions": 12,
+      "stopped": 0,
+      "minimum_tokens": 256,
+      "median_tokens": 256.0,
+      "maximum_tokens": 256,
+      "scores": {
+        "Within 0.10": 0.9592920353982302,
+        "Delta MAE": 0.035704377234916415,
+        "Sign accuracy": 0.5129112775130474,
+        "Pearson delta": 0.07048628327260104
+      }
+    },
+    "1024": {
+      "conditions": 12,
+      "stopped": 1,
+      "minimum_tokens": 522,
+      "median_tokens": 1024.0,
+      "maximum_tokens": 1024,
+      "scores": {
+        "Within 0.10": 0.9440435670524167,
+        "Delta MAE": 0.03964206456478423,
+        "Sign accuracy": 0.5110959836623553,
+        "Pearson delta": 0.04262138211578375
+      }
+    },
+    "8192": {
+      "conditions": 12,
+      "stopped": 3,
+      "minimum_tokens": 522,
+      "median_tokens": 8192.0,
+      "maximum_tokens": 8192,
+      "scores": {
+        "Within 0.10": 0.8605854322668484,
+        "Delta MAE": 0.06690810772899516,
+        "Sign accuracy": 0.5098479691400045,
+        "Pearson delta": 0.03014074928752726
+      }
+    },
+    "reproduced_1024_minus_256_within_tolerance": -0.015248468345813495,
+    "longer_outputs_match_complete_shorter_prefixes": 12
+  },
+  "B": {
+    "256": {
+      "conditions": 12,
+      "stopped": 0,
+      "minimum_tokens": 256,
+      "median_tokens": 256.0,
+      "maximum_tokens": 256,
+      "scores": {
+        "Within 0.10": 0.9605640535372849,
+        "Delta MAE": 0.02456608826516077,
+        "Sign accuracy": 0.5266631987402992,
+        "Pearson delta": 0.22818432024816537
+      }
+    },
+    "1024": {
+      "conditions": 12,
+      "stopped": 0,
+      "minimum_tokens": 1024,
+      "median_tokens": 1024.0,
+      "maximum_tokens": 1024,
+      "scores": {
+        "Within 0.10": 0.953140816556068,
+        "Delta MAE": 0.02612342961275622,
+        "Sign accuracy": 0.5241653544783114,
+        "Pearson delta": 0.16182951792806843
+      }
+    },
+    "reproduced_1024_minus_256_within_tolerance": -0.007423236981216978,
+    "longer_outputs_match_complete_shorter_prefixes": 12
+  }
+}

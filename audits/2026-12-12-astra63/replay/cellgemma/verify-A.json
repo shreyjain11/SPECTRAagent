@@ -1,0 +1,99 @@
+{
+  "conditions": 97,
+  "readouts_before_self_exclusion": 7346,
+  "ambiguous_raw_readout_identifiers": 2,
+  "retained_ambiguous_readout_identifiers": 0,
+  "token_streams_bound_to_receipts": 97,
+  "tokens_min_median_max": [
+    256,
+    256.0,
+    256
+  ],
+  "finite_whole_profile_scores_checked": 1067,
+  "max_absolute_whole_profile_difference": 4.989789692544377e-10,
+  "condition_by_stability_or_dispersion_level_scores_checked": 2910,
+  "max_absolute_level_score_difference": 4.995787117323403e-10,
+  "independent_quintile_endpoints": {
+    "S": {
+      "CellGemma": {
+        "low_stability": 0.8498667382527315,
+        "high_stability": 0.9825335727670206,
+        "contrast": 0.13266683451428915,
+        "family_adjusted_99_375pct_interval": [
+          0.11824552161897683,
+          0.15027681713264962
+        ]
+      },
+      "Calibration mean": {
+        "low_stability": 0.857785393532943,
+        "high_stability": 0.9826881354758945,
+        "contrast": 0.12490274194295163,
+        "family_adjusted_99_375pct_interval": [
+          0.11022382775449314,
+          0.14286098518317242
+        ]
+      },
+      "No change": {
+        "low_stability": 0.919208174783978,
+        "high_stability": 0.9845105668493275,
+        "contrast": 0.06530239206534943,
+        "family_adjusted_99_375pct_interval": [
+          0.047197476785904274,
+          0.08887283970418164
+        ]
+      }
+    },
+    "M": {
+      "CellGemma": {
+        "low_stability": 0.05502476024053485,
+        "high_stability": 0.02868606082758797,
+        "contrast": 0.02633869941294689,
+        "family_adjusted_99_375pct_interval": [
+          0.02462200436546223,
+          0.028805290969003097
+        ]
+      },
+      "Calibration mean": {
+        "low_stability": 0.05378034942326782,
+        "high_stability": 0.02867131587691808,
+        "contrast": 0.025109033546349743,
+        "family_adjusted_99_375pct_interval": [
+          0.023373387567318063,
+          0.027603896207423786
+        ]
+      },
+      "No change": {
+        "low_stability": 0.04318755815948295,
+        "high_stability": 0.02631274254907451,
+        "contrast": 0.016874815610408437,
+        "family_adjusted_99_375pct_interval": [
+          0.014084931311784267,
+          0.020653098630428145
+        ]
+      }
+    }
+  },
+  "endpoint_definitions": {
+    "S": "Fraction of errors within 0.10, high stability minus low stability.",
+    "M": "Mean absolute error, low stability minus high stability. Confidence intervals resample complete conditions."
+  },
+  "mean_over_conditions": {
+    "CellGemma": {
+      "Delta MAE": 0.03967151428547395,
+      "Within 0.10": 0.9377898842969132,
+      "Sign accuracy": 0.5155119643641667,
+      "Pearson delta": 0.06070742863908127
+    },
+    "Calibration mean": {
+      "Delta MAE": 0.03928790362057459,
+      "Within 0.10": 0.9400931167392677,
+      "Sign accuracy": 0.516043910766551,
+      "Pearson delta": 0.06730028721127423
+    },
+    "No change": {
+      "Delta MAE": 0.03423297951878937,
+      "Within 0.10": 0.958453038122789,
+      "Sign accuracy": 0.5
+    }
+  }
+}

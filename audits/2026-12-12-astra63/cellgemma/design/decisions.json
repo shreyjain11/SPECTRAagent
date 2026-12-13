@@ -1,0 +1,48 @@
+{
+  "state": "bounded replication with source checks complete",
+  "finish_cycles": [
+    {"action":"Independent original-data reaggregation, batch matching, complete source and statistical checks","decision":"Original claims unchanged. Batch diagnostics retained.","next":"Clean extraction and independent regeneration"},
+    {"action":"Archive and standalone rerun, repeat live finish review","decision":"Complete bounded external replication","next":"No required scientific work remains. Deliver archive for controller."}
+  ],
+  "queue": [
+    {
+      "claim": "C",
+      "stage": "A",
+      "result": "supported",
+      "action": "freeze and run B",
+      "executed": true
+    },
+    {
+      "claim": "C",
+      "stage": "B",
+      "result": "supported",
+      "action": "rerun full membership, profile overlap and parity",
+      "executed": true
+    },
+    {
+      "claim": "T",
+      "stage": "archive search",
+      "result": "release inventory and Google docs lack trainer manifest",
+      "dependency": "Checkpoint-linked original training rows, loaders, exclusions and prior contributors",
+      "bounded_recheck": "If authoritative manifest appears, exact record join and new exposure review before any training-only test. CPU metadata pass up to 20 minutes.",
+      "required_for_C": false
+    },
+    {
+      "claim": "K and F",
+      "stage": "unused options",
+      "result": "Primary stopping condition met. No results asserted."
+    }
+  ],
+  "constraints": {
+    "capacity": "At start ~114 GiB available unified RAM and ~2.6 TiB disk. Shared GPU lock used for each generation stage. Peak torch allocation under 23 GB.",
+    "data": "Three public matrices, approximately 36.24 GB combined. Repeated Arc controls counted once. No additional paid resources.",
+    "software": "CPU analysis and numerical inference stacks pinned separately. Use native PyTorch ops, USE_HUB_KERNELS=NO and offline generation.",
+    "non_scientific_failures": [
+      "Two single-connection Arc transfers replaced by bounded concurrent resumable ranges. Same bytes verified.",
+      "Initial slow Zenodo transfer resumed with six workers. Provider MD5 passed.",
+      "Metadata rotation overflow corrected before matrix extraction.",
+      "Optional activation download failed offline before generation. Disabled optional kernels and reran successfully."
+    ]
+  },
+  "stop_basis": "C passed all original scientific criteria under the external-reference contract. No time or resource exhaustion invoked."
+}

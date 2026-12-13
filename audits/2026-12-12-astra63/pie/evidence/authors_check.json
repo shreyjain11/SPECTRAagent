@@ -1,0 +1,13 @@
+{
+  "arc_average": 0.4222110688084343,
+  "correlation": 0.99999599700963,
+  "fresh_average": 0.42222068520893047,
+  "max_abs_difference": 0.010209113359451294,
+  "mean_abs_difference": 0.0002173526750104997,
+  "median_abs_difference": 5.589425563812256e-05,
+  "rows": 884,
+  "scope": "A tested-gene AP, self included. Official file used for QA only.",
+  "sha256": "cfdf863f1baa30a1a6751bf2b60ee9b6bb63c20c45483b664f086e84989d42f2",
+  "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/eval/unseen_ctx/granular_best_auprc.csv",
+  "within_001": 883
+}

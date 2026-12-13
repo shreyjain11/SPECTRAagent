@@ -1,0 +1,198 @@
+{
+  "all_types": 1821,
+  "asset_sha256": "8dea54809628960238ceeebbde1bd176112bfe0592ea71e6870564d20cc94f21",
+  "baseline_length_rows": 1301,
+  "baseline_mean_model_rows_per_target": 26020,
+  "blocks": 145,
+  "by_target_distinct": {
+    "CD14+ Mono": 20,
+    "CD4+ T naive": 20,
+    "CD8+ T naive": 20,
+    "Early Lymphoid": 19,
+    "G/M prog": 20,
+    "HSC": 20,
+    "MK/E prog": 20,
+    "NK": 20,
+    "Plasma": 20,
+    "pDC": 20
+  },
+  "cells": 72023,
+  "class_mapped": 77460,
+  "classes": 10,
+  "collection": "f6c50495-3361-40ed-a819-fb9644396ed9",
+  "condition_ids": [
+    "UBERON:0002371_CL:0000819",
+    "UBERON:0002371_CL:0001054",
+    "UBERON:0002371_CL:0002396",
+    "UBERON:0002371_CL:0000896",
+    "UBERON:0002371_CL:0000895",
+    "UBERON:0002371_CL:0000906",
+    "UBERON:0002371_CL:0000900",
+    "UBERON:0002371_CL:0000838",
+    "UBERON:0002371_CL:0000765",
+    "UBERON:0002371_CL:0000557",
+    "UBERON:0002371_CL:0000037",
+    "UBERON:0002371_CL:0001065",
+    "UBERON:0002371_CL:0000050",
+    "UBERON:0002371_CL:0000623",
+    "UBERON:0002371_CL:0000788",
+    "UBERON:0002371_CL:0000552",
+    "UBERON:0002371_CL:0000786",
+    "UBERON:0002371_CL:0000547",
+    "UBERON:0002371_CL:0000818",
+    "UBERON:0002371_CL:0000990",
+    "UBERON:0002371_CL:0000784"
+  ],
+  "dataset": "cd2f23c1-aef1-48ae-8eb4-0bcf124e567d",
+  "distance_1": {
+    "blocks": 42,
+    "distinct": 313,
+    "n": 326,
+    "range_kb": [
+      1059,
+      3971
+    ],
+    "similarity": 0.31791561384731554
+  },
+  "distance_2": {
+    "blocks": 42,
+    "distinct": 313,
+    "n": 325,
+    "range_kb": [
+      3995,
+      8862
+    ],
+    "similarity": 0.14346274142346271
+  },
+  "distance_3": {
+    "blocks": 47,
+    "distinct": 322,
+    "n": 325,
+    "range_kb": [
+      8928,
+      23170
+    ],
+    "similarity": 0.07127542756091995
+  },
+  "distance_4": {
+    "blocks": 30,
+    "distinct": 323,
+    "n": 325,
+    "range_kb": [
+      23177,
+      58777
+    ],
+    "similarity": 0.02679408768968653
+  },
+  "doi": "10.1158/2643-3230.BCD-24-0342",
+  "donor_targets": 221,
+  "donors": 28,
+  "effective": 149,
+  "evaluated_train_intersections": 0,
+  "gate": true,
+  "genes": 1301,
+  "in_scope": 173755,
+  "levels": [
+    {
+      "distinct": 33,
+      "donor_target_sources": 884,
+      "donors": 28,
+      "level": 1,
+      "max": 0.9885286396321616,
+      "mean": 0.9420176646033813,
+      "median": 0.9369518235384516,
+      "min": 0.895276300354488,
+      "pairs": 40,
+      "q25": 0.9232440462597291,
+      "q75": 0.9582837062444165,
+      "sources": 17,
+      "targets": 10,
+      "ties": 7
+    },
+    {
+      "distinct": 39,
+      "donor_target_sources": 884,
+      "donors": 28,
+      "level": 2,
+      "max": 0.933598757631555,
+      "mean": 0.9045391815821681,
+      "median": 0.9053013536588104,
+      "min": 0.8756609527072668,
+      "pairs": 40,
+      "q25": 0.8945360885418134,
+      "q75": 0.911760745647168,
+      "sources": 16,
+      "targets": 10,
+      "ties": 1
+    },
+    {
+      "distinct": 33,
+      "donor_target_sources": 884,
+      "donors": 28,
+      "level": 3,
+      "max": 0.9044912703365571,
+      "mean": 0.8874462175791634,
+      "median": 0.888514610434491,
+      "min": 0.862929453063457,
+      "pairs": 40,
+      "q25": 0.8826369321279866,
+      "q75": 0.896548126264944,
+      "sources": 16,
+      "targets": 10,
+      "ties": 7
+    },
+    {
+      "distinct": 32,
+      "donor_target_sources": 884,
+      "donors": 28,
+      "level": 4,
+      "max": 0.895741214219723,
+      "mean": 0.873223009844479,
+      "median": 0.8737334674586525,
+      "min": 0.8504953215226676,
+      "pairs": 40,
+      "q25": 0.867109482715843,
+      "q75": 0.8821671264051973,
+      "sources": 13,
+      "targets": 10,
+      "ties": 8
+    },
+    {
+      "distinct": 37,
+      "donor_target_sources": 884,
+      "donors": 28,
+      "level": 5,
+      "max": 0.8654683419636566,
+      "mean": 0.8260195182797333,
+      "median": 0.8355824720013667,
+      "min": 0.7820260227132236,
+      "pairs": 40,
+      "q25": 0.8075327893333983,
+      "q75": 0.8444724425878305,
+      "sources": 7,
+      "targets": 10,
+      "ties": 3
+    }
+  ],
+  "min_cells": 20,
+  "pairs": 200,
+  "plan": {
+    "design_sd": 0.045,
+    "half": 0.017449178396978727,
+    "max_half": 0.08,
+    "pilot_sd": 0.027559284405453955
+  },
+  "records_sha256": "438668e483787d0f2ab2184ba2b89fe157d75c9914e1f7aa1b55df87e1081a73",
+  "reference_terms": 9873656,
+  "release": "2026-10-13T15:37:48+00:00",
+  "resolution": 0.0001,
+  "sources": "21 observed reference names, train-core external expression only for proximity. Baselines fixed zero, log v46 length, off-target model mean for raw profiles.",
+  "subseries": {
+    "Granja2019": 2,
+    "HCA_BM": 8,
+    "Oetjen2018": 18
+  },
+  "total": 263159,
+  "unmatched_strict": 185,
+  "version": "2cf4ad28-177f-4326-ab49-c4cb012c295d"
+}

@@ -1,0 +1,64 @@
+{
+  "inputs": {
+    "021": {
+      "allele_absent": 20,
+      "allele_in_table": 341,
+      "allele_without_gene": 18,
+      "complete_bgzf_blocks": 4313,
+      "indexed_snvs": 361,
+      "ranges": 303,
+      "unambiguous": 323
+    },
+    "609": {
+      "allele_absent": 15,
+      "allele_in_table": 346,
+      "allele_without_gene": 130,
+      "complete_bgzf_blocks": 3318,
+      "indexed_snvs": 361,
+      "ranges": 285,
+      "unambiguous": 216
+    },
+    "A": {
+      "test": 1821,
+      "train_violations": 0,
+      "v32_min_clearance": 1052025,
+      "verified_reference_genes": 11336
+    },
+    "B": {
+      "test": 1976,
+      "train_violations": 0,
+      "v32_min_clearance": 1048938,
+      "verified_reference_genes": 11336
+    }
+  },
+  "portable": {
+    "021": {
+      "clusters": 171,
+      "correct": 197.0,
+      "matched": 323,
+      "n": 321
+    },
+    "609": {
+      "clusters": 133,
+      "correct": 132.0,
+      "matched": 216,
+      "n": 215
+    },
+    "A": {
+      "donors": 28,
+      "half": 0.015761458672088995,
+      "mean": 0.2133777010028286,
+      "n": 4420,
+      "positive": 28,
+      "sign_tail": 3.725290298461914e-09
+    },
+    "B": {
+      "donors": 8,
+      "half": 0.020856145893914248,
+      "mean": 0.3262896875117011,
+      "n": 1360,
+      "positive": 8,
+      "sign_tail": 0.00390625
+    }
+  }
+}

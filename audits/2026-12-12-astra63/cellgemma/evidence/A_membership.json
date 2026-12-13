@@ -1,0 +1,49 @@
+{
+  "all_features": 18080,
+  "cells_in_files": {
+    "A": 170846,
+    "H": 221273
+  },
+  "classifier": "From provider obs keys intersect official metadata, fixed report quarantine minus its three named exceptions. Public train arm defines reference lookup only. All active H/T keys disjoint. Control pools c0,c1 history c2 input c3,c4 truth. All roles linked via file + observation-index and ID digest.",
+  "command": "python src/membership.py A",
+  "controls_repeated_across_files": 38176,
+  "decoder": "vcc",
+  "distinct_used_cells": 353943,
+  "genes_sha256": "0783e9806ff2f08cf16cedfc87e3ed6bb397c50b61b831ec95e8cb23d791a3ab",
+  "library": 52343,
+  "limitations": "No row-level training manifest or exact authors loader, base model corpus, training data revisions or contributors to packaged global prior. Internal exposure unknown at row level. The question conditions on released state. No train-only derived axis or baseline.",
+  "mapped": 17612,
+  "query_batch_range": [
+    38,
+    48
+  ],
+  "query_exposure": "documented fixed public test",
+  "retained": {
+    "archive": 150,
+    "test": 100
+  },
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "run": "joint ten datasets, genetic synchronization M.2.3, no per-target refits",
+  "screened": {
+    "archive": 150,
+    "test": 100,
+    "validation_excluded": 50
+  },
+  "sources": "A_sources.csv",
+  "sources_sha256": "a7d305bb56f4dc97a222f72413d4a304853d902708a9a0cfcbf656068200c8bb",
+  "unmapped_or_nonunique": 468,
+  "unresolved_or_excluded": {
+    "history": [],
+    "test": []
+  },
+  "used_ambiguous": 0,
+  "used_membership": {
+    "prompt_controls": 7638,
+    "public_reference": 183097,
+    "reference_controls": 15268,
+    "test_response": 132670,
+    "truth_controls": 15270
+  },
+  "used_unmatched": 0,
+  "used_violations": 0
+}

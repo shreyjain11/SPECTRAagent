@@ -1,0 +1,92 @@
+{
+  "scientific_package": "alphagenome2",
+  "verified_payloads": 98,
+  "files_including_manifest": 99,
+  "total_bytes": 2845485,
+  "package_manifest": "inventory.json",
+  "manifest_sha256": "94ece2b4a71145f723abb53569811b7e8d7d3fdf307fe5da13c6066235b5da9d",
+  "controller_archive_sha256": "4b26152307b6ecc807a42c67cc538c9a2448dceba865f2e0bea88e1a4db44a46",
+  "archive_entry_digests_match": true,
+  "compact_release_scan_findings": [],
+  "independent_calculation": {
+    "A": {
+      "reference_scores": 4420,
+      "targets_by_donor": 221,
+      "levels": [
+        0.16933452086606018,
+        -0.0059077868454572415,
+        -0.09292235209207908,
+        -0.11405028171578555,
+        -0.04404318013676849
+      ],
+      "positive": 28,
+      "contrast": {
+        "units": 28,
+        "estimate": 0.2133777010028286,
+        "lower": 0.1976162423307396,
+        "upper": 0.2291391596749176
+      },
+      "decision": "supported"
+    },
+    "B": {
+      "reference_scores": 1360,
+      "targets_by_donor": 68,
+      "levels": [
+        0.23234510679728546,
+        0.005636702200983778,
+        -0.1184885627604165,
+        -0.15640377625606477,
+        -0.09394458071441568
+      ],
+      "positive": 8,
+      "contrast": {
+        "units": 8,
+        "estimate": 0.32628968751170107,
+        "lower": 0.3054335416177868,
+        "upper": 0.34714583340561533
+      },
+      "decision": "supported"
+    }
+  },
+  "rerun_on_separate_copy": {
+    "model": "alphagenome2",
+    "notebooks": [
+      {
+        "file": "01_expression.ipynb",
+        "cells": 5,
+        "embedded_pngs": 3
+      },
+      {
+        "file": "02_variants.ipynb",
+        "cells": 4,
+        "embedded_pngs": 1
+      }
+    ],
+    "plots": [
+      {
+        "path": "figures/genomic_distance.png",
+        "pixels_equal": true,
+        "original_sha256": "cc68ee59f5a986f121e35ca223291c9b67376768754236c8851a695e78c053e6",
+        "regenerated_sha256": "cc68ee59f5a986f121e35ca223291c9b67376768754236c8851a695e78c053e6"
+      },
+      {
+        "path": "figures/reference_transfer.png",
+        "pixels_equal": true,
+        "original_sha256": "1bc5609c8709493cf9fac3b83c1c59252bf0dc59ebe8226bf35b6d0fe1d67b67",
+        "regenerated_sha256": "1bc5609c8709493cf9fac3b83c1c59252bf0dc59ebe8226bf35b6d0fe1d67b67"
+      },
+      {
+        "path": "figures/specificity.png",
+        "pixels_equal": true,
+        "original_sha256": "2f58a8ffff8abaa93ec89921efb0967a4cb8dbfeb8f19e70fdb9ba763de0bbe7",
+        "regenerated_sha256": "2f58a8ffff8abaa93ec89921efb0967a4cb8dbfeb8f19e70fdb9ba763de0bbe7"
+      },
+      {
+        "path": "figures/variant_direction.png",
+        "pixels_equal": true,
+        "original_sha256": "0f33743b01cffa824711861b418044ac05cd3dc6667c0e16f438a0b4c9c31770",
+        "regenerated_sha256": "0f33743b01cffa824711861b418044ac05cd3dc6667c0e16f438a0b4c9c31770"
+      }
+    ]
+  }
+}

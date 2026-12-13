@@ -1,0 +1,116 @@
+{
+  "by_cell_support": [
+    {
+      "conditions": 33,
+      "estimate": {
+        "half_width": 0.040334248564256873,
+        "hi": 0.07044930562815557,
+        "lo": -0.010219191500358177,
+        "mean": 0.030115057063898696,
+        "n": 33,
+        "sd": 0.11375071178560073
+      },
+      "high": 4074,
+      "low": 1552
+    },
+    {
+      "conditions": 34,
+      "estimate": {
+        "half_width": 0.03764815011054747,
+        "hi": 0.12257827231477025,
+        "lo": 0.0472819720936753,
+        "mean": 0.08493012220422277,
+        "n": 34,
+        "sd": 0.10790017283218953
+      },
+      "high": 1548,
+      "low": 916
+    },
+    {
+      "conditions": 33,
+      "estimate": {
+        "half_width": 0.037842188371723214,
+        "hi": 0.19140471051031005,
+        "lo": 0.11572033376686364,
+        "mean": 0.15356252213858684,
+        "n": 33,
+        "sd": 0.10672259967730993
+      },
+      "high": 913,
+      "low": 67
+    }
+  ],
+  "history_half_rank_correlation": 0.32737519195142684,
+  "level_agreement": [
+    {
+      "level": 1,
+      "median_basal": 2.5862673335687045,
+      "model_archive_sign_match": 0.9971739130434782,
+      "model_prior_sign_match": 0.9986231884057971,
+      "numerical_departures": 0.01656038647342995,
+      "readouts": 2070
+    },
+    {
+      "level": 2,
+      "median_basal": 2.3177354615371706,
+      "model_archive_sign_match": 0.9900338818973863,
+      "model_prior_sign_match": 0.9982623426911907,
+      "numerical_departures": 0.010256534365924492,
+      "readouts": 2066
+    },
+    {
+      "level": 3,
+      "median_basal": 2.3429169853119842,
+      "model_archive_sign_match": 0.9623444976076555,
+      "model_prior_sign_match": 0.9977416267942584,
+      "numerical_departures": 0.009358851674641148,
+      "readouts": 2090
+    },
+    {
+      "level": 4,
+      "median_basal": 2.6088302224648796,
+      "model_archive_sign_match": 0.8926135808500244,
+      "model_prior_sign_match": 0.997371763556424,
+      "numerical_departures": 0.007816316560820713,
+      "readouts": 2047
+    },
+    {
+      "level": 5,
+      "median_basal": 2.330128303346541,
+      "model_archive_sign_match": 0.6956596558317399,
+      "model_prior_sign_match": 0.9974187380497131,
+      "numerical_departures": 0.007079349904397706,
+      "readouts": 2092
+    }
+  ],
+  "mean_of_wrong_pairings": {
+    "BA": 0.5596925157366943,
+    "contrast": 0.08948072843359658,
+    "pearson": 0.1747930584185028
+  },
+  "note": "Descriptive, no multiplicity-adjusted tests. Query counts are ancillary. Rotation changes the specificity question. Historical sensitivity uses two disjoint subsets of conditions and controls.",
+  "rotation_original": {
+    "BA": 0.5595304257605906,
+    "contrast": 0.08948984268625594,
+    "pearson": 0.17620816264551162,
+    "shift": 0
+  },
+  "using_half_reference": [
+    {
+      "half_width": 0.016959150168808924,
+      "hi": 0.07810496767531783,
+      "lo": 0.04418666733769998,
+      "mean": 0.0611458175065089,
+      "n": 100,
+      "sd": 0.08547024132240065
+    },
+    {
+      "half_width": 0.021002517817558887,
+      "hi": 0.10144907640436629,
+      "lo": 0.05944404076924851,
+      "mean": 0.0804465585868074,
+      "n": 100,
+      "sd": 0.10584789027614644
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "UTC": "2026-12-13T00:49:12.427456+00:00",
+  "description": "Before any scoring or test label analysis on this panel. Restricted to training responses, controls and metadata.",
+  "sha256": {
+    "evidence/C_controls.json": "09c7fbf5864840d769499cb90bb4e6cdf51edb4b924837462681649904776541",
+    "evidence/decision_A.json": "4043f684cd321a85abac8ad997ac4b4bdf6b7f8127b03bfcb92ecf1582bcac18",
+    "evidence/essential_check.json": "2711f530e392437037ff743c7cf7940cc4a689d662503474a589a81e6554484f",
+    "evidence/gwps_file.json": "82f361424404f8e3199cea5cfe1b660e5836c6b11af3bccee4eb763dc47ce22d",
+    "evidence/join_C.json": "bebdf79ba02f04dce82680ca4c9f239cc4fafce4d966ac9943d5e57b498e5685",
+    "evidence/lineage.json": "748f230e9c83305e028ac9068c1c475e3b4fb640735b61a48ec4d02811c9a726",
+    "evidence/panel_B.json": "068b8a70b0ae76e5cdfaed55d830499c0ae3ce04596264e8cea17b3b6f85fb69",
+    "evidence/panel_C.json": "26ab237aa6b7e253bc435deda7af549ffcd8ba954f24c7a72469672d1987881a",
+    "evidence/split_audit_C.json": "07ec9fd95c57e24b299cfa9e40571931bd489aa3ad8188387ac76e8f93274bfe",
+    "results/curves_A.csv": "61c09d690b49a0c77d30f8fd375bfbd50c40762f6b93dd94c7f1740f730d9bba",
+    "results/prospective_C.csv": "228e187a41319fbf422fe41af9699da15a8d31dfa6040c871cb72fb791dfe330",
+    "results/prospective_rows_C.csv": "57a4cf27af3a88eff9b8ac9d9f57440f339141f693422db74145fd06c6ec72c7",
+    "results/scores_A.csv": "73d38e43cc53224b47f006e932ce466c29cc11932e633a5a728a74b3f8c59a25",
+    "scripts/binding.py": "e59225bff09176edce8539d5484fd4f5bcc7faf2c25ac6cf378542a8e66ef2ea",
+    "scripts/common.py": "14e717395f64a98e5ce2efe6ab0797a5364abe528291078b53c0211edb961e83",
+    "scripts/experiment.py": "344cf2e6add25ea1c3215326d6ce9b93dad19245049aa82ac25ab1fcf2e4eb5a",
+    "scripts/inference.py": "46c7555ff7c9dd72db15489ff07ef0e52d5096e4a9db4466eaa263cff02f788f",
+    "scripts/panel.py": "f4dcc24fbd633391815ad451fc6ad5d3b3d1cbb3ac4360532117e0328d1777b8",
+    "scripts/preflight.py": "24dcc354992cfa8cd2bdf55b2ec22788e7a8eccb4b39f793434aedcabe143473",
+    "scripts/score.py": "d03cb7623941a31645ce7309f75b1b3a8b0d920c3f380f21b7b62dd62d26f232",
+    "scripts/statistics_audit.py": "5cfdb99e770ef16c44e0a2ea58badb3bc3bd7e8118b527209743cd7d06b8c5ca",
+    "spec/design.md": "394df78de9a982c861a1a8641fc6c3ec55d213bb38328f105c5d6a4d32973d68",
+    "spec/measurement_check.md": "ece351d07c65ed456aa84c00c95dd9bcdbd418929787221da1379db649f51621",
+    "spec/replication.md": "f6fc3befb4063722e9fbc78027fea973456e61ee53c3a3b79f66da5aff899f8d",
+    "spec/route.md": "3f404ae2b38362e61143e169ea28126b82c9ec0252ea157d775d604869c228cb",
+    "spec/screening.md": "a4ffef0003ca869c57a41db99081dcf54dfe0867f12dd98362dd276704c4c1c9"
+  }
+}

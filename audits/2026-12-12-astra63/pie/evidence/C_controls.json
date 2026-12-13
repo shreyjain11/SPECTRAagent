@@ -1,0 +1,20 @@
+{
+  "batches": 267,
+  "conflicts": 0,
+  "control_batches": 267,
+  "control_n": 75328,
+  "control_row_indices_sha": "e18c7f51bb0bed58e52fbd1bf7c7644cb99f8489b2d41ab9a557f2f3320c15db",
+  "control_sha": "8bb05062b955cd137bbc63125a841e58586f817d97036da28f746f2031fe3c6e",
+  "count_map_sha": "975c94142cfc6d112e4c147ce15102ded987f53600c81efaf710a69e17a0ef71",
+  "ctrl_vs_A_corr": 0.996226623043003,
+  "ctrl_vs_A_mean_abs": 0.04133525863289833,
+  "day6_distinct_cells": 310385,
+  "day8_controls_duplicating_day6": 0,
+  "fingerprint_genes": 6544,
+  "id_checked": 931,
+  "release_n": 1989578,
+  "shared_gene_count": 6544,
+  "source_file": "d3269d9c863d96555eba768b42ab330cc1b57493cd33b4ac8fe7fbab8278f104",
+  "source_gene_count": 8248,
+  "symbol_only": 0
+}

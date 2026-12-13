@@ -1,0 +1,14 @@
+[
+  {
+    "sha256": "bea5d97e8119ee580e46f67f7ffe577ef5a89da073796fddb641fdf20208c1b2",
+    "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/MODEL_LICENSE.md"
+  },
+  {
+    "sha256": "59361c546dafa34c7d10e0aee5af565b6d4c658a64661ca7465eda2604082b63",
+    "url": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/MODEL_ACCEPTABLE_USE_POLICY.md"
+  },
+  {
+    "sha256": "8dad297919c8c508c5cae28aac6fa059e34daf66071ef0f30f3d1528b262c86a",
+    "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion/resolve/abfa3da0f3bb98c9df9c90082386ed0c7c9282d3/DATA_LICENSE.md"
+  }
+]

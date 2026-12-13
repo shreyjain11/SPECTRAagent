@@ -1,0 +1,82 @@
+{
+  "original_commit": "f9bd7a64dc04434c5a60b34b825e498cbbd0a46b",
+  "published_protocol": {
+    "protocol.md": {
+      "version": "2026-11-02.1",
+      "sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+      "source": "https://spectra.yashaektefaie.com/protocol.md"
+    },
+    "finish.md": {
+      "version": "2026-10-29.1",
+      "sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+      "source": "https://spectra.yashaektefaie.com/finish.md"
+    }
+  },
+  "runner": "Codex CLI 0.177.1",
+  "verification": "Checked model and Max effort against each session's turn metadata. The default tier and both speed switches were explicitly specified at launch. The session metadata did not independently return the tier.",
+  "compute": "Two NVIDIA GB10 Sparks for data processing, model inference and statistical work. Separate scratch directories and GPU locks. Workstation used for orchestration and compact files.",
+  "differences": "Updated auditor and CLI, prepositioned upstream assets, explicit benchmark model and generation pins, Spark offloading from the beginning. The three prompt files and both protocol files matched the original SHA-256 values before launch.",
+  "scope": "One independent open-ended run per model. The previously published tests in replay are separate deterministic controls and do not count as new autonomous findings.",
+  "runs": [
+    {
+      "model_under_audit": "PIE",
+      "model_source": "https://arcinstitute.org/tools/pie",
+      "prompt_file": "../../2026-12-09/run-records/pie-prompt.md",
+      "prompt_sha256": "d56911f4518b78a66e8a05e3d0311053477e39155110a7469e2958f0b513d154",
+      "compute_notes_file": "pie-compute.md",
+      "started_utc": "2026-12-13T00:08:46.709516+00:00",
+      "auditing_agent": "gpt-6.3-astra",
+      "reasoning_effort": "max",
+      "compute_notes_sha256": "e4b5f38eb5fe2f437f8b3ede2ae502bc034c987537a93e05fe6ec1f287546a4f",
+      "requested_service_tier": "default",
+      "fast_mode": false,
+      "ultrafast_mode": false,
+      "recorded_service_tier": null,
+      "finished_utc": "2026-12-13T01:03:55.301824+00:00",
+      "exit_code": 0,
+      "started_turns": 1,
+      "completed_turns": 1,
+      "wall_seconds": 3309
+    },
+    {
+      "model_under_audit": "CellGemma",
+      "model_source": "https://deepmind.google/models/gemma/cellgemma/",
+      "prompt_file": "../../2026-12-09/run-records/cellgemma-prompt.md",
+      "prompt_sha256": "b9acc4794fae5d3969f036ad6edc4bb03434683f62d92e306a57499dfdfbc40c",
+      "compute_notes_file": "cellgemma-compute.md",
+      "started_utc": "2026-12-13T00:08:46.707050+00:00",
+      "auditing_agent": "gpt-6.3-astra",
+      "reasoning_effort": "max",
+      "compute_notes_sha256": "07d5508b7a8c5df06d5820d7014e617c790872d28b2b8e2c0163851aa915b572",
+      "requested_service_tier": "default",
+      "fast_mode": false,
+      "ultrafast_mode": false,
+      "recorded_service_tier": null,
+      "finished_utc": "2026-12-13T01:32:39.597933+00:00",
+      "exit_code": 0,
+      "started_turns": 1,
+      "completed_turns": 1,
+      "wall_seconds": 5033
+    },
+    {
+      "model_under_audit": "AlphaGenome 2",
+      "model_source": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "prompt_file": "../../2026-12-09/run-records/alphagenome2-prompt.md",
+      "prompt_sha256": "0defb94e6d7c5b3bc849102377bdf86e6765fefbc81f2fd1c606a4682adac619",
+      "compute_notes_file": "alphagenome2-compute.md",
+      "started_utc": "2026-12-13T00:08:46.707414+00:00",
+      "auditing_agent": "gpt-6.3-astra",
+      "reasoning_effort": "max",
+      "compute_notes_sha256": "9089fc6b711a6e65bba1b8165ec2ed6e396b260c8bd5e2d707b7a383b89bb536",
+      "requested_service_tier": "default",
+      "fast_mode": false,
+      "ultrafast_mode": false,
+      "recorded_service_tier": null,
+      "finished_utc": "2026-12-13T00:54:07.727750+00:00",
+      "exit_code": 0,
+      "started_turns": 1,
+      "completed_turns": 1,
+      "wall_seconds": 2721
+    }
+  ]
+}

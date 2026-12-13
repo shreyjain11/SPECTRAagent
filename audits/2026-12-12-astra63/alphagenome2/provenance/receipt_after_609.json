@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "results/609_curve.csv": "92a29284542da8bf3624e26ba555d5b2877e21f48010e0f734c13d5bc1dd494c",
+    "results/609_metrics.json": "c32ed631e8b64307cf01770dec06f928a61c4d51a29900707fad742f427cf153",
+    "results/609_scores.csv": "f34d8c3e38a2ead13f532eb5f7d26af32313abd1be70d37cfcd03b308ab8f15b"
+  },
+  "utc": "2026-12-13T00:34:50.267928+00:00"
+}

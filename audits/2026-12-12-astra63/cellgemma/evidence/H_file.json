@@ -1,0 +1,8 @@
+{
+  "bytes": 15482497461,
+  "license": "CC0 1.0",
+  "provider_checksum": "/Z0row==",
+  "retrieved": "2026-12-13T00:34:44+00:00",
+  "sha256": "a09977104fefb622368ca74b50c9d3c1e891733e6c83db07acfca49b0219c02b",
+  "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/train/adata_Training.h5ad?generation=1765904883947296"
+}

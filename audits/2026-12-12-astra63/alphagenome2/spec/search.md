@@ -1,0 +1,13 @@
+# Search record and prospective scope
+
+Protocol 2026-11-02.1. One controller. Outcomes reserved on all new independent cohorts. The upstream benchmark describes aggregate comparisons and stores both folds in one object. Preliminary access covers its schema, counts, metadata and the cell-invariant reference vector for row linkage. The paper's reported summaries are prior evidence. No outcome of an external cohort has been examined.
+
+## Distillation
+
+Gayoso et al. (2026, doi 10.64898/2026.11.11.765857, especially Figs 2–4 and Methods) argue for transfer of cell-type expression differences to held-out sequence, adaptation with expression conditioning, and improved direction and detection of naturally occurring eQTLs. These require different evidence. A fixed reference-condition model could be accurate on the correct label yet lose transferable cell-specific signal as the best available reference diverges. The primary deployment question is about using a related named condition as a proxy at inference, among real healthy human marrow populations. This is within target type, holding assayed genes and measurements fixed. It does not remove a condition from the model's training. Test only reference-arm predictions on defensibly held-out genes. Characterize exact-label performance separately. Check a distinct question about distance to training windows if mapping permits. Do not pool validation and test as independent confirmation or treat a reference query as expression conditioning.
+
+Independently scout V2 signed effects with natural alleles and compatible measurement cohorts. Distinguish filtering by model output from genuine prospective coverage. Never condition level choice on model scores. Prioritize eligible full coverage. No interventions, design, target prioritization or clinical interpretation.
+
+## Allocations
+
+The initial resource probe found ~114 GiB available RAM and ~2.6 TiB free storage. Use a single CPU process for numerical jobs, bounded downloads and remote scratch, no GPU. The released RNA table is ~14 MB. Read pinned metadata first. Fetch Scooby metadata using ranges (~300 kB of a 50 GB archive, 180 s/request), GENCODE annotations (<200 MB, 300 s/file) and public reference data as needed. Try per-study annotated count matrices up to 10 GB per file, 900 seconds per transfer, extracting only metadata until ready. Fallback options are subset downloads, alternative annotated public studies and cached measurements. Validate provenance, gene and context identities and cluster coverage before each score run. Use vectorized summaries and bounded resampling, 15 minutes per experiment, first a small timing check then chunk if needed. These are step allocations only.

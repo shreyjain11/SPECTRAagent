@@ -1,0 +1,140 @@
+{
+  "all_features": 8248,
+  "cells_in_files": {
+    "B": 1989578
+  },
+  "classifier": "From provider obs keys intersect official metadata, fixed report quarantine minus its three named exceptions. Public train arm defines reference lookup only. All active H/T keys disjoint. Control pools c0,c1 history c2 input c3,c4 truth. All roles linked via file + observation-index and ID digest.",
+  "command": "python src/membership.py B",
+  "controls_repeated_across_files": 0,
+  "decoder": "k562",
+  "distinct_used_cells": 120463,
+  "genes_sha256": "d0e699121147ec3893dc42010cf6084421756e546af839397e517bc6447348e4",
+  "library": 12142,
+  "limitations": "No row-level training manifest or exact authors loader, base model corpus, training data revisions or contributors to packaged global prior. Internal exposure unknown at row level. The question conditions on released state. No train-only derived axis or baseline.",
+  "mapped": 7387,
+  "query_batch_range": [
+    20,
+    224
+  ],
+  "query_exposure": "documented test projection by identity, authors response filtering not applied",
+  "retained": {
+    "archive": 135,
+    "test": 97
+  },
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "run": "joint ten datasets, genetic synchronization M.2.3, no per-target refits",
+  "screened": {
+    "archive": 150,
+    "test": 100,
+    "validation_excluded": 50
+  },
+  "sources": "B_sources.csv",
+  "sources_sha256": "2f2a78f328eb3e855e2d61dbc3fc1eb0a31d73d8e4e2ff0650bc672e68fcd52c",
+  "unmapped_or_nonunique": 861,
+  "unresolved_or_excluded": {
+    "history": [
+      {
+        "id": "33e10939ddaa2669",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "8af36ba0b118590b",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "0844126d629d2675",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "762aacc8e0601e2f",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "332068fd27dfcc0b",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "ea5ed312183d72ba",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "a0300a757d89dd1d",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "17a7e4294d6c9169",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "4f3f56ea2350a5d8",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "b37283f7120dc1d4",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "2443bdf7be6fb106",
+        "n": 7,
+        "reason": "under 9"
+      },
+      {
+        "id": "58836253710262a1",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "a6faa991a8769100",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "650878c1df881d39",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "4d7df760adafd315",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      }
+    ],
+    "test": [
+      {
+        "id": "b3518f95a3f0255e",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "276d3ba218963411",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      },
+      {
+        "id": "22e0b98bc93d16f7",
+        "n": 0,
+        "reason": "not present by exact symbol"
+      }
+    ]
+  },
+  "used_ambiguous": 0,
+  "used_membership": {
+    "prompt_controls": 15059,
+    "public_reference": 26614,
+    "reference_controls": 30140,
+    "test_response": 18521,
+    "truth_controls": 30129
+  },
+  "used_unmatched": 0,
+  "used_violations": 0
+}

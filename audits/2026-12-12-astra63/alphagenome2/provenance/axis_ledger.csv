@@ -1,0 +1,9 @@
+axis,attempt,data,status,plan,gate,curve,metrics,action
+E,development,BoneMarrowMap,discovery-supported,spec/discovery.md,provenance/A_gate.json,results/A_curve.csv,results/A_metrics.json,replicated on independent B
+E,replication,GSE308956,replicated-bounded,spec/replication.md,provenance/B_gate.json,results/B_curve.csv,results/B_metrics.json,close for proxy endpoint only
+G,development,BoneMarrowMap,exploratory-nonmonotone,spec/discovery.md,provenance/A_gate.json,results/A_distance.csv,results/A_distance_rows.csv,retain heterogeneity
+G,second-series,GSE308956,exploratory-nonmonotone,spec/replication.md,provenance/B_gate.json,results/B_distance.csv,results/B_distance_rows.csv,withhold shape claim
+V,development,OneK1K,inadequate-precision,spec/discovery.md,provenance/609_gate.json,results/609_curve.csv,results/609_metrics.json,coarsening also inadequate
+V,independent-check,BLUEPRINT,inconclusive,spec/variant_replication.md,provenance/021_gate.json,results/021_curve.csv,results/021_metrics.json,require wider explicitly bound output population
+Cell-state adaptation,screen,reference cache,untested,spec/search.md,provenance/split_audit.json,,,would require custom state inputs and independent labels
+Causal recall,screen,official V2 release,blocked,spec/search.md,,,,filtered archive and no eligible complete benchmark

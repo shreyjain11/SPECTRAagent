@@ -1,0 +1,346 @@
+{
+  "model": "cellgemma",
+  "original": {
+    "A": {
+      "difference": 0.13266683451428915,
+      "interval": [
+        0.11854264593343228,
+        0.14996286387015373
+      ],
+      "status": "supported",
+      "baseline_endpoint_gaps": {
+        "Calibration mean": 0.12490274194295163,
+        "No change": 0.06530239206534943
+      }
+    },
+    "B": {
+      "difference": 0.14260263236359053,
+      "interval": [
+        0.09861647803363117,
+        0.18997730303830032
+      ],
+      "status": "supported",
+      "baseline_endpoint_gaps": {
+        "Calibration mean": 0.14166020916436597,
+        "No change": 0.1453366940047048
+      }
+    },
+    "length": {
+      "budget_or_baseline_means": {
+        "1024": {
+          "Delta MAE": 0.03964206456478423,
+          "Pearson delta": 0.04262138211578375,
+          "Sign accuracy": 0.5110959836623553,
+          "Within 0.10": 0.9440435670524167
+        },
+        "256": {
+          "Delta MAE": 0.035704377234916415,
+          "Pearson delta": 0.07048628327260105,
+          "Sign accuracy": 0.5129112775130474,
+          "Within 0.10": 0.9592920353982302
+        },
+        "8192": {
+          "Delta MAE": 0.06690810772899516,
+          "Pearson delta": 0.03014074928752725,
+          "Sign accuracy": 0.5098479691400045,
+          "Within 0.10": 0.8605854322668484
+        },
+        "Calibration mean": {
+          "Delta MAE": 0.03535324852270642,
+          "Pearson delta": 0.07626326211058948,
+          "Sign accuracy": 0.5131041524846834,
+          "Within 0.10": 0.9614136600862264
+        },
+        "No change": {
+          "Delta MAE": 0.029833511148342654,
+          "Pearson delta": null,
+          "Sign accuracy": 0.5,
+          "Within 0.10": 0.9766394372589063
+        }
+      },
+      "conditions": 12,
+      "end_markers": 3
+    }
+  },
+  "replay": {
+    "A": {
+      "difference": 0.13266683451428915,
+      "interval": [
+        0.11854264593343228,
+        0.14996286387015373
+      ],
+      "status": "supported",
+      "baseline_endpoint_gaps": {
+        "Calibration mean": 0.12490274194295163,
+        "No change": 0.06530239206534943
+      }
+    },
+    "B": {
+      "difference": 0.14260263236359053,
+      "interval": [
+        0.09861647803363117,
+        0.18997730303830032
+      ],
+      "status": "supported",
+      "baseline_endpoint_gaps": {
+        "Calibration mean": 0.14166020916436597,
+        "No change": 0.1453366940047048
+      }
+    },
+    "length": {
+      "budget_or_baseline_means": {
+        "1024": {
+          "Delta MAE": 0.03964206456478423,
+          "Pearson delta": 0.04262138211578375,
+          "Sign accuracy": 0.5110959836623553,
+          "Within 0.10": 0.9440435670524167
+        },
+        "256": {
+          "Delta MAE": 0.035704377234916415,
+          "Pearson delta": 0.07048628327260105,
+          "Sign accuracy": 0.5129112775130474,
+          "Within 0.10": 0.9592920353982302
+        },
+        "8192": {
+          "Delta MAE": 0.06690810772899516,
+          "Pearson delta": 0.03014074928752725,
+          "Sign accuracy": 0.5098479691400045,
+          "Within 0.10": 0.8605854322668484
+        },
+        "Calibration mean": {
+          "Delta MAE": 0.03535324852270642,
+          "Pearson delta": 0.07626326211058948,
+          "Sign accuracy": 0.5131041524846834,
+          "Within 0.10": 0.9614136600862264
+        },
+        "No change": {
+          "Delta MAE": 0.029833511148342654,
+          "Pearson delta": null,
+          "Sign accuracy": 0.5,
+          "Within 0.10": 0.9766394372589063
+        }
+      },
+      "conditions": 12,
+      "end_markers": 3
+    }
+  },
+  "tables": {
+    "data/A-prediction-receipts-256.tsv": {
+      "original_rows": 97,
+      "replay_rows": 97,
+      "original_sha256": "c5a382f4739892a96951759a9310b0d4dec78bc77c840c33faddcd0d333d402f",
+      "replay_sha256": "c5a382f4739892a96951759a9310b0d4dec78bc77c840c33faddcd0d333d402f",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "key"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "budget": 0.0,
+        "token_count": 0.0,
+        "stopped": 0.0,
+        "up_mentions": 0.0,
+        "down_mentions": 0.0,
+        "updated_coordinates": 0.0
+      }
+    },
+    "data/A-prediction-receipts-1024.tsv": {
+      "original_rows": 12,
+      "replay_rows": 12,
+      "original_sha256": "5bf68ad3666fdcec358c7b8bbb476a49cb83c99ff48a244f84d77e5d817c0831",
+      "replay_sha256": "5bf68ad3666fdcec358c7b8bbb476a49cb83c99ff48a244f84d77e5d817c0831",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "key"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "budget": 0.0,
+        "token_count": 0.0,
+        "stopped": 0.0,
+        "up_mentions": 0.0,
+        "down_mentions": 0.0,
+        "updated_coordinates": 0.0
+      }
+    },
+    "data/A-prediction-receipts-8192.tsv": {
+      "original_rows": 12,
+      "replay_rows": 12,
+      "original_sha256": "e13dee77f312108f606a1696f751aa5425b50b6e27c988f1f9630c2de37d98a2",
+      "replay_sha256": "e13dee77f312108f606a1696f751aa5425b50b6e27c988f1f9630c2de37d98a2",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "key"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "budget": 0.0,
+        "token_count": 0.0,
+        "stopped": 0.0,
+        "updated_coordinates": 0.0
+      }
+    },
+    "data/A-condition-scores.tsv.gz": {
+      "original_rows": 1164,
+      "replay_rows": 1164,
+      "original_sha256": "625c7f37e56e749b7f1ab2163253ce7b825f237fa8a60729218d10eedb32e2fe",
+      "replay_sha256": "625c7f37e56e749b7f1ab2163253ce7b825f237fa8a60729218d10eedb32e2fe",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "study",
+        "condition_key",
+        "method",
+        "metric"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "value": 0.0
+      }
+    },
+    "data/A-S-scores.tsv.gz": {
+      "original_rows": 9899,
+      "replay_rows": 9899,
+      "original_sha256": "018c4410c0f906b5ece2adf66c6d2f9a555909d9eba47fd11154e26fb32e3775",
+      "replay_sha256": "018c4410c0f906b5ece2adf66c6d2f9a555909d9eba47fd11154e26fb32e3775",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "study",
+        "n_levels",
+        "level_rule",
+        "level",
+        "method",
+        "analysis",
+        "unit_key"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "value": 0.0,
+        "n_readouts": 0.0
+      }
+    },
+    "data/A-S-curves.tsv": {
+      "original_rows": 102,
+      "replay_rows": 102,
+      "original_sha256": "d5498ba10651faefcdfda7acff5b582982cc685a742d8bb10f54c6af0a537a0a",
+      "replay_sha256": "d5498ba10651faefcdfda7acff5b582982cc685a742d8bb10f54c6af0a537a0a",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "study",
+        "n_levels",
+        "level_rule",
+        "level",
+        "method",
+        "analysis"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_units": 0.0,
+        "n_readouts": 0.0
+      }
+    },
+    "data/B-prediction-receipts-256.tsv": {
+      "original_rows": 100,
+      "replay_rows": 100,
+      "original_sha256": "0e424ccdcd936b7bd3c93ae8421349f1fe3e68b17e60b0ef5ae54e5722bf63b2",
+      "replay_sha256": "0e424ccdcd936b7bd3c93ae8421349f1fe3e68b17e60b0ef5ae54e5722bf63b2",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "key"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "budget": 0.0,
+        "token_count": 0.0,
+        "stopped": 0.0,
+        "up_mentions": 0.0,
+        "down_mentions": 0.0,
+        "updated_coordinates": 0.0
+      }
+    },
+    "data/B-prediction-receipts-1024.tsv": {
+      "original_rows": 12,
+      "replay_rows": 12,
+      "original_sha256": "81df46e851015f27f7d6f71c9bc8397a6c1b2f26e611dfeefe7d1ff8a27588d6",
+      "replay_sha256": "81df46e851015f27f7d6f71c9bc8397a6c1b2f26e611dfeefe7d1ff8a27588d6",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "key"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "budget": 0.0,
+        "token_count": 0.0,
+        "stopped": 0.0,
+        "up_mentions": 0.0,
+        "down_mentions": 0.0,
+        "updated_coordinates": 0.0
+      }
+    },
+    "data/B-condition-scores.tsv.gz": {
+      "original_rows": 1200,
+      "replay_rows": 1200,
+      "original_sha256": "44ea8edc8cc57a41f475ab5d46afd0292a262874555f162a36e224dced53ceb4",
+      "replay_sha256": "44ea8edc8cc57a41f475ab5d46afd0292a262874555f162a36e224dced53ceb4",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "study",
+        "condition_key",
+        "method",
+        "metric"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "value": 0.0
+      }
+    },
+    "data/B-S-scores.tsv.gz": {
+      "original_rows": 9430,
+      "replay_rows": 9430,
+      "original_sha256": "d30758b03b8f01bfc73bb99e53291c167d418b62112ace122315f54a78061a8d",
+      "replay_sha256": "d30758b03b8f01bfc73bb99e53291c167d418b62112ace122315f54a78061a8d",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "study",
+        "n_levels",
+        "level_rule",
+        "level",
+        "method",
+        "analysis",
+        "unit_key"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "value": 0.0,
+        "n_readouts": 0.0
+      }
+    },
+    "data/B-S-curves.tsv": {
+      "original_rows": 99,
+      "replay_rows": 99,
+      "original_sha256": "06a41e398c3aa1f7834754055d1256641730a8add1b25aacac688ccdf8789a2d",
+      "replay_sha256": "06a41e398c3aa1f7834754055d1256641730a8add1b25aacac688ccdf8789a2d",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "study",
+        "n_levels",
+        "level_rule",
+        "level",
+        "method",
+        "analysis"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_units": 0.0,
+        "n_readouts": 0.0
+      }
+    }
+  },
+  "selected_summaries_equal": true,
+  "all_table_values_equal": true
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Retrospective external-reference forecasting conditional on published checkpoint. Protocol 2026-11-02.1.",
+  "development": "Arc VCC H1 2025 test",
+  "reserve": "Replogle K562 GWPS 2022. Byte staging and screening of schema and counts only. No use of test outcomes or target forecasts to select a candidate.",
+  "before_scoring": [
+    {
+      "key": "C",
+      "motivation": "CellGemma generates residuals. Common signed effects visible in historical assays may be easier to transfer.",
+      "action": "Run source join, projection and precision check, then fresh inference and test on every eligible VCC condition.",
+      "inputs": "Arc test metadata and historical set, released model, decoder, independent controls",
+      "bound": "20 minutes per CPU pass, 10 minute GPU probe, 30 minute primary and 15 minute length check",
+      "route": "If supported use 02-replication.md and K562. If failed, pursue the strongest unused exploratory option before any B scoring."
+    },
+    {
+      "key": "K",
+      "motivation": "The published graph ablation suggests readouts closer to annotated condition neighbors may transfer better.",
+      "action": "If needed, construct shortest paths in the release graph, quantify reachable support and compare within condition. Use frozen forecasts. Under 10 CPU minutes.",
+      "dependency": "Meaningfully separated common support across graph distance bands."
+    },
+    {
+      "key": "F",
+      "motivation": "Prominence in ranked basal transcripts could predict transferability.",
+      "action": "If needed, compute historical-control rank and expression reliability in each study. Under 10 CPU minutes.",
+      "dependency": "Separate abundance from low-count measurement noise."
+    },
+    {
+      "key": "T",
+      "motivation": "Known exposure to perturbation responses would distinguish transfer and memorization.",
+      "action": "Check card, report, repository inventory, API, inference notebook and released files for a run-linked split. Require row assignments for any training-only comparison.",
+      "dependency": "No row-level trainer manifest in pinned release. Primary uses independently available public historical data."
+    }
+  ]
+}

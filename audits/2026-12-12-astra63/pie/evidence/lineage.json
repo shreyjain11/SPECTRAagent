@@ -1,0 +1,35 @@
+{
+  "doi": "10.25452/figshare.plus.20029387.v1",
+  "harmonization_script": "https://raw.githubusercontent.com/sanderlab/scPerturb/b69f72a070a92bcbaf41e7f9897b11598109ab48/dataset_processing/scripts/ReplogleWeissman2022.py",
+  "note": "Two original experiment files and separate export calls. Git revision documents mapping, exact historical export commit unknown. Day 6 is auxiliary for overlap checks. Only day 8 contributes replication outcomes.",
+  "original_files": [
+    {
+      "id": 35773219,
+      "md5": "4f1122ce1c7f13299a68df6459a266d3",
+      "name": "K562_essential_raw_singlecell_01.h5ad",
+      "size": 10661879995
+    },
+    {
+      "id": 35775507,
+      "md5": "887e3e6a8c8df6eadf7a3030a53c9546",
+      "name": "K562_gwps_raw_singlecell_01.h5ad",
+      "size": 65830941948
+    }
+  ],
+  "record": "https://api.figshare.com/v2/articles/20029387",
+  "release": [
+    {
+      "checksum": "md5:d8cba17576d1a8afc0f7d71b79cad0f7",
+      "key": "ReplogleWeissman2022_K562_essential.h5ad",
+      "size": 1546729675
+    },
+    {
+      "checksum": "md5:13db594f8f1d2ccb88fec44a13e414dc",
+      "key": "ReplogleWeissman2022_K562_gwps.h5ad",
+      "size": 8805466154
+    }
+  ],
+  "release_doi": "10.5281/zenodo.7041849",
+  "script_sha256": "2e1402faa001b3d9c4cb265954c416978333b4b72988aedae208433e43acf8af",
+  "study": "10.1016/j.cell.2022.05.013"
+}

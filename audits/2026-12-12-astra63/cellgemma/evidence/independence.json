@@ -1,0 +1,25 @@
+{
+  "A_id_sha": "7d9c37b046f7e2b1005531ef7a84fce3fe7a82a6ec434b7fbd1133e5c2fce6b9",
+  "A_ids": 353943,
+  "Atest_Bhistory": 0,
+  "B_id_sha": "bab21268fc373bc688442f9ab362dda927d84fb586f8817c292dc1ae1cacdebb",
+  "B_ids": 120463,
+  "B_response_access": true,
+  "Btest_Ahistory": 0,
+  "collections": [
+    "A_file.json",
+    "H_file.json",
+    "B_file.json"
+  ],
+  "committed_spec": "b6a51ec28fab16a4f57a88d313a8bb0a9110284da59e4f77547a30ad4f12163c",
+  "cross_pairs": 9700,
+  "exact_duplicate_shift_hashes": 0,
+  "max_cross_correlation": 0.4404173829383009,
+  "near_duplicate_rule": "Flag correlation \u22650.995 between any two aggregate measured shifts on common mapped features. Investigate, never remove based on outcome.",
+  "near_pairs": 0,
+  "observed_cell_id_intersection": 0,
+  "shared_mapped_readouts": 7062,
+  "shared_reference": 135,
+  "shared_test": 97,
+  "source_relationship": "Arc H1 2025 and Replogle K562 GWPS 2022 were collected in distinct human cell lines, years and studies. The H1 pilot used related library designs and informed the published panel. Shared names and related designs limit transport to the sampled conditions. Barcodes are local to experiments."
+}

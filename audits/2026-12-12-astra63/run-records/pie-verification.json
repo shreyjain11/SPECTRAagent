@@ -1,0 +1,148 @@
+{
+  "scientific_package": "pie",
+  "verified_payloads": 96,
+  "files_including_manifest": 97,
+  "total_bytes": 3528152,
+  "package_manifest": "MANIFEST.csv",
+  "manifest_sha256": "403bf21417ce5d424a7845cf0461ccf7f1489b3f72cc7687cf4996b6b8728427",
+  "controller_archive_sha256": "9e57885fcd6b150e2e4070d011439ca6a9a7598c721967f21a03f28d7bbf774c",
+  "archive_entry_digests_match": true,
+  "compact_release_scan_findings": [],
+  "independent_calculation": {
+    "A": {
+      "scores": 884,
+      "units": 698,
+      "comparisons": {
+        "agreement": {
+          "pie": {
+            "low_n": 142,
+            "high_n": 140,
+            "low": 0.09131597884124582,
+            "high": 0.5228907016014465,
+            "estimate": 0.43157472276020065,
+            "lower": 0.38694443122794014,
+            "upper": 0.47620501429246115
+          },
+          "mean": {
+            "low_n": 142,
+            "high_n": 140,
+            "low": 0.08393211409860563,
+            "high": 0.5112082372586192,
+            "estimate": 0.42727612316001357,
+            "lower": 0.39429216419528385,
+            "upper": 0.4602600821247433
+          },
+          "eligible": 698,
+          "decision": "discovery-supported"
+        },
+        "basal": {
+          "pie": {
+            "low_n": 140,
+            "high_n": 140,
+            "low": 0.28239845238975964,
+            "high": 0.34142946528469914,
+            "estimate": 0.059031012894939505,
+            "lower": -0.00902438475612069,
+            "upper": 0.1270864105459997
+          },
+          "mean": {
+            "low_n": 140,
+            "high_n": 140,
+            "low": 0.2909894829525927,
+            "high": 0.33246337853205726,
+            "estimate": 0.04147389557946457,
+            "lower": -0.00909591339367722,
+            "upper": 0.09204370455260635
+          },
+          "eligible": 698,
+          "decision": "joint rule not met"
+        }
+      }
+    },
+    "C": {
+      "scores": 931,
+      "units": 931,
+      "comparisons": {
+        "agreement": {
+          "pie": {
+            "low_n": 188,
+            "high_n": 184,
+            "low": 0.11251244258697349,
+            "high": 0.4745755570116077,
+            "estimate": 0.36206311442463424,
+            "lower": 0.3215029057979799,
+            "upper": 0.40262332305128856
+          },
+          "mean": {
+            "low_n": 188,
+            "high_n": 184,
+            "low": 0.11391757083941076,
+            "high": 0.4795754245669674,
+            "estimate": 0.36565785372755666,
+            "lower": 0.33530984096759525,
+            "upper": 0.39600586648751807
+          },
+          "eligible": 931,
+          "decision": "passes replication statistics"
+        },
+        "basal": {
+          "pie": {
+            "low_n": 186,
+            "high_n": 183,
+            "low": 0.26113310535701406,
+            "high": 0.32842952828153443,
+            "estimate": 0.06729642292452037,
+            "lower": 0.013602168257599696,
+            "upper": 0.12099067759144105
+          },
+          "mean": {
+            "low_n": 186,
+            "high_n": 183,
+            "low": 0.27925325432842646,
+            "high": 0.3269566914886532,
+            "estimate": 0.047703437160226736,
+            "lower": 0.007103154052670924,
+            "upper": 0.08830372026778255
+          },
+          "eligible": 926,
+          "decision": "descriptive only"
+        }
+      }
+    }
+  },
+  "rerun_on_separate_copy": {
+    "model": "pie",
+    "notebooks": [
+      {
+        "file": "01_development.ipynb",
+        "cells": 4,
+        "embedded_pngs": 1
+      },
+      {
+        "file": "02_replication.ipynb",
+        "cells": 5,
+        "embedded_pngs": 2
+      }
+    ],
+    "plots": [
+      {
+        "path": "figures/accuracy.png",
+        "pixels_equal": true,
+        "original_sha256": "ea918e0ac2a2570d5ac20340ca0b3df5d9080247da33758b088f5e275ff3d748",
+        "regenerated_sha256": "ea918e0ac2a2570d5ac20340ca0b3df5d9080247da33758b088f5e275ff3d748"
+      },
+      {
+        "path": "figures/basal_match.png",
+        "pixels_equal": true,
+        "original_sha256": "e7452755f518e2338be613f189da7805d151a0861da9ca54276b25ae36b333e4",
+        "regenerated_sha256": "e7452755f518e2338be613f189da7805d151a0861da9ca54276b25ae36b333e4"
+      },
+      {
+        "path": "figures/paired_and_error.png",
+        "pixels_equal": true,
+        "original_sha256": "ae82e681a5b6cc69cdd466e8bf0abb63a902b8bca556a630026d61a59929c01d",
+        "regenerated_sha256": "ae82e681a5b6cc69cdd466e8bf0abb63a902b8bca556a630026d61a59929c01d"
+      }
+    ]
+  }
+}

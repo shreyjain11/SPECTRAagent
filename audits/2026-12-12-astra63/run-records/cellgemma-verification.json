@@ -1,0 +1,230 @@
+{
+  "scientific_package": "cellgemma",
+  "verified_payloads": 124,
+  "files_including_manifest": 125,
+  "total_bytes": 6201844,
+  "package_manifest": "checksums.json",
+  "manifest_sha256": "4c9d7bb3f28767744dce6efff51c17aae87562a5de14a7c4e44fd9996cc03bf2",
+  "controller_archive_sha256": "b6508d9017523ab0a13e553fc4b37532b6e733068bd3acb643713e57c8a61bee",
+  "archive_entry_digests_match": true,
+  "compact_release_scan_findings": [],
+  "independent_calculation": {
+    "A": {
+      "signs_equal_to_packaged_prior": 1034306,
+      "eligible_entries": 1036500,
+      "prior_concordance": 0.9978832609744331,
+      "conditions": 100,
+      "readouts": 10365,
+      "comparisons": {
+        "CellGemma": {
+          "levels": [
+            0.6145330911577573,
+            0.5709503675813232,
+            0.5510910721895305,
+            0.5340504793160716,
+            0.5250432484715014
+          ],
+          "contrast": {
+            "units": 100,
+            "estimate": 0.08948984268625594,
+            "lower": 0.0657658648914408,
+            "upper": 0.11321382048107108
+          }
+        },
+        "Archive mean": {
+          "levels": [
+            0.6149222373924385,
+            0.5709794668904967,
+            0.5484429387818924,
+            0.5268107606079221,
+            0.506976837040276
+          ],
+          "contrast": {
+            "units": 100,
+            "estimate": 0.10794540035216249,
+            "lower": 0.08522407254506267,
+            "upper": 0.1306667281592623
+          }
+        },
+        "Packaged prior": {
+          "levels": [
+            0.614936468420283,
+            0.5714146766136833,
+            0.5516557915895182,
+            0.5343991402266322,
+            0.5251446578644543
+          ],
+          "contrast": {
+            "units": 100,
+            "estimate": 0.08979181055582891,
+            "lower": 0.06598350235017941,
+            "upper": 0.11360011876147841
+          }
+        },
+        "Rotated": {
+          "levels": [
+            0.6146120175318776,
+            0.570985541151998,
+            0.551225336355159,
+            0.5343227653320246,
+            0.5251110164233921
+          ],
+          "contrast": {
+            "units": 100,
+            "estimate": 0.08950100110848537,
+            "lower": 0.06575044072229135,
+            "upper": 0.1132515614946794
+          }
+        },
+        "Zero": {
+          "levels": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "contrast": {
+            "units": 100,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "decision": "discovery-supported"
+    },
+    "B": {
+      "signs_equal_to_packaged_prior": 510411,
+      "eligible_entries": 513130,
+      "prior_concordance": 0.9947011478572682,
+      "conditions": 97,
+      "readouts": 5290,
+      "comparisons": {
+        "CellGemma": {
+          "levels": [
+            0.5475130537468711,
+            0.5245402085063028,
+            0.517963515674369,
+            0.5102486974463452,
+            0.5058390462400907
+          ],
+          "contrast": {
+            "units": 97,
+            "estimate": 0.041674007506780235,
+            "lower": 0.027988274315785048,
+            "upper": 0.055359740697775425
+          }
+        },
+        "Archive mean": {
+          "levels": [
+            0.5522245497123338,
+            0.5325109932110261,
+            0.520048924486909,
+            0.5116718942352345,
+            0.5058126233209612
+          ],
+          "contrast": {
+            "units": 97,
+            "estimate": 0.046411926391372677,
+            "lower": 0.030198520967652704,
+            "upper": 0.06262533181509265
+          }
+        },
+        "Packaged prior": {
+          "levels": [
+            0.5481878758788811,
+            0.5251166514993665,
+            0.5184583908919566,
+            0.5106705989742835,
+            0.5058547798841405
+          ],
+          "contrast": {
+            "units": 97,
+            "estimate": 0.04233309599474054,
+            "lower": 0.02853449732261113,
+            "upper": 0.05613169466686995
+          }
+        },
+        "Rotated": {
+          "levels": [
+            0.5474552876304984,
+            0.5246662658644453,
+            0.5184191824098965,
+            0.510834009203628,
+            0.5059770542161572
+          ],
+          "contrast": {
+            "units": 97,
+            "estimate": 0.041478233414341245,
+            "lower": 0.02793458058404113,
+            "upper": 0.05502188624464136
+          }
+        },
+        "Zero": {
+          "levels": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "contrast": {
+            "units": 97,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0
+          }
+        }
+      },
+      "decision": "replication statistical gates passed"
+    }
+  },
+  "rerun_on_separate_copy": {
+    "model": "cellgemma",
+    "notebooks": [
+      {
+        "file": "01-evidence.ipynb",
+        "cells": 5,
+        "embedded_pngs": 1
+      },
+      {
+        "file": "02-accuracy.ipynb",
+        "cells": 6,
+        "embedded_pngs": 5
+      }
+    ],
+    "plots": [
+      {
+        "path": "figures/accuracy.png",
+        "pixels_equal": true,
+        "original_sha256": "a32ec4e954966ea74cfcc453913b3e48fab7d66a6d1d9e8a0656d87cb2aa4ed2",
+        "regenerated_sha256": "a32ec4e954966ea74cfcc453913b3e48fab7d66a6d1d9e8a0656d87cb2aa4ed2"
+      },
+      {
+        "path": "figures/checks.png",
+        "pixels_equal": true,
+        "original_sha256": "10710557ab2d1421f5d3e6e53ea283038f6f4a9dc86dc3044ae59ed5da24a500",
+        "regenerated_sha256": "10710557ab2d1421f5d3e6e53ea283038f6f4a9dc86dc3044ae59ed5da24a500"
+      },
+      {
+        "path": "figures/overall.png",
+        "pixels_equal": true,
+        "original_sha256": "b71814714c67e13dc42bf9f5a16f4b61fe2b1548eb5fe7ea2d3259f7352d0aea",
+        "regenerated_sha256": "b71814714c67e13dc42bf9f5a16f4b61fe2b1548eb5fe7ea2d3259f7352d0aea"
+      },
+      {
+        "path": "figures/recall.png",
+        "pixels_equal": true,
+        "original_sha256": "53998707c6a944522992af2d3a46a764c14e708730c30be0f21fc0f9f0159ed7",
+        "regenerated_sha256": "53998707c6a944522992af2d3a46a764c14e708730c30be0f21fc0f9f0159ed7"
+      },
+      {
+        "path": "figures/resolution.png",
+        "pixels_equal": true,
+        "original_sha256": "b322dcbce0f158abdd781ea8592983ffafc398ab99480fa0b8876dfa18db8151",
+        "regenerated_sha256": "b322dcbce0f158abdd781ea8592983ffafc398ab99480fa0b8876dfa18db8151"
+      }
+    ]
+  }
+}

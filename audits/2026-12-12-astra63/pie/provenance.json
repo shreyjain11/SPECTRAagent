@@ -1,0 +1,178 @@
+{
+  "audit": "pie-k562-agreement",
+  "failed_screen": [
+    "evidence/split_audit_B.json",
+    "evidence/panel_B.json",
+    "spec/screening.md"
+  ],
+  "finish_review": {
+    "checks": "evidence/finish_checks.json",
+    "command": "python scripts/finish_checks.py",
+    "portable_reproduction": "evidence/replay.json",
+    "reused_indices": "evidence/barcodes.json",
+    "review": "finish_review.md",
+    "sha256": "da2c334809065c942717851988b84e008f1504b23e218218cbaf816cfd394d25",
+    "url": "https://spectra.yashaektefaie.com/finish.md",
+    "version": "2026-10-29.1"
+  },
+  "fresh_inference": true,
+  "gaps": [
+    "No checksum of a full local NCBI token object. Pinned byte ranges validated for all requested keys.",
+    "Exact historical scPerturb export script commit unknown. Zenodo file digests verified.",
+    "Underlying pretrained model corpora not audited for documentary exposure.",
+    "No single-cell IDs in Arc prepared release. Compare against upstream day-6 cell counts and condition vectors.",
+    "The exact upstream raw-to-Arc QC execution is not reconstructed. Published matrices and their filters define A.",
+    "No independent-lab replication, no inference about unseen perturbation identities."
+  ],
+  "lineage": "evidence/lineage.json",
+  "official_comparison": "evidence/authors_check.json",
+  "overlap": "evidence/measurement_overlap.json",
+  "paper": {
+    "sha256": "cfcfee561eed358fe4153a3cc8977eacd16f0eafca0ea4f76f37ea3bfcd6ac6e",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.10.02.756297v1.full.pdf"
+  },
+  "protocol": {
+    "sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+    "url": "https://spectra.yashaektefaie.com/protocol.md",
+    "version": "2026-11-02.1"
+  },
+  "reproduction": [
+    "README.md",
+    "scripts/replay.sh",
+    "METHODS.md"
+  ],
+  "restrictions": "Non-commercial research. See README for primary sources, access terms and commands. Controller handles publication.",
+  "runs": {
+    "A": {
+      "binding": "evidence/split_audit_A_final.json",
+      "checkpoint": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+      "code": "e6eae9f78a05961edd6e090183e3bccb15950e8c",
+      "curves": "results/curves_A.csv",
+      "examples": 884,
+      "freeze": "evidence/frozen_A.json",
+      "genes": 6642,
+      "joins": "evidence/join_A.json",
+      "lookup": "evidence/lookup_A.json",
+      "npz": "2cb376a1a7dbb31e785cc612f97ff7517df954dfda8e869de4b26c17edcce4fe",
+      "prospective": "results/prospective_A.csv",
+      "query": "4db3e634a51e8cb17382a4e79d9268e1d04bdd234633b98104223d04bf3f46d1",
+      "raw_predictions": "private cache prediction_A.npz",
+      "runtime": "evidence/inference_A.json",
+      "scores": "results/scores_A.csv",
+      "statistics": "evidence/decision_A.json",
+      "train": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    },
+    "C": {
+      "binding": "evidence/split_audit_C_final.json",
+      "checkpoint": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+      "code": "e6eae9f78a05961edd6e090183e3bccb15950e8c",
+      "curves": "results/curves_C.csv",
+      "examples": 931,
+      "freeze": "evidence/frozen_C.json",
+      "genes": 6544,
+      "joins": "evidence/join_C.json",
+      "lookup": "evidence/lookup_C.json",
+      "npz": "fe773e6632a3239289e3a12fd086e80e0ca1ff530635477ac6f0d1f3efb8792c",
+      "prospective": "results/prospective_C.csv",
+      "query": "762225f1e537c9ca8e4c0b06c4195068e2661f806af6d4faa29fc3f819501573",
+      "raw_predictions": "private cache prediction_C.npz",
+      "runtime": "evidence/inference_C.json",
+      "scores": "results/scores_C.csv",
+      "statistics": "evidence/decision_C.json",
+      "train": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+    }
+  },
+  "source": {
+    "cache": "<PIE_ASSETS>/upstream",
+    "commit": "e6eae9f78a05961edd6e090183e3bccb15950e8c",
+    "file_hashes": "evidence/code.json",
+    "license": "CC BY-NC-SA 4.0",
+    "repository": "https://github.com/ArcInstitute/pie"
+  },
+  "sources": [
+    {
+      "access": "PIE model non-commercial license and acceptable use. See evidence/terms.json.",
+      "cache": "<PIE_ASSETS>",
+      "manifest": "evidence/files_base.json",
+      "n": 3,
+      "repository": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset",
+      "revision": "055c7a2cabdaff5659121c64fa2b609c231fc5be",
+      "role": "K562 fold of replogle_wdataset, step 2384. Only the checkpoint, config and statistics used for prediction.",
+      "unit": "keyed assets"
+    },
+    {
+      "access": "Public repository, split file terms apply.",
+      "cache": "<PIE_WORK>/PIE_splits",
+      "manifest": "evidence/files_base.json",
+      "n": 5459,
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_splits",
+      "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+      "role": "Train, validation and three disjoint held-out sets. One shared model for this fold.",
+      "unit": "keyed assets"
+    },
+    {
+      "access": "Check each source license. No embeddings redistributed.",
+      "cache": "<PIE_WORK>/PIE_sources",
+      "manifest": [
+        "evidence/files_base.json",
+        "evidence/ranges.json"
+      ],
+      "n": 7,
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_sources",
+      "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+      "role": "External embeddings for the frozen predictor. STRING grouping sensitivity only for inference uncertainty.",
+      "unit": "keyed assets"
+    },
+    {
+      "access": "Public Arc derivative. No blanket license asserted.",
+      "cache": "<PIE_WORK>/PIE_replogle_nadig_essential",
+      "manifest": [
+        "evidence/files_base.json",
+        "evidence/depth_A.json"
+      ],
+      "n": 5459,
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential",
+      "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+      "role": "All release rows mapped. Only supplied unseen-context test split scored. Training-only input means.",
+      "unit": "context and perturbation"
+    },
+    {
+      "access": "CC BY-NC-SA 4.0. No target outcomes interpreted.",
+      "cache": "<PIE_WORK>/PIE_x_atlas_orion",
+      "manifest": "evidence/files_Bmeta.json",
+      "n": 13284,
+      "repository": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion",
+      "revision": "abfa3da0f3bb98c9df9c90082386ed0c7c9282d3",
+      "role": "Initial replication preflight only. Both lines, all exact multi-donor symbols, metadata and control means only.",
+      "unit": "context and perturbation"
+    },
+    {
+      "bytes": 1546729675,
+      "cache": "<PIE_WORK>/ReplogleWeissman2022_K562_essential.h5ad",
+      "doi": "10.5281/zenodo.7041849",
+      "file": "ReplogleWeissman2022_K562_essential.h5ad",
+      "license": "cc-by-4.0",
+      "md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "role": "day-6 source identity and overlap only",
+      "sha256": "412fd0df8c4ccea9f4db91cd88033c49200838b29d40945e48574be588b48789",
+      "source": "https://zenodo.org/api/records/7041849",
+      "unit": "cell aggregated by published symbol",
+      "url": "https://zenodo.org/records/7041849/files/ReplogleWeissman2022_K562_essential.h5ad"
+    },
+    {
+      "bytes": 8805466154,
+      "cache": "<PIE_WORK>/ReplogleWeissman2022_K562_gwps.h5ad",
+      "doi": "10.5281/zenodo.7041849",
+      "file": "ReplogleWeissman2022_K562_gwps.h5ad",
+      "license": "cc-by-4.0",
+      "md5": "13db594f8f1d2ccb88fec44a13e414dc",
+      "role": "day-8 independent experimental confirmation",
+      "sha256": "d3269d9c863d96555eba768b42ab330cc1b57493cd33b4ac8fe7fbab8278f104",
+      "source": "https://zenodo.org/api/records/7041849",
+      "unit": "cell aggregated by published symbol",
+      "url": "https://zenodo.org/records/7041849/files/ReplogleWeissman2022_K562_gwps.h5ad"
+    }
+  ],
+  "task": "Retrospective signed population expression change in K562",
+  "weight": "https://huggingface.co/arcinstitute/PIE_replogle_wdataset/resolve/055c7a2cabdaff5659121c64fa2b609c231fc5be/k562/best_auprc.ckpt"
+}

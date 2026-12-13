@@ -1,0 +1,23 @@
+{
+  "A": {
+    "absent": 0,
+    "axis_intersection": 0,
+    "lookup_entries": 1133171,
+    "mapped": 1301,
+    "overlap_AB_primary": 1301
+  },
+  "B": {
+    "absent": 0,
+    "axis_intersection": 0,
+    "lookup_entries": 1137526,
+    "mapped": 1306,
+    "overlap_AB_primary": 1301
+  },
+  "metacell_ids_sha256": "31d9ff630c2792e05dd828c0affdf2aea7f3dba31941f1fcaba0d133a5a2e0dd",
+  "metacells": 871,
+  "role": "Extra external lookup at test genes only for comparator, no effect on levels. External atlas independent of A and B.",
+  "strict_replay": [
+    2543,
+    2712
+  ]
+}

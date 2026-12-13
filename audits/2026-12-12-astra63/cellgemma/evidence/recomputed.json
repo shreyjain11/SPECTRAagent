@@ -1,0 +1,70 @@
+{
+  "started": "2026-12-13T01:26:54+00:00",
+  "A": {
+    "unit_count": 100,
+    "effective_values": 531,
+    "fifth_min": 2047,
+    "tenth_min": 1019,
+    "planned_half_width": 0.02083427799165738,
+    "D_and_95CI": [
+      0.08948984268625594,
+      0.06576586489144082,
+      0.11321382048107106
+    ],
+    "slopes": [
+      0.08635182945510537,
+      0.06312522850713734,
+      0.10957843040307341
+    ],
+    "rhos": {
+      "5": 0.9999999999999999,
+      "10": 0.9999999999999999
+    },
+    "nuisance": {
+      "abundance": 0.07173027043665002,
+      "expanded_from": 0.07912123801764118,
+      "direction": 0.08873241518182909,
+      "half1": 0.09061067804141562,
+      "half2": 0.0807626846894319,
+      "long": 0.05885371178194702,
+      "median_offset": 0.09029096282496799
+    },
+    "null": -0.004613274509956841,
+    "min_each_sign": 640,
+    "independently_recomputed": "all compact balanced accuracy rows, external baseline and prior, original thresholds, time ordering, generation hashes, nuisance conditions"
+  },
+  "B": {
+    "unit_count": 97,
+    "effective_values": 437,
+    "fifth_min": 1051,
+    "tenth_min": 509,
+    "planned_half_width": 0.0240973654923007,
+    "D_and_95CI": [
+      0.041674007506780235,
+      0.02798827431578505,
+      0.05535974069777542
+    ],
+    "slopes": [
+      0.03905581042940724,
+      0.02655166003754339,
+      0.051559960821271095
+    ],
+    "rhos": {
+      "5": 0.9999999999999999,
+      "10": 0.9636363636363635
+    },
+    "nuisance": {
+      "abundance": 0.030771004009265728,
+      "expanded_from": 0.037066818705388645,
+      "direction": 0.04164791956024179,
+      "half1": 0.029952077343676105,
+      "half2": 0.036444686436563636,
+      "long": 0.019778657151493878,
+      "median_offset": 0.040471119657691394
+    },
+    "null": -0.0027891556076345622,
+    "min_each_sign": 357,
+    "independently_recomputed": "all compact balanced accuracy rows, external baseline and prior, original thresholds, time ordering, generation hashes, nuisance conditions"
+  },
+  "completed": "2026-12-13T01:26:55+00:00"
+}

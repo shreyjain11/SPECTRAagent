@@ -1,0 +1,66 @@
+{
+  "A": {
+    "generation": {
+      "conditions": 100,
+      "empty": 0,
+      "generation_seconds": 342.193,
+      "hit_cap": 100,
+      "inputs": [
+        4104,
+        4914
+      ],
+      "median_reconstructed": 115.0,
+      "peak_allocated_GB": 22.299
+    },
+    "identical_prefix": 12,
+    "long": {
+      "conditions": 12,
+      "empty": 0,
+      "generation_seconds": 155.606,
+      "hit_cap": 12,
+      "inputs": [
+        4109,
+        4914
+      ],
+      "median_reconstructed": 463.5,
+      "peak_allocated_GB": 22.298
+    },
+    "matched_prompts": 12,
+    "max_new_tokens": [
+      256,
+      1024
+    ]
+  },
+  "B": {
+    "generation": {
+      "conditions": 97,
+      "empty": 0,
+      "generation_seconds": 337.449,
+      "hit_cap": 97,
+      "inputs": [
+        4104,
+        4914
+      ],
+      "median_reconstructed": 112.0,
+      "peak_allocated_GB": 22.299
+    },
+    "identical_prefix": 12,
+    "long": {
+      "conditions": 12,
+      "empty": 0,
+      "generation_seconds": 156.209,
+      "hit_cap": 10,
+      "inputs": [
+        4109,
+        4914
+      ],
+      "median_reconstructed": 385.5,
+      "peak_allocated_GB": 22.298
+    },
+    "matched_prompts": 12,
+    "max_new_tokens": [
+      256,
+      1024
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "model": "google/cellgemma-e4b",
+  "commit": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "inventory": "https://huggingface.co/api/models/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76?recursive=true&expand=false",
+  "full_weight_shards_verified": 3,
+  "all_requested_files_match": true,
+  "files": {
+    "config.json": {
+      "bytes": 2754,
+      "sha256": "5a5168fb3b261feb3af004084ee1f9335a113bbb3eaa065ba6abc6fdb73f595d",
+      "publisher_binding": "Git blob SHA-1 and file size"
+    },
+    "generation_config.json": {
+      "bytes": 182,
+      "sha256": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072",
+      "publisher_binding": "Git blob SHA-1 and file size"
+    },
+    "tokenizer.json": {
+      "bytes": 40629537,
+      "sha256": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe",
+      "publisher_binding": "LFS SHA-256"
+    },
+    "tokenizer_config.json": {
+      "bytes": 822,
+      "sha256": "089594a3924fcfd4cb1c596a7906fbf476193519e5198f780912eed02b177e42",
+      "publisher_binding": "Git blob SHA-1 and file size"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 55978,
+      "sha256": "7b527e79e83963cb0665780e0a3ca4f4965004193285ca470f2a82bd75d98769",
+      "publisher_binding": "Git blob SHA-1 and file size"
+    },
+    "kg_sentences.json": {
+      "bytes": 30786275,
+      "sha256": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3",
+      "publisher_binding": "LFS SHA-256"
+    },
+    "model-00001-of-00003.safetensors": {
+      "bytes": 4953075430,
+      "sha256": "d32c67754e1bf17fe98d5905fe069f31e4d713dd22851bb8e45ee54ff8bbe5b9",
+      "publisher_binding": "LFS SHA-256"
+    },
+    "model-00002-of-00003.safetensors": {
+      "bytes": 6069289112,
+      "sha256": "1169c1e380b2058920ef491f7d2ce07349d29ff0d7e8b7d628b65a287eeed088",
+      "publisher_binding": "LFS SHA-256"
+    },
+    "model-00003-of-00003.safetensors": {
+      "bytes": 4438775486,
+      "sha256": "8ca25d2f8050af10a6837ff7b281f2e7a890b800f39284ec2c50687eeb5bae37",
+      "publisher_binding": "LFS SHA-256"
+    }
+  }
+}

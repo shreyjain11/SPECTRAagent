@@ -1,0 +1,182 @@
+{
+  "021.tbi": {
+    "bytes": 1935109,
+    "sha256": "9e1da70c6e0c2a51459bcde4284a71f8a0cef040a3ec739ddcabeeece145cfcd",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000002/QTD000021/QTD000021.all.tsv.gz.tbi"
+  },
+  "2317.json": {
+    "bytes": 8896,
+    "sha256": "5a4e0e384cb3a40390bc8c34a42e86f5b1c06736bdebdf0aaac5b7ab6d3b02e7",
+    "url": "https://api.cellxgene.cziscience.com/curation/v1/collection_versions/8646f499-5de5-4b21-91e0-16972932d31c"
+  },
+  "32.gtf.gz": {
+    "bytes": 43097815,
+    "sha256": "da9dc827e9a111c9bde60c55f55b7d37ffebc4649fc01f0745a670240e939ed4",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_32/gencode.v32.annotation.gtf.gz"
+  },
+  "46.gtf.gz": {
+    "bytes": 51006804,
+    "sha256": "82b0e52bc4956486528152e3850660b3c41767ab103d87949e41d38f92ef8b38",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_46/gencode.v46.annotation.gtf.gz"
+  },
+  "609.tbi": {
+    "bytes": 1740261,
+    "sha256": "e8d44c6ac8a5965d846c62d63118f9032f55b705eb7199fceb4d220ba1220b69",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000038/QTD000609/QTD000609.all.tsv.gz.tbi"
+  },
+  "A.h5ad": {
+    "bytes": 2829047593,
+    "sha256": "8dea54809628960238ceeebbde1bd176112bfe0592ea71e6870564d20cc94f21",
+    "url": "https://datasets.cellxgene.cziscience.com/2cf4ad28-177f-4326-ab49-c4cb012c295d.h5ad"
+  },
+  "B.h5ad": {
+    "bytes": 3054425328,
+    "sha256": "668d81bc464fd2ba7a491efb839ed3e66719fb38ca485ad78deca2fefbff1c7f",
+    "url": "https://datasets.cellxgene.cziscience.com/a43d1b30-44d6-403d-b0fb-e5502d3f47cd.h5ad"
+  },
+  "bor.gz": {
+    "bytes": 578904,
+    "sha256": "13724966c9378c2fd024c62e6bb72b94850e12d96d23a419f60040ae50b98ba3",
+    "url": "https://raw.githubusercontent.com/calico/borzoi/5c9358222b5026abb733ed5fb84f3f6c77239b37/data/sequences_human.bed.gz"
+  },
+  "cells.pkl": {
+    "bytes": 4940359,
+    "sha256": "3b8a684cfcc2eafcbf87cb621a0a31e67d17bfeb553c2adf7c0d7962bfbe0568",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/bmmc_fold3/cells.pkl"
+  },
+  "celltype_fixed.pq": {
+    "bytes": 389470,
+    "sha256": "2fd24aa3cf3543bc59d9fab13f90bd2fe4955f05e3b99984574780288989366a",
+    "url": "https://zenodo.org/records/15517072/files/training_data.zip?download=1#training_data/scooby_training_data/celltype_fixed.pq"
+  },
+  "client.py": {
+    "bytes": 45782,
+    "sha256": "180a6a950672e0cb98ec37f9bc68ff342454b0058311dbfe2b129919f969961e",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphagenome/f7b58d65f1dca93f9050086908b505a3304945fb/src/alphagenome/models/v2/dna_client.py"
+  },
+  "columns.md": {
+    "bytes": 11489,
+    "sha256": "16c3cfaceef46c17f36375fd72985f46ea2aa66ed0e0eda5444d158b6659b147",
+    "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/cbbe51885ad00b7d3f77f3da480c2e6493c47d1b/tabix/Columns.md"
+  },
+  "f6c5.json": {
+    "bytes": 9140,
+    "sha256": "8fede37e8ee8757e6452f3b0544c1a58015b19000455e0741d912e0438a86a1a",
+    "url": "https://api.cellxgene.cziscience.com/curation/v1/collection_versions/a1f7db53-b649-4f4d-a4c5-ca506255dcb0"
+  },
+  "infer.py": {
+    "bytes": 7118,
+    "sha256": "b64f94dc0fd1a2cf83fb6dd2e263e22a7d983ea6c67465baead0239e08ee1f08",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/bmmc_fold3/infer_fold3.py"
+  },
+  "intervals.py": {
+    "bytes": 3445,
+    "sha256": "66c024ee35243677e93a325413dd44227827eabcd31e425b1e40d48afcbfbac2",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphagenome/f7b58d65f1dca93f9050086908b505a3304945fb/src/alphagenome/data/fold_intervals.py"
+  },
+  "mc.h5ad": {
+    "bytes": 102436918,
+    "sha256": "ef0dccaec911df03decbeccfb135d646d50d945ace01767c92f604f6791db5bf",
+    "url": "https://huggingface.co/datasets/arcinstitute/bolero-data/resolve/bbd1ef1c282007ababf5bace499b1151aea8be87/metacell/adata/gene/NeurIPSBMMC.meta_cell.gene_count.h5ad"
+  },
+  "paper.pdf": {
+    "bytes": 22387784,
+    "sha256": "389d7c797fb25e72589c4d8fc6eb48dff7f84942ef54157043eab136bca70461",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765857v1.full.pdf"
+  },
+  "qtl.tsv": {
+    "bytes": 124058,
+    "sha256": "61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890",
+    "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/cbbe51885ad00b7d3f77f3da480c2e6493c47d1b/data_tables/dataset_metadata_r8.tsv"
+  },
+  "ref.gz": {
+    "bytes": 185755,
+    "sha256": "b936117e2c8d96e1886b996ef386ca5e1cd27f80871e3cc472434a3e6724ffc8",
+    "url": "https://huggingface.co/datasets/arcinstitute/bolero-data/resolve/bbd1ef1c282007ababf5bace499b1151aea8be87/gene_data/NeurIPSBMMC%2BNone.cond_pseudobulk.log1pCPM.reference.joblib.gz"
+  },
+  "s2f/README.md": {
+    "bytes": 10645,
+    "sha256": "0ee8ae8218d393a389cc7100efa66cb1b627d254083fc24f9f2d9dc42171579c",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/README.md"
+  },
+  "s2f/ag2_bench/ag2_common.py": {
+    "bytes": 2439,
+    "sha256": "341f426c1b556b3d8bc0919e9ad82a5e607ddd1e3e6536e73e9e7184ebd48517",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/ag2_common.py"
+  },
+  "s2f/ag2_bench/celltype_map.tsv": {
+    "bytes": 2626,
+    "sha256": "d5a58381fe52329e9868ef663e5b3609e6589185205ced908fca603a3abdf721",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/celltype_map.tsv"
+  },
+  "s2f/ag2_bench/compare_ag2.py": {
+    "bytes": 11451,
+    "sha256": "9949cddcd1ca4f648618cafc43eb20b442371f3bfdbe2191a6e064e2151df968",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/compare_ag2.py"
+  },
+  "s2f/ag2_bench/make_windows.py": {
+    "bytes": 5105,
+    "sha256": "6ac8b0d6812d74ebfa9d8e7177d820ae170eb73b844902c42dffbe712cf0c10f",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/make_windows.py"
+  },
+  "s2f/ag2_bench/run_ag2.py": {
+    "bytes": 6966,
+    "sha256": "fed6b45a634fb58146bf14e5530382babea6ed874c661658ac649d5e14454cae",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/ag2_bench/run_ag2.py"
+  },
+  "s2f/bmmc_fold3/gene/rna_compare.py": {
+    "bytes": 11502,
+    "sha256": "086ece5bb7aabc23388f9632b9f1295180e3ff92842eecf12ea8e6f98b33c380",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/bmmc_fold3/gene/rna_compare.py"
+  },
+  "s2f/fold4/cache/scores_rna.pkl": {
+    "bytes": 13774334,
+    "sha256": "75875705cfe0d4bca17d04d553d72def2cdaa0f4e5d33650271c155b120637a5",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/fold4/cache/scores_rna.pkl"
+  },
+  "s2f/fold4/compare_folds.py": {
+    "bytes": 16322,
+    "sha256": "d7921ebd565d7ec1a0ac2d0122fe18c6e3196afc3e34878d3b28d574bea08f52",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/fold4/compare_folds.py"
+  },
+  "s2f/fold4/prep_fold4.py": {
+    "bytes": 5431,
+    "sha256": "345013186d880e038a9ffc0870f9dac215142fa83f970f08d7ca64e589d0c002",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/fold4/prep_fold4.py"
+  },
+  "s2f/scooby_bench/prep.py": {
+    "bytes": 11752,
+    "sha256": "fcbf652fc55329c0bed2526daab51a7a32986cef2c9c893658dc71bb932bd47f",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/scooby_bench/prep.py"
+  },
+  "s2f/scooby_bench/run_scooby.py": {
+    "bytes": 6971,
+    "sha256": "326ad2e1f7215954ca27a423f06ba9feeddc4a81f336fcd537758a9ef33a9719",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/scooby_bench/run_scooby.py"
+  },
+  "s2f/scooby_bench/score.py": {
+    "bytes": 13526,
+    "sha256": "a81ee72298f660a1945aada42d00d95278435d2783c15b6ee0dd362cc751ea9a",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/scooby_bench/score.py"
+  },
+  "s2f/scooby_bench/sets/genes.pkl": {
+    "bytes": 3332746,
+    "sha256": "52135193fc604329f5c99d610de327e2302a7229feae186c8a99bcbfa5582b15",
+    "url": "https://raw.githubusercontent.com/originalhandsanitizer/context-aware-s2f-benchmark/12b4ebb09584fb68f21821a8078b590fba14ce5b/scooby_bench/sets/genes.pkl"
+  },
+  "v1.1.zip": {
+    "bytes": 7765493,
+    "sha256": "f9841fa0b6eeb7ae1858431cda5af7cb4207da89e1839e86f129188f753edc4b",
+    "url": "https://zenodo.org/records/24494903/files/zenodo_v1.1.0.zip?download=1"
+  },
+  "val_gene_sequences.csv": {
+    "bytes": 98186,
+    "sha256": "0ba43c94b63619f9daf432e458ee5531187d055188ad9c747218666430afd4f2",
+    "url": "https://zenodo.org/records/15517072/files/training_data.zip?download=1#training_data/scooby_training_data/val_gene_sequences.csv"
+  },
+  "vs.py": {
+    "bytes": 40334,
+    "sha256": "bb87dd6e22dd0f405ed9545bed4a178914ef81b132e693d64c8317eee41a5279",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphagenome/f7b58d65f1dca93f9050086908b505a3304945fb/src/alphagenome/models/v2/variant_scorers.py"
+  }
+}

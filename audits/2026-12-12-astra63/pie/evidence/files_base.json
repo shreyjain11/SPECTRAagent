@@ -1,0 +1,282 @@
+[
+  {
+    "bytes": 949595187,
+    "file": "k562/best_auprc.ckpt",
+    "git": "d1c1e4543a0e50e7da440d67820355bddbe9d929",
+    "repo": "PIE_replogle_wdataset",
+    "revision": "055c7a2cabdaff5659121c64fa2b609c231fc5be",
+    "sha256": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84"
+  },
+  {
+    "bytes": 389333120,
+    "file": "gene_text/embeddings.npy",
+    "git": "1f9f4d58a13f44e79796a1ca9e0db8673b0d8a0b",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "7ae69de3086f65a145ea571d4c34ad9fc52d9c60cd72b6fc02d3b213428c6cf7"
+  },
+  {
+    "bytes": 290069552,
+    "file": "preprocessed/lfc_true.npy",
+    "git": "39d8b5958fd3eb6f9d7cd286d2559aa2dd5970c8",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "b8d66de5fef2a531d133282264f80cbb958a6e1157fd9c0c7e8a892e355bd66e"
+  },
+  {
+    "bytes": 152875136,
+    "file": "perturbation_text/embeddings.npy",
+    "git": "7874c546dc5bc3ec850c896075c6c74ecda9ade2",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "b0e41a8c4c6e3da50bd8767ddfd12005e9076cc3682d2d853589f09d56886889"
+  },
+  {
+    "bytes": 145034840,
+    "file": "preprocessed/delta_p.npy",
+    "git": "4390af553de075c40430a49ad49b0f22825d6edd",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "fd00d4b856c696b2267f54d3559bbe5871ffb6c877682af80752cbc25e5e925a"
+  },
+  {
+    "bytes": 145034840,
+    "file": "preprocessed/fdr.npy",
+    "git": "010617ab09c87f1d7093fbb5948727629021a8de",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "c492c671295894dd33e26aaa2f2bf22cf97246d4c9bf412285a56c2da978c6c8"
+  },
+  {
+    "bytes": 145034840,
+    "file": "preprocessed/fold_changes.npy",
+    "git": "1e5277ae878b2cd7916effe3387b11453f5de9ef",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "820f82225c3a4fdad11d8912dc974a6f3f2e16ae4bb89891d710293845dfa749"
+  },
+  {
+    "bytes": 98319488,
+    "file": "esm2/embeddings.npy",
+    "git": "11dd4b7c9f488e2c86d5a9626b844580551913a1",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "427b867ccfddf2050686815b97063e2ceeb4044bc48c67b6baa8d3778f0bebcd"
+  },
+  {
+    "bytes": 87455768,
+    "file": "depmap_gene_effect/embeddings.npy",
+    "git": "6d945d512d956e0c097e27fdfe9c9436006dcc22",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "d2bd753f7228343853165bae9ba32909292b049ec0e28e7ff408bc339c16d1dd"
+  },
+  {
+    "bytes": 36258806,
+    "file": "preprocessed/tested.npy",
+    "git": "be0b490a3c1fe0bcb4dcb13e9163c2bf2df21413",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "3f4f00fe1dcd17e78c68ce79c5999ca97c5cc3db1668994b7a7f4c131a025eaa"
+  },
+  {
+    "bytes": 20171904,
+    "file": "string_space/embeddings.npy",
+    "git": "6d1aab6d80b03863a56e200d317e37f2e5fcf9b0",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "7821a545053825eb4e62e9597d542c0cbbdf24c8e8648e2ba8ccb38da825e83a"
+  },
+  {
+    "bytes": 1081472,
+    "file": "context_text/embeddings.npy",
+    "git": "bb06a2b0b16bfd60023f580ceb4ce5b218e7e190",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "2cbe3ccf7cbc583374e34c4f589af7185d75f17ff97e0ded4a0281af4b1a90b6"
+  },
+  {
+    "bytes": 433168,
+    "file": "gene_text/meta.json",
+    "git": "46f50960aa25d0180eef2fb72dd76031fde64331",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "edb1fa415cbc02c9d27101991407ac8a63b74f38f377a76c19a28b7ebddafcc1"
+  },
+  {
+    "bytes": 244942,
+    "file": "ncbi_text/meta.json",
+    "git": "cb21061c2b1041b81a0c6b49adc853abc05e04d0",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "48c77a819abc4a3fecabecc95cb565647ee163b028cb70e6be3ef52d720a7daa"
+  },
+  {
+    "bytes": 231632,
+    "file": "depmap_gene_effect/meta.json",
+    "git": "8e610b2a304add5d922cb3a1962ddf12421a7166",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "3e807a78454641bbdfe43ad2c1053d6a4f11643ea397cae60a42e3e739d6612e"
+  },
+  {
+    "bytes": 229020,
+    "file": "string_space/meta.json",
+    "git": "0befb592657fab27fa450f5f82e1d54a64899e37",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "57a3627433d4414af4503113dc29290d467b588fc47fe385657ba812ed736642"
+  },
+  {
+    "bytes": 220332,
+    "file": "esm2/meta.json",
+    "git": "a75b02fa311cd17094fe828f58e4d168550e504e",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "6f8d9b56215c628a60d0f05ae635a65a6d6567a138f49c2c94863aa136f3d25c"
+  },
+  {
+    "bytes": 164928,
+    "file": "ncbi_text/offsets.npy",
+    "git": "11ef6cf4e00e8d74110ae5d12d2b1be51fd87f02",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "c511cf53123525f1575534c4f585ae9bd120051bced71dc2f73c05b07ab9b291"
+  },
+  {
+    "bytes": 162999,
+    "file": "preprocessed/meta.json",
+    "git": "dccb7747e295bf49736efa28f886b47a3a32c862",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "188bddb7df9682fa73a6621e2c8e58b7595a5409cf1ad82ed36185425633cb97"
+  },
+  {
+    "bytes": 160288,
+    "file": "perturbation_text/meta.json",
+    "git": "817a11346cd6799060b5028ff73372a0cc21c813",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "7ad8611e90a13d523a93bdf777a4975362d738da10e8d5989822ed6bdb71dee7"
+  },
+  {
+    "bytes": 106400,
+    "file": "preprocessed/ctrl_means.npy",
+    "git": "5be872c8fd8849a225d027334533c2f050392aaf",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "357c029fb64ee5d96da2fb199e2ad5336b7f869543a50cdd070dfb653b5e94be"
+  },
+  {
+    "bytes": 34228,
+    "file": "replogle_wdataset/unseen_ctx/k562/train.json",
+    "git": "c00b754a56989e0632aa32e8cd6df0a26352258d",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+  },
+  {
+    "bytes": 34228,
+    "file": "replogle_wdataset/unseen_ctx_pert/k562/train.json",
+    "git": "c00b754a56989e0632aa32e8cd6df0a26352258d",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+  },
+  {
+    "bytes": 34228,
+    "file": "replogle_wdataset/unseen_pert/k562/train.json",
+    "git": "c00b754a56989e0632aa32e8cd6df0a26352258d",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb"
+  },
+  {
+    "bytes": 21964,
+    "file": "preprocessed/ctx_ids.npy",
+    "git": "967610e28a131bb671f674de25b227465044e2c8",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "dd47654a7a31a9acf71da568fc66a037e41b413ed4bea309c5db724005090504"
+  },
+  {
+    "bytes": 21964,
+    "file": "preprocessed/pert_ids.npy",
+    "git": "4d799d8bab8549df960b5ed10fed47e5df807b39",
+    "repo": "PIE_replogle_nadig_essential",
+    "revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "sha256": "1eabe1b47d63abfac389f92bfa339623b46ba257a807756832e5c1af40a81a7a"
+  },
+  {
+    "bytes": 16538,
+    "file": "replogle_wdataset/unseen_pert/k562/test.json",
+    "git": "b017c33ce4dddb2dc1eeea2afd812b30103d6b08",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "5805fbee43c3c60239f80dfdfc9ebd5dbe0011b672f18575d927060027c3525e"
+  },
+  {
+    "bytes": 11622,
+    "file": "replogle_wdataset/unseen_ctx/k562/test.json",
+    "git": "a20d945230d0ccbbcf5ec9c2275f9c9432355113",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "e5aedaeb92860b7d3082c82470218f5b8787f524eebfd2987e301e4da96ed850"
+  },
+  {
+    "bytes": 5673,
+    "file": "replogle_wdataset/unseen_ctx_pert/k562/test.json",
+    "git": "fc1a2d72c9e01a65f47ec8a565b888ad24d2fab3",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "2d155bdec7d7577ce85e0241b15275752e5504f2f52cc6e074f27b80e4801d8c"
+  },
+  {
+    "bytes": 3881,
+    "file": "replogle_wdataset/unseen_ctx/k562/val.json",
+    "git": "36d0b7b056c47493660ecba0a51bd0a87577c138",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "bde657c9750f0d4ac1fa4826510147834fbc2161f6cfbd11f59c97479d90621a"
+  },
+  {
+    "bytes": 3881,
+    "file": "replogle_wdataset/unseen_ctx_pert/k562/val.json",
+    "git": "36d0b7b056c47493660ecba0a51bd0a87577c138",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "bde657c9750f0d4ac1fa4826510147834fbc2161f6cfbd11f59c97479d90621a"
+  },
+  {
+    "bytes": 3881,
+    "file": "replogle_wdataset/unseen_pert/k562/val.json",
+    "git": "36d0b7b056c47493660ecba0a51bd0a87577c138",
+    "repo": "PIE_splits",
+    "revision": "396ab9563175ee887750c9eed7ccaea6f5fdbf50",
+    "sha256": "bde657c9750f0d4ac1fa4826510147834fbc2161f6cfbd11f59c97479d90621a"
+  },
+  {
+    "bytes": 2335,
+    "file": "k562/config.yaml",
+    "git": "96ee92f814cc649f5bd8e2b20b8215bef6f18d29",
+    "repo": "PIE_replogle_wdataset",
+    "revision": "055c7a2cabdaff5659121c64fa2b609c231fc5be",
+    "sha256": "bd8eab2dafaf2eb9a4daac3788ade8de96286506658e8ef5f1df6ef3e133243e"
+  },
+  {
+    "bytes": 1905,
+    "file": "context_text/meta.json",
+    "git": "00eb9462923f3fd2684ca8ef2c598ada49eff9e1",
+    "repo": "PIE_sources",
+    "revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+    "sha256": "73fc6afd728697e38d854dea3158deed75785598425351295afaee4c888cce31"
+  },
+  {
+    "bytes": 754,
+    "file": "k562/data_stats.json",
+    "git": "0ede67223ae8e87dc9539d7e1387cc31f2f5a132",
+    "repo": "PIE_replogle_wdataset",
+    "revision": "055c7a2cabdaff5659121c64fa2b609c231fc5be",
+    "sha256": "76225c44a60c6ab1d4d887385ba2175cd39aed289101e62b4d46a589798a10c9"
+  }
+]

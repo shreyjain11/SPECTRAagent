@@ -1,0 +1,236 @@
+{
+  "model": "alphagenome2",
+  "original": {
+    "A": {
+      "supported": true,
+      "contrast": 0.03651879572721095,
+      "lower": 0.032466690802110454,
+      "upper": 0.04057090065231145,
+      "targets": 20,
+      "genes": 2147,
+      "blocks": 82,
+      "donors": null,
+      "pairs": 420,
+      "criteria": {
+        "all_chromosome_deletions_positive": true,
+        "four_band_trend": true,
+        "halfwidth_at_most_004": true,
+        "label_permutation": true,
+        "max_adjacent_increase": true,
+        "meaningful_lower_bound": true,
+        "point_at_least_003": true
+      }
+    },
+    "B": {
+      "supported": true,
+      "contrast": 0.03890607272627811,
+      "lower": 0.03365736669449781,
+      "upper": 0.044154778758058406,
+      "targets": 20,
+      "genes": 2414,
+      "blocks": 85,
+      "donors": 9,
+      "pairs": 420,
+      "criteria": {
+        "all_chromosome_deletions_positive": true,
+        "four_band_trend": true,
+        "halfwidth_at_most_004": true,
+        "label_permutation": true,
+        "max_adjacent_increase": true,
+        "meaningful_lower_bound": true,
+        "point_at_least_003": true
+      }
+    },
+    "variant": {
+      "genes": 1907,
+      "genome_wide_claim": false,
+      "independent_B_opened": false,
+      "missing_scores": 0,
+      "retained": 3857,
+      "role": "exploratory",
+      "snvs": 352,
+      "unique_loci_1Mb": 161,
+      "upstream_noncommercial_scores_rebuild": "scripts/variants.py score regenerates local scored rows from archive and measured public data",
+      "zero_measured_beta": 0
+    }
+  },
+  "replay": {
+    "A": {
+      "supported": true,
+      "contrast": 0.03651879572721095,
+      "lower": 0.032466690802110884,
+      "upper": 0.04057090065231102,
+      "targets": 20,
+      "genes": 2147,
+      "blocks": 82,
+      "donors": null,
+      "pairs": 420,
+      "criteria": {
+        "all_chromosome_deletions_positive": true,
+        "four_band_trend": true,
+        "halfwidth_at_most_004": true,
+        "label_permutation": true,
+        "max_adjacent_increase": true,
+        "meaningful_lower_bound": true,
+        "point_at_least_003": true
+      }
+    },
+    "B": {
+      "supported": true,
+      "contrast": 0.03890607272627811,
+      "lower": 0.0336573666944977,
+      "upper": 0.04415477875805851,
+      "targets": 20,
+      "genes": 2414,
+      "blocks": 85,
+      "donors": 9,
+      "pairs": 420,
+      "criteria": {
+        "all_chromosome_deletions_positive": true,
+        "four_band_trend": true,
+        "halfwidth_at_most_004": true,
+        "label_permutation": true,
+        "max_adjacent_increase": true,
+        "meaningful_lower_bound": true,
+        "point_at_least_003": true
+      }
+    },
+    "variant": {
+      "genes": 1907,
+      "genome_wide_claim": false,
+      "independent_B_opened": false,
+      "missing_scores": 0,
+      "retained": 3857,
+      "role": "exploratory",
+      "snvs": 352,
+      "unique_loci_1Mb": 161,
+      "upstream_noncommercial_scores_rebuild": "scripts/variants.py score regenerates local scored rows from archive and measured public data",
+      "zero_measured_beta": 0
+    }
+  },
+  "tables": {
+    "results/expression_A_pair_scores.tsv.gz": {
+      "original_rows": 420,
+      "replay_rows": 420,
+      "original_sha256": "b424e210d2540a1cca1b213f957048b83c8414ddc9ca6fc60a65e12a40ee6625",
+      "replay_sha256": "c0ba36857d7380376769ffb1a227791713a35b534a695cc5b7a0e60eeaf41e89",
+      "equal_decompressed_bytes": false,
+      "keys": [
+        "panel",
+        "donor",
+        "target",
+        "source"
+      ],
+      "changed_cells_by_column": {
+        "spearman": 397,
+        "baseline": 420
+      },
+      "max_absolute_numeric_error": {
+        "distance": 0.0,
+        "band": 0.0,
+        "genes": 0.0,
+        "spearman": 4.218847493575595e-15,
+        "baseline": 5.773159728050814e-15
+      }
+    },
+    "results/expression_A_deletions.tsv": {
+      "original_rows": 97,
+      "replay_rows": 97,
+      "original_sha256": "dd68a34b1a787ad3f4a16f8b047ba2b525d3f95ddd776363ad2b069668fac2e0",
+      "replay_sha256": "4fcb28f1381863bef74b16b4d0013933bf1dc9a297248c7d1fb558dc08b29f79",
+      "equal_decompressed_bytes": false,
+      "keys": [
+        "panel",
+        "unit",
+        "omitted"
+      ],
+      "changed_cells_by_column": {
+        "band0": 71,
+        "band1": 52,
+        "band2": 59,
+        "band3": 47,
+        "contrast": 74,
+        "baseline": 86
+      },
+      "max_absolute_numeric_error": {
+        "band0": 5.551115123125783e-16,
+        "band1": 3.3306690738754696e-16,
+        "band2": 5.551115123125783e-16,
+        "band3": 3.3306690738754696e-16,
+        "contrast": 5.551115123125783e-16,
+        "baseline": 1.7763568394002505e-15
+      }
+    },
+    "results/variant_pair_scores.tsv.gz": {
+      "original_rows": 3857,
+      "replay_rows": 3857,
+      "original_sha256": "3c1f9e0df4118624e386c289626047fded4a2bfc7a5510ae0ad93a8e6937dc5d",
+      "replay_sha256": "3c1f9e0df4118624e386c289626047fded4a2bfc7a5510ae0ad93a8e6937dc5d",
+      "equal_decompressed_bytes": true,
+      "keys": [
+        "unit"
+      ],
+      "changed_cells_by_column": {},
+      "max_absolute_numeric_error": {
+        "test_chr": 0.0,
+        "band": 0.0,
+        "correct": 0.0,
+        "baseline": 0.0
+      }
+    },
+    "results/expression_B_pair_scores.tsv.gz": {
+      "original_rows": 2856,
+      "replay_rows": 2856,
+      "original_sha256": "112fd9203e7e944ee912f7fecf1363405a0527435d4d5542f3c29d6aafb1dfaf",
+      "replay_sha256": "b18e266dc4fd85a55015cbd73ac339f1464300d8cf6c774c6395c0f198ffc92b",
+      "equal_decompressed_bytes": false,
+      "keys": [
+        "panel",
+        "donor",
+        "target",
+        "source"
+      ],
+      "changed_cells_by_column": {
+        "spearman": 2739,
+        "baseline": 2835
+      },
+      "max_absolute_numeric_error": {
+        "distance": 0.0,
+        "band": 0.0,
+        "genes": 0.0,
+        "spearman": 3.6637359812630166e-15,
+        "baseline": 7.771561172376096e-15
+      }
+    },
+    "results/expression_B_deletions.tsv": {
+      "original_rows": 109,
+      "replay_rows": 109,
+      "original_sha256": "f94013031a2ddf662873a073eefa4ff5d0a48900d0bf5135df0ba3f90282e69d",
+      "replay_sha256": "2afdd0bdc22ecbb0ab25b8e21938fdc85ecb3d3f568830f3aef478e61c71ebbe",
+      "equal_decompressed_bytes": false,
+      "keys": [
+        "panel",
+        "unit",
+        "omitted"
+      ],
+      "changed_cells_by_column": {
+        "band0": 51,
+        "band1": 54,
+        "band2": 49,
+        "band3": 47,
+        "contrast": 73,
+        "baseline": 84
+      },
+      "max_absolute_numeric_error": {
+        "band0": 4.440892098500626e-16,
+        "band1": 3.3306690738754696e-16,
+        "band2": 3.3306690738754696e-16,
+        "band3": 2.220446049250313e-16,
+        "contrast": 4.440892098500626e-16,
+        "baseline": 7.771561172376096e-16
+      }
+    }
+  },
+  "selected_summaries_equal": false,
+  "all_table_values_equal": false
+}

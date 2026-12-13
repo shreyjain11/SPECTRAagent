@@ -1,0 +1,82 @@
+{
+  "aliases": "17505cb3c77ab265345ad8982a84e3d0313acc6f7d18ee38329296894015b8e5",
+  "all_held_out_excluded": 2856,
+  "ambiguous_source_rows": 0,
+  "baseline_and_proxy_links": 1885,
+  "checkpoint": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+  "command": "python scripts/binding.py A final",
+  "conflicts": 0,
+  "data_stats": "76225c44a60c6ab1d4d887385ba2175cd39aed289101e62b4d46a589798a10c9",
+  "epoch": 113,
+  "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+  "exact_symbols_with_ensembl_check": 884,
+  "experiment": "replogle_wdataset/k562",
+  "first_epoch_covered": 2603,
+  "heldout_source_links": 0,
+  "join_sha256": "52fe0ae3fd514a99a8e5cd92a39250a07a9d872caa910230ad7df1d404f9dc26",
+  "label_revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+  "lookup": "998a871b0b69fd32ae8dbf9a985f188659fce15ec01cce1ec36e2d154a859463",
+  "metadata": "188bddb7df9682fa73a6621e2c8e58b7595a5409cf1ad82ed36185425633cb97",
+  "model_revision": "055c7a2cabdaff5659121c64fa2b609c231fc5be",
+  "output_npz_sha256": "2cb376a1a7dbb31e785cc612f97ff7517df954dfda8e869de4b26c17edcce4fe",
+  "overrides": [
+    "verified local paths",
+    "num_workers=0 for inference"
+  ],
+  "perturbations": 884,
+  "query_genes": 6642,
+  "query_hash": "4db3e634a51e8cb17382a4e79d9268e1d04bdd234633b98104223d04bf3f46d1",
+  "query_lines": {
+    "replogle.k562": 884
+  },
+  "query_rows": 884,
+  "release_rows": 5459,
+  "roles": {
+    "control_row": "Public unperturbed query context mean, allowed at prediction",
+    "knowledge": "Pinned external lookup sources, no new response access",
+    "row": "Release metadata ordinal and later measured endpoint only",
+    "sources": "Train row ordinals for query proxy, baseline and covariates. See join and loader."
+  },
+  "scores": "73d38e43cc53224b47f006e932ce466c29cc11932e633a5a728a74b3f8c59a25",
+  "shared_with_A": 884,
+  "source_commit": "e6eae9f78a05961edd6e090183e3bccb15950e8c",
+  "source_revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+  "source_rows_by_context": {
+    "hepg2": 586,
+    "jurkat": 662,
+    "rpe1": 637
+  },
+  "split": "PIE_splits@396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562",
+  "split_rows": {
+    "test": 884,
+    "train": 2603,
+    "unseen_ctx_pert": 430,
+    "unseen_pert": 1252,
+    "val": 290
+  },
+  "step": 2384,
+  "train_config": "bd8eab2dafaf2eb9a4daac3788ade8de96286506658e8ef5f1df6ef3e133243e",
+  "train_contexts": {
+    "replogle.hepg2": 797,
+    "replogle.jurkat": 905,
+    "replogle.rpe1": 901
+  },
+  "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb",
+  "training_dataset": "20c9faef76fc96fdc809871340bd93499413dfe7",
+  "training_units": 1259,
+  "unmatched_source_links": 0,
+  "validation_contexts": {
+    "replogle.hepg2": 89,
+    "replogle.jurkat": 101,
+    "replogle.rpe1": 100
+  },
+  "verified_actual_evidence_donors": 2603,
+  "verified_mean_rows": 884,
+  "verified_outputs": 884,
+  "with_0_1_2_3_donors": [
+    1682,
+    634,
+    1640,
+    1503
+  ]
+}

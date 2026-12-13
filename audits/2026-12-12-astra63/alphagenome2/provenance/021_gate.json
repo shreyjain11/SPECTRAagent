@@ -1,0 +1,166 @@
+{
+  "absent": 38,
+  "all_control": 930,
+  "ambiguous": 0,
+  "api": "AlphaGenome V2 default ALL_FOLDS per v2.0.0 documentation, inferred, no explicit RPC version or server digest.",
+  "arm": "ctrl only, GSM2560248, upstream 2.1 singlet CD14+ monocytes, seed 7. Both raw time-stamped full control files. No intervention outcomes.",
+  "ascertainment": "Earlier independent Fairfax-indexed candidate list. No use of its group annotations, QTL betas or response contrasts.",
+  "band": {
+    "expected_half": 0.26909662763015507,
+    "levels": [
+      {
+        "chromosomes": 8,
+        "clusters": 79,
+        "distinct": 117,
+        "effective": 50.395017793594306,
+        "level": 1,
+        "maximum": 9781,
+        "median": 3439.0,
+        "minimum": 2,
+        "n": 119,
+        "q25": 586.5,
+        "q75": 5744.5,
+        "similarity": 0.7702567403687202,
+        "ties": 2
+      },
+      {
+        "chromosomes": 8,
+        "clusters": 82,
+        "distinct": 117,
+        "effective": 61.610619469026545,
+        "level": 2,
+        "maximum": 47867,
+        "median": 23419.0,
+        "minimum": 10056,
+        "n": 118,
+        "q25": 14405.5,
+        "q75": 34285.5,
+        "similarity": 0.3141064243092008,
+        "ties": 1
+      },
+      {
+        "chromosomes": 8,
+        "clusters": 58,
+        "distinct": 68,
+        "effective": 51.37777777777778,
+        "level": 3,
+        "maximum": 196575,
+        "median": 80552.5,
+        "minimum": 50419,
+        "n": 68,
+        "q25": 66293.25,
+        "q75": 122877.0,
+        "similarity": 0.10611252274572484,
+        "ties": 0
+      },
+      {
+        "chromosomes": 8,
+        "clusters": 18,
+        "distinct": 18,
+        "effective": 18.0,
+        "level": 4,
+        "maximum": 861172,
+        "median": 266968.5,
+        "minimum": 207519,
+        "n": 18,
+        "q25": 228673.5,
+        "q75": 439674.25,
+        "similarity": 0.03197358199160114,
+        "ties": 0
+      }
+    ],
+    "sufficient": false
+  },
+  "baseline": "Always positive and 0.5, no label sources",
+  "binary": {
+    "expected_half": 0.16830979516068081,
+    "levels": [
+      {
+        "chromosomes": 8,
+        "clusters": 129,
+        "distinct": 234,
+        "effective": 71.01011378002528,
+        "level": 1,
+        "maximum": 47867,
+        "median": 9781.0,
+        "minimum": 2,
+        "n": 237,
+        "q25": 3439.0,
+        "q75": 23351.0,
+        "similarity": 0.5431439247779046,
+        "ties": 3
+      },
+      {
+        "chromosomes": 8,
+        "clusters": 74,
+        "distinct": 86,
+        "effective": 64.87719298245614,
+        "level": 2,
+        "maximum": 861172,
+        "median": 99564.5,
+        "minimum": 50419,
+        "n": 86,
+        "q25": 69639.5,
+        "q75": 186865.0,
+        "similarity": 0.09059507002974546,
+        "ties": 0
+      }
+    ],
+    "sufficient": false
+  },
+  "calibration": "One-sided 0.025, 95% two-sided intervals. Half-width target 0.14.",
+  "claim": "Distance to annotated TSS only. Not a certified training-exposure axis.",
+  "clusters": 171,
+  "code": [
+    {
+      "file": "data/fairfax_v2_1113_231901.csv",
+      "generator": "code/25_fairfax_v2.py",
+      "script_sha256": "1e9b922345b56c6dfd2429eb569cff8fb8a69963788c4af6d5f9917cb9240648",
+      "table_sha256": "6febe66c29181d65f4197dd37b4333e85eb025f23e12040184a5aa902e871774"
+    },
+    {
+      "file": "data/fairfax_v2b_1114_004003.csv",
+      "generator": "code/30_fairfax_gapfill.py",
+      "script_sha256": "b87d2e44943a0a9b9a4dde724eb5c4886a7df8143a25560cd5cb8fa6680616e7",
+      "table_sha256": "66a4afced4ed8dcd9e8c07780a92283786df30630df190a6a0952f5dc44a2a00"
+    }
+  ],
+  "command": "python src/variants.py 021 gate",
+  "eligible": 361,
+  "genes": 297,
+  "matched": 323,
+  "metadata": {
+    "condition_label": "naive",
+    "dataset_id": "QTD000021",
+    "pmid": 27863251.0,
+    "quant_method": "ge",
+    "sample_group": "monocyte",
+    "sample_size": 191,
+    "study_id": "QTS000002",
+    "study_label": "BLUEPRINT",
+    "study_type": "bulk",
+    "tissue_id": "CL_0002057",
+    "tissue_label": "monocyte"
+  },
+  "replication": {
+    "distinct_study_ids": true,
+    "note": "Different donors, sites and technologies by study lineage. Identical predictions on shared keys, aggregate betas only. No cross-study subject IDs released here.",
+    "shared_allele_gene": 208,
+    "shared_genes": 187,
+    "shared_sites": 203
+  },
+  "resolution": "1 bp",
+  "sites": 313,
+  "test_chromosomes": [
+    3,
+    6,
+    9,
+    12,
+    16,
+    18,
+    19,
+    21
+  ],
+  "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000002/QTD000021/QTD000021.all.tsv.gz",
+  "v46_missing": 0
+}

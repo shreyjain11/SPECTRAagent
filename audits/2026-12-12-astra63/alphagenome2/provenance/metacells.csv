@@ -1,0 +1,872 @@
+row,mc,ct
+0,group0+SEACell-0,Normoblast
+1,group0+SEACell-1,Normoblast
+2,group0+SEACell-10,Normoblast
+3,group0+SEACell-11,Normoblast
+4,group0+SEACell-12,Normoblast
+5,group0+SEACell-13,Normoblast
+6,group0+SEACell-14,Normoblast
+7,group0+SEACell-15,Normoblast
+8,group0+SEACell-16,Normoblast
+9,group0+SEACell-17,Normoblast
+10,group0+SEACell-18,Normoblast
+11,group0+SEACell-19,Normoblast
+12,group0+SEACell-2,Normoblast
+13,group0+SEACell-20,Normoblast
+14,group0+SEACell-21,Normoblast
+15,group0+SEACell-22,Normoblast
+16,group0+SEACell-3,Normoblast
+17,group0+SEACell-4,Normoblast
+18,group0+SEACell-5,Normoblast
+19,group0+SEACell-6,Normoblast
+20,group0+SEACell-7,Normoblast
+21,group0+SEACell-8,Normoblast
+22,group0+SEACell-9,Normoblast
+23,group1+SEACell-0,Erythroblast
+24,group1+SEACell-1,Erythroblast
+25,group1+SEACell-10,Erythroblast
+26,group1+SEACell-11,Erythroblast
+27,group1+SEACell-12,Erythroblast
+28,group1+SEACell-13,Erythroblast
+29,group1+SEACell-14,Erythroblast
+30,group1+SEACell-15,Erythroblast
+31,group1+SEACell-16,Erythroblast
+32,group1+SEACell-17,Erythroblast
+33,group1+SEACell-18,Erythroblast
+34,group1+SEACell-19,Erythroblast
+35,group1+SEACell-2,Erythroblast
+36,group1+SEACell-20,Erythroblast
+37,group1+SEACell-21,Erythroblast
+38,group1+SEACell-22,Erythroblast
+39,group1+SEACell-23,Erythroblast
+40,group1+SEACell-24,Erythroblast
+41,group1+SEACell-25,Erythroblast
+42,group1+SEACell-26,Erythroblast
+43,group1+SEACell-27,Erythroblast
+44,group1+SEACell-28,Erythroblast
+45,group1+SEACell-29,Erythroblast
+46,group1+SEACell-3,Erythroblast
+47,group1+SEACell-30,Erythroblast
+48,group1+SEACell-31,Erythroblast
+49,group1+SEACell-32,Erythroblast
+50,group1+SEACell-33,Erythroblast
+51,group1+SEACell-34,Erythroblast
+52,group1+SEACell-35,Erythroblast
+53,group1+SEACell-36,Erythroblast
+54,group1+SEACell-37,Erythroblast
+55,group1+SEACell-38,Erythroblast
+56,group1+SEACell-39,Erythroblast
+57,group1+SEACell-4,Erythroblast
+58,group1+SEACell-40,Erythroblast
+59,group1+SEACell-41,Erythroblast
+60,group1+SEACell-42,Erythroblast
+61,group1+SEACell-43,Erythroblast
+62,group1+SEACell-44,Erythroblast
+63,group1+SEACell-45,Erythroblast
+64,group1+SEACell-46,Erythroblast
+65,group1+SEACell-47,Erythroblast
+66,group1+SEACell-48,Erythroblast
+67,group1+SEACell-49,Erythroblast
+68,group1+SEACell-5,Erythroblast
+69,group1+SEACell-50,Erythroblast
+70,group1+SEACell-51,Erythroblast
+71,group1+SEACell-52,Erythroblast
+72,group1+SEACell-53,Erythroblast
+73,group1+SEACell-54,Erythroblast
+74,group1+SEACell-55,Erythroblast
+75,group1+SEACell-56,Erythroblast
+76,group1+SEACell-57,Erythroblast
+77,group1+SEACell-58,Erythroblast
+78,group1+SEACell-59,Erythroblast
+79,group1+SEACell-6,Erythroblast
+80,group1+SEACell-60,Erythroblast
+81,group1+SEACell-61,Erythroblast
+82,group1+SEACell-62,Erythroblast
+83,group1+SEACell-63,Erythroblast
+84,group1+SEACell-64,Erythroblast
+85,group1+SEACell-7,Erythroblast
+86,group1+SEACell-8,Erythroblast
+87,group1+SEACell-9,Erythroblast
+88,group10+SEACell-0,Transitional B
+89,group10+SEACell-1,Transitional B
+90,group10+SEACell-10,Transitional B
+91,group10+SEACell-11,Transitional B
+92,group10+SEACell-12,Transitional B
+93,group10+SEACell-13,Transitional B
+94,group10+SEACell-14,Transitional B
+95,group10+SEACell-15,Transitional B
+96,group10+SEACell-16,Transitional B
+97,group10+SEACell-17,Transitional B
+98,group10+SEACell-18,Transitional B
+99,group10+SEACell-19,Transitional B
+100,group10+SEACell-2,Transitional B
+101,group10+SEACell-20,Transitional B
+102,group10+SEACell-21,Transitional B
+103,group10+SEACell-22,Transitional B
+104,group10+SEACell-23,Transitional B
+105,group10+SEACell-24,Transitional B
+106,group10+SEACell-25,Transitional B
+107,group10+SEACell-26,Transitional B
+108,group10+SEACell-27,Transitional B
+109,group10+SEACell-28,Transitional B
+110,group10+SEACell-29,Transitional B
+111,group10+SEACell-3,Transitional B
+112,group10+SEACell-30,Transitional B
+113,group10+SEACell-31,Transitional B
+114,group10+SEACell-32,Transitional B
+115,group10+SEACell-33,Transitional B
+116,group10+SEACell-34,Transitional B
+117,group10+SEACell-35,Transitional B
+118,group10+SEACell-36,Transitional B
+119,group10+SEACell-4,Transitional B
+120,group10+SEACell-5,Transitional B
+121,group10+SEACell-6,Transitional B
+122,group10+SEACell-7,Transitional B
+123,group10+SEACell-8,Transitional B
+124,group10+SEACell-9,Transitional B
+125,group11+SEACell-0,Plasma
+126,group11+SEACell-1,Plasma
+127,group11+SEACell-2,Plasma
+128,group11+SEACell-3,Plasma
+129,group11+SEACell-4,Plasma
+130,group12+SEACell-0,B1 B
+131,group12+SEACell-1,B1 B
+132,group12+SEACell-10,B1 B
+133,group12+SEACell-11,B1 B
+134,group12+SEACell-12,B1 B
+135,group12+SEACell-13,B1 B
+136,group12+SEACell-14,B1 B
+137,group12+SEACell-15,B1 B
+138,group12+SEACell-16,B1 B
+139,group12+SEACell-17,B1 B
+140,group12+SEACell-18,B1 B
+141,group12+SEACell-19,B1 B
+142,group12+SEACell-2,B1 B
+143,group12+SEACell-20,B1 B
+144,group12+SEACell-21,B1 B
+145,group12+SEACell-22,B1 B
+146,group12+SEACell-23,B1 B
+147,group12+SEACell-24,B1 B
+148,group12+SEACell-3,B1 B
+149,group12+SEACell-4,B1 B
+150,group12+SEACell-5,B1 B
+151,group12+SEACell-6,B1 B
+152,group12+SEACell-7,B1 B
+153,group12+SEACell-8,B1 B
+154,group12+SEACell-9,B1 B
+155,group13+SEACell-0,Naive CD20+ B
+156,group13+SEACell-1,Naive CD20+ B
+157,group13+SEACell-10,Naive CD20+ B
+158,group13+SEACell-11,Naive CD20+ B
+159,group13+SEACell-12,Naive CD20+ B
+160,group13+SEACell-13,Naive CD20+ B
+161,group13+SEACell-14,Naive CD20+ B
+162,group13+SEACell-15,Naive CD20+ B
+163,group13+SEACell-16,Naive CD20+ B
+164,group13+SEACell-17,Naive CD20+ B
+165,group13+SEACell-18,Naive CD20+ B
+166,group13+SEACell-19,Naive CD20+ B
+167,group13+SEACell-2,Naive CD20+ B
+168,group13+SEACell-20,Naive CD20+ B
+169,group13+SEACell-21,Naive CD20+ B
+170,group13+SEACell-22,Naive CD20+ B
+171,group13+SEACell-23,Naive CD20+ B
+172,group13+SEACell-24,Naive CD20+ B
+173,group13+SEACell-25,Naive CD20+ B
+174,group13+SEACell-26,Naive CD20+ B
+175,group13+SEACell-27,Naive CD20+ B
+176,group13+SEACell-28,Naive CD20+ B
+177,group13+SEACell-29,Naive CD20+ B
+178,group13+SEACell-3,Naive CD20+ B
+179,group13+SEACell-30,Naive CD20+ B
+180,group13+SEACell-31,Naive CD20+ B
+181,group13+SEACell-32,Naive CD20+ B
+182,group13+SEACell-33,Naive CD20+ B
+183,group13+SEACell-34,Naive CD20+ B
+184,group13+SEACell-35,Naive CD20+ B
+185,group13+SEACell-36,Naive CD20+ B
+186,group13+SEACell-37,Naive CD20+ B
+187,group13+SEACell-38,Naive CD20+ B
+188,group13+SEACell-39,Naive CD20+ B
+189,group13+SEACell-4,Naive CD20+ B
+190,group13+SEACell-40,Naive CD20+ B
+191,group13+SEACell-41,Naive CD20+ B
+192,group13+SEACell-42,Naive CD20+ B
+193,group13+SEACell-43,Naive CD20+ B
+194,group13+SEACell-44,Naive CD20+ B
+195,group13+SEACell-45,Naive CD20+ B
+196,group13+SEACell-46,Naive CD20+ B
+197,group13+SEACell-47,Naive CD20+ B
+198,group13+SEACell-48,Naive CD20+ B
+199,group13+SEACell-49,Naive CD20+ B
+200,group13+SEACell-5,Naive CD20+ B
+201,group13+SEACell-50,Naive CD20+ B
+202,group13+SEACell-51,Naive CD20+ B
+203,group13+SEACell-52,Naive CD20+ B
+204,group13+SEACell-53,Naive CD20+ B
+205,group13+SEACell-54,Naive CD20+ B
+206,group13+SEACell-55,Naive CD20+ B
+207,group13+SEACell-56,Naive CD20+ B
+208,group13+SEACell-57,Naive CD20+ B
+209,group13+SEACell-58,Naive CD20+ B
+210,group13+SEACell-59,Naive CD20+ B
+211,group13+SEACell-6,Naive CD20+ B
+212,group13+SEACell-60,Naive CD20+ B
+213,group13+SEACell-61,Naive CD20+ B
+214,group13+SEACell-62,Naive CD20+ B
+215,group13+SEACell-63,Naive CD20+ B
+216,group13+SEACell-64,Naive CD20+ B
+217,group13+SEACell-65,Naive CD20+ B
+218,group13+SEACell-66,Naive CD20+ B
+219,group13+SEACell-7,Naive CD20+ B
+220,group13+SEACell-8,Naive CD20+ B
+221,group13+SEACell-9,Naive CD20+ B
+222,group14.0+SEACell-0,CD16+ Mono
+228,group14.0+SEACell-14,CD16+ Mono
+230,group14.0+SEACell-16,CD16+ Mono
+231,group14.0+SEACell-17,CD16+ Mono
+232,group14.0+SEACell-18,CD16+ Mono
+233,group14.0+SEACell-19,CD16+ Mono
+234,group14.0+SEACell-2,CD16+ Mono
+242,group14.0+SEACell-4,CD16+ Mono
+243,group14.0+SEACell-5,CD16+ Mono
+247,group14.0+SEACell-9,CD16+ Mono
+248,group14.1+SEACell-0,CD14+ Mono
+249,group14.1+SEACell-1,CD14+ Mono
+252,group14.1+SEACell-12,CD14+ Mono
+253,group14.1+SEACell-13,CD14+ Mono
+254,group14.1+SEACell-14,CD14+ Mono
+255,group14.1+SEACell-15,CD14+ Mono
+257,group14.1+SEACell-17,CD14+ Mono
+258,group14.1+SEACell-18,CD14+ Mono
+259,group14.1+SEACell-19,CD14+ Mono
+262,group14.1+SEACell-21,CD14+ Mono
+266,group14.1+SEACell-25,CD14+ Mono
+267,group14.1+SEACell-26,CD14+ Mono
+268,group14.1+SEACell-27,CD14+ Mono
+270,group14.1+SEACell-29,CD14+ Mono
+271,group14.1+SEACell-3,CD14+ Mono
+272,group14.1+SEACell-30,CD14+ Mono
+274,group14.1+SEACell-32,CD14+ Mono
+275,group14.1+SEACell-33,CD14+ Mono
+277,group14.1+SEACell-35,CD14+ Mono
+279,group14.1+SEACell-37,CD14+ Mono
+280,group14.1+SEACell-38,CD14+ Mono
+281,group14.1+SEACell-39,CD14+ Mono
+282,group14.1+SEACell-4,CD14+ Mono
+284,group14.1+SEACell-41,CD14+ Mono
+287,group14.1+SEACell-43,CD14+ Mono
+288,group14.1+SEACell-44,CD14+ Mono
+289,group14.1+SEACell-45,CD14+ Mono
+291,group14.1+SEACell-47,CD14+ Mono
+292,group14.1+SEACell-48,CD14+ Mono
+296,group14.1+SEACell-51,CD14+ Mono
+297,group14.1+SEACell-52,CD14+ Mono
+298,group14.1+SEACell-53,CD14+ Mono
+299,group14.1+SEACell-54,CD14+ Mono
+300,group14.1+SEACell-6,CD14+ Mono
+303,group14.1+SEACell-9,CD14+ Mono
+304,group14.2+SEACell-0,CD14+ Mono
+308,group14.2+SEACell-12,CD14+ Mono
+309,group14.2+SEACell-13,CD14+ Mono
+310,group14.2+SEACell-14,CD14+ Mono
+313,group14.2+SEACell-17,CD14+ Mono
+314,group14.2+SEACell-18,CD14+ Mono
+315,group14.2+SEACell-19,CD14+ Mono
+317,group14.2+SEACell-20,CD14+ Mono
+318,group14.2+SEACell-21,CD14+ Mono
+320,group14.2+SEACell-23,CD14+ Mono
+321,group14.2+SEACell-24,CD14+ Mono
+323,group14.2+SEACell-26,CD14+ Mono
+324,group14.2+SEACell-27,CD14+ Mono
+326,group14.2+SEACell-29,CD14+ Mono
+327,group14.2+SEACell-3,CD14+ Mono
+328,group14.2+SEACell-30,CD14+ Mono
+329,group14.2+SEACell-31,CD14+ Mono
+330,group14.2+SEACell-32,CD14+ Mono
+331,group14.2+SEACell-33,CD14+ Mono
+333,group14.2+SEACell-4,CD14+ Mono
+335,group14.2+SEACell-6,CD14+ Mono
+336,group14.2+SEACell-7,CD14+ Mono
+337,group14.2+SEACell-8,CD14+ Mono
+338,group14.2+SEACell-9,CD14+ Mono
+339,group14.3+SEACell-0.0,CD14+ Mono
+340,group14.3+SEACell-0.1,CD14+ Mono
+341,group14.3+SEACell-1.0,CD14+ Mono
+342,group14.3+SEACell-1.1,CD14+ Mono
+343,group14.3+SEACell-10,CD14+ Mono
+345,group14.3+SEACell-12,CD14+ Mono
+346,group14.3+SEACell-13.0,CD14+ Mono
+347,group14.3+SEACell-13.1,CD14+ Mono
+350,group14.3+SEACell-15,CD14+ Mono
+351,group14.3+SEACell-16,CD14+ Mono
+352,group14.3+SEACell-17,CD14+ Mono
+353,group14.3+SEACell-18,CD14+ Mono
+354,group14.3+SEACell-19,CD14+ Mono
+355,group14.3+SEACell-2,CD14+ Mono
+356,group14.3+SEACell-20,CD14+ Mono
+357,group14.3+SEACell-21,CD14+ Mono
+358,group14.3+SEACell-22,CD14+ Mono
+359,group14.3+SEACell-23,CD14+ Mono
+360,group14.3+SEACell-24,CD14+ Mono
+361,group14.3+SEACell-25,CD14+ Mono
+362,group14.3+SEACell-26.0,CD14+ Mono
+363,group14.3+SEACell-26.1,CD14+ Mono
+364,group14.3+SEACell-27,CD14+ Mono
+365,group14.3+SEACell-28,CD14+ Mono
+366,group14.3+SEACell-29,CD14+ Mono
+369,group14.3+SEACell-31,CD14+ Mono
+370,group14.3+SEACell-32,CD14+ Mono
+371,group14.3+SEACell-33,CD14+ Mono
+372,group14.3+SEACell-34,CD14+ Mono
+373,group14.3+SEACell-35,CD14+ Mono
+374,group14.3+SEACell-36,CD14+ Mono
+379,group14.3+SEACell-40,CD14+ Mono
+381,group14.3+SEACell-42,CD14+ Mono
+382,group14.3+SEACell-43,CD14+ Mono
+383,group14.3+SEACell-44,CD14+ Mono
+385,group14.3+SEACell-46,CD14+ Mono
+386,group14.3+SEACell-47.0,CD14+ Mono
+387,group14.3+SEACell-47.1,CD14+ Mono
+389,group14.3+SEACell-49,CD14+ Mono
+390,group14.3+SEACell-5,CD14+ Mono
+391,group14.3+SEACell-50,CD14+ Mono
+392,group14.3+SEACell-51,CD14+ Mono
+393,group14.3+SEACell-52,CD14+ Mono
+394,group14.3+SEACell-53,CD14+ Mono
+395,group14.3+SEACell-6,CD14+ Mono
+396,group14.3+SEACell-7.0,CD14+ Mono
+397,group14.3+SEACell-7.1,CD14+ Mono
+398,group14.3+SEACell-8,CD14+ Mono
+399,group14.3+SEACell-9,CD14+ Mono
+400,group15+SEACell-0,HSC
+401,group15+SEACell-1,HSC
+402,group15+SEACell-10,HSC
+403,group15+SEACell-11,HSC
+404,group15+SEACell-12,HSC
+405,group15+SEACell-13,HSC
+406,group15+SEACell-2,HSC
+407,group15+SEACell-3,HSC
+408,group15+SEACell-4,HSC
+409,group15+SEACell-5.0,HSC
+410,group15+SEACell-5.1,HSC
+411,group15+SEACell-6,HSC
+412,group15+SEACell-7,HSC
+413,group15+SEACell-8,HSC
+414,group15+SEACell-9,HSC
+415,group16+SEACell-0,MK/E prog
+416,group16+SEACell-1.0,MK/E prog
+417,group16+SEACell-1.1,MK/E prog
+418,group16+SEACell-10,MK/E prog
+419,group16+SEACell-2,MK/E prog
+420,group16+SEACell-3,MK/E prog
+421,group16+SEACell-4,MK/E prog
+422,group16+SEACell-5,MK/E prog
+423,group16+SEACell-6,MK/E prog
+424,group16+SEACell-7,MK/E prog
+425,group16+SEACell-8,MK/E prog
+426,group16+SEACell-9,MK/E prog
+427,group17+SEACell-0,pDC
+428,group17+SEACell-1,pDC
+429,group17+SEACell-10.0,pDC
+430,group17+SEACell-10.1,pDC
+431,group17+SEACell-11,pDC
+432,group17+SEACell-12,pDC
+433,group17+SEACell-13,pDC
+434,group17+SEACell-14,pDC
+435,group17+SEACell-2,pDC
+436,group17+SEACell-3,pDC
+437,group17+SEACell-4,pDC
+438,group17+SEACell-5,pDC
+439,group17+SEACell-6,pDC
+440,group17+SEACell-7,pDC
+441,group17+SEACell-8,pDC
+442,group17+SEACell-9.0,pDC
+443,group17+SEACell-9.1,pDC
+444,group18+SEACell-0,G/M prog
+445,group18+SEACell-1.0,G/M prog
+446,group18+SEACell-1.1,G/M prog
+447,group18+SEACell-10,G/M prog
+448,group18+SEACell-11,G/M prog
+449,group18+SEACell-12,G/M prog
+450,group18+SEACell-13.0,G/M prog
+451,group18+SEACell-13.1,G/M prog
+452,group18+SEACell-14,G/M prog
+453,group18+SEACell-15,G/M prog
+454,group18+SEACell-2.0,G/M prog
+455,group18+SEACell-2.1,G/M prog
+456,group18+SEACell-3,G/M prog
+457,group18+SEACell-4,G/M prog
+458,group18+SEACell-5,G/M prog
+459,group18+SEACell-6,G/M prog
+460,group18+SEACell-7,G/M prog
+461,group18+SEACell-8,G/M prog
+462,group18+SEACell-9,G/M prog
+463,group19+SEACell-0,cDC2
+464,group19+SEACell-1,cDC2
+465,group19+SEACell-10,cDC2
+466,group19+SEACell-2,cDC2
+467,group19+SEACell-3,cDC2
+468,group19+SEACell-4,cDC2
+469,group19+SEACell-5,cDC2
+470,group19+SEACell-6,cDC2
+471,group19+SEACell-7,cDC2
+472,group19+SEACell-8,cDC2
+473,group19+SEACell-9,cDC2
+474,group2+SEACell-0,Proerythroblast
+475,group2+SEACell-1,Proerythroblast
+476,group2+SEACell-10,Proerythroblast
+477,group2+SEACell-11,Proerythroblast
+478,group2+SEACell-12,Proerythroblast
+479,group2+SEACell-13,Proerythroblast
+480,group2+SEACell-14,Proerythroblast
+481,group2+SEACell-15,Proerythroblast
+482,group2+SEACell-16,Proerythroblast
+483,group2+SEACell-17,Proerythroblast
+484,group2+SEACell-18,Proerythroblast
+485,group2+SEACell-19,Proerythroblast
+486,group2+SEACell-2,Proerythroblast
+487,group2+SEACell-20,Proerythroblast
+488,group2+SEACell-21,Proerythroblast
+489,group2+SEACell-22,Proerythroblast
+490,group2+SEACell-23,Proerythroblast
+491,group2+SEACell-24,Proerythroblast
+492,group2+SEACell-25.0,Proerythroblast
+493,group2+SEACell-25.1,Proerythroblast
+494,group2+SEACell-26,Proerythroblast
+495,group2+SEACell-27,Proerythroblast
+496,group2+SEACell-28,Proerythroblast
+497,group2+SEACell-29,Proerythroblast
+498,group2+SEACell-3,Proerythroblast
+499,group2+SEACell-4,Proerythroblast
+500,group2+SEACell-5,Proerythroblast
+501,group2+SEACell-6,Proerythroblast
+502,group2+SEACell-7,Proerythroblast
+503,group2+SEACell-8,Proerythroblast
+504,group2+SEACell-9,Proerythroblast
+505,group3+SEACell-0,CD8+ T naive
+506,group3+SEACell-1,CD8+ T naive
+507,group3+SEACell-10,CD8+ T naive
+508,group3+SEACell-11,CD8+ T naive
+509,group3+SEACell-12,CD8+ T naive
+510,group3+SEACell-2,CD8+ T naive
+511,group3+SEACell-3,CD8+ T naive
+512,group3+SEACell-4,CD8+ T naive
+513,group3+SEACell-5.0,CD8+ T naive
+514,group3+SEACell-5.1,CD8+ T naive
+515,group3+SEACell-6,CD8+ T naive
+516,group3+SEACell-7,CD8+ T naive
+517,group3+SEACell-8,CD8+ T naive
+518,group3+SEACell-9,CD8+ T naive
+519,group4+SEACell-0,CD4+ T activated
+520,group4+SEACell-1,CD4+ T activated
+521,group4+SEACell-10,CD4+ T activated
+522,group4+SEACell-11,CD4+ T activated
+523,group4+SEACell-12,CD4+ T activated
+524,group4+SEACell-13,CD4+ T activated
+525,group4+SEACell-14,CD4+ T activated
+526,group4+SEACell-15,CD4+ T activated
+527,group4+SEACell-16,CD4+ T activated
+528,group4+SEACell-17,CD4+ T activated
+529,group4+SEACell-18,CD4+ T activated
+530,group4+SEACell-19,CD4+ T activated
+531,group4+SEACell-2,CD4+ T activated
+532,group4+SEACell-20,CD4+ T activated
+533,group4+SEACell-21,CD4+ T activated
+534,group4+SEACell-22,CD4+ T activated
+535,group4+SEACell-23,CD4+ T activated
+536,group4+SEACell-24,CD4+ T activated
+537,group4+SEACell-25,CD4+ T activated
+538,group4+SEACell-26,CD4+ T activated
+539,group4+SEACell-27,CD4+ T activated
+540,group4+SEACell-28,CD4+ T activated
+541,group4+SEACell-29,CD4+ T activated
+542,group4+SEACell-3,CD4+ T activated
+543,group4+SEACell-30,CD4+ T activated
+544,group4+SEACell-31,CD4+ T activated
+545,group4+SEACell-32,CD4+ T activated
+546,group4+SEACell-33,CD4+ T activated
+547,group4+SEACell-34,CD4+ T activated
+548,group4+SEACell-35,CD4+ T activated
+549,group4+SEACell-36,CD4+ T activated
+550,group4+SEACell-37,CD4+ T activated
+551,group4+SEACell-38,CD4+ T activated
+552,group4+SEACell-39,CD4+ T activated
+553,group4+SEACell-4,CD4+ T activated
+554,group4+SEACell-40,CD4+ T activated
+555,group4+SEACell-41,CD4+ T activated
+556,group4+SEACell-42,CD4+ T activated
+557,group4+SEACell-43,CD4+ T activated
+558,group4+SEACell-44,CD4+ T activated
+559,group4+SEACell-45,CD4+ T activated
+560,group4+SEACell-46,CD4+ T activated
+561,group4+SEACell-47,CD4+ T activated
+562,group4+SEACell-48,CD4+ T activated
+563,group4+SEACell-49,CD4+ T activated
+564,group4+SEACell-5,CD4+ T activated
+565,group4+SEACell-50,CD4+ T activated
+566,group4+SEACell-51,CD4+ T activated
+567,group4+SEACell-52,CD4+ T activated
+568,group4+SEACell-53,CD4+ T activated
+569,group4+SEACell-54,CD4+ T activated
+570,group4+SEACell-55,CD4+ T activated
+571,group4+SEACell-56,CD4+ T activated
+572,group4+SEACell-57,CD4+ T activated
+573,group4+SEACell-58,CD4+ T activated
+574,group4+SEACell-59,CD4+ T activated
+575,group4+SEACell-6,CD4+ T activated
+576,group4+SEACell-60,CD4+ T activated
+577,group4+SEACell-61,CD4+ T activated
+578,group4+SEACell-62,CD4+ T activated
+579,group4+SEACell-63,CD4+ T activated
+580,group4+SEACell-64,CD4+ T activated
+581,group4+SEACell-65,CD4+ T activated
+582,group4+SEACell-66,CD4+ T activated
+583,group4+SEACell-67,CD4+ T activated
+584,group4+SEACell-68,CD4+ T activated
+585,group4+SEACell-69,CD4+ T activated
+586,group4+SEACell-7,CD4+ T activated
+587,group4+SEACell-70,CD4+ T activated
+588,group4+SEACell-71,CD4+ T activated
+589,group4+SEACell-72,CD4+ T activated
+590,group4+SEACell-8,CD4+ T activated
+591,group4+SEACell-9,CD4+ T activated
+592,group5+SEACell-0,CD4+ T naive
+593,group5+SEACell-1,CD4+ T naive
+594,group5+SEACell-10,CD4+ T naive
+595,group5+SEACell-11,CD4+ T naive
+596,group5+SEACell-12,CD4+ T naive
+597,group5+SEACell-13,CD4+ T naive
+598,group5+SEACell-14,CD4+ T naive
+599,group5+SEACell-15,CD4+ T naive
+600,group5+SEACell-16,CD4+ T naive
+601,group5+SEACell-17,CD4+ T naive
+602,group5+SEACell-18,CD4+ T naive
+603,group5+SEACell-19,CD4+ T naive
+604,group5+SEACell-2,CD4+ T naive
+605,group5+SEACell-20,CD4+ T naive
+606,group5+SEACell-21,CD4+ T naive
+607,group5+SEACell-22,CD4+ T naive
+608,group5+SEACell-23,CD4+ T naive
+609,group5+SEACell-24,CD4+ T naive
+610,group5+SEACell-25,CD4+ T naive
+611,group5+SEACell-26,CD4+ T naive
+612,group5+SEACell-27,CD4+ T naive
+613,group5+SEACell-28,CD4+ T naive
+614,group5+SEACell-29,CD4+ T naive
+615,group5+SEACell-3,CD4+ T naive
+616,group5+SEACell-30,CD4+ T naive
+617,group5+SEACell-31,CD4+ T naive
+618,group5+SEACell-32,CD4+ T naive
+619,group5+SEACell-33,CD4+ T naive
+620,group5+SEACell-34,CD4+ T naive
+621,group5+SEACell-35,CD4+ T naive
+622,group5+SEACell-36,CD4+ T naive
+623,group5+SEACell-37,CD4+ T naive
+624,group5+SEACell-38,CD4+ T naive
+625,group5+SEACell-39,CD4+ T naive
+626,group5+SEACell-4,CD4+ T naive
+627,group5+SEACell-40,CD4+ T naive
+628,group5+SEACell-41,CD4+ T naive
+629,group5+SEACell-42,CD4+ T naive
+630,group5+SEACell-43,CD4+ T naive
+631,group5+SEACell-44,CD4+ T naive
+632,group5+SEACell-45,CD4+ T naive
+633,group5+SEACell-46,CD4+ T naive
+634,group5+SEACell-47,CD4+ T naive
+635,group5+SEACell-48,CD4+ T naive
+636,group5+SEACell-49,CD4+ T naive
+637,group5+SEACell-5,CD4+ T naive
+638,group5+SEACell-50,CD4+ T naive
+639,group5+SEACell-51,CD4+ T naive
+640,group5+SEACell-52,CD4+ T naive
+641,group5+SEACell-53,CD4+ T naive
+642,group5+SEACell-54,CD4+ T naive
+643,group5+SEACell-55,CD4+ T naive
+644,group5+SEACell-56,CD4+ T naive
+645,group5+SEACell-57,CD4+ T naive
+646,group5+SEACell-6,CD4+ T naive
+647,group5+SEACell-7,CD4+ T naive
+648,group5+SEACell-8,CD4+ T naive
+649,group5+SEACell-9,CD4+ T naive
+650,group6.0+SEACell-0,CD8+ T activated
+651,group6.0+SEACell-1,CD8+ T activated
+652,group6.0+SEACell-10,CD8+ T activated
+653,group6.0+SEACell-11,CD8+ T activated
+654,group6.0+SEACell-12,CD8+ T activated
+655,group6.0+SEACell-13,CD8+ T activated
+656,group6.0+SEACell-14,CD8+ T activated
+657,group6.0+SEACell-15,CD8+ T activated
+658,group6.0+SEACell-16,CD8+ T activated
+659,group6.0+SEACell-17,CD8+ T activated
+660,group6.0+SEACell-18,CD8+ T activated
+661,group6.0+SEACell-19,CD8+ T activated
+662,group6.0+SEACell-2,CD8+ T activated
+663,group6.0+SEACell-20,CD8+ T activated
+664,group6.0+SEACell-21,CD8+ T activated
+665,group6.0+SEACell-22,CD8+ T activated
+666,group6.0+SEACell-23,CD8+ T activated
+667,group6.0+SEACell-24,CD8+ T activated
+668,group6.0+SEACell-25,CD8+ T activated
+669,group6.0+SEACell-26,CD8+ T activated
+670,group6.0+SEACell-27,CD8+ T activated
+671,group6.0+SEACell-28,CD8+ T activated
+672,group6.0+SEACell-29,CD8+ T activated
+673,group6.0+SEACell-3,CD8+ T activated
+674,group6.0+SEACell-30,CD8+ T activated
+675,group6.0+SEACell-31,CD8+ T activated
+676,group6.0+SEACell-32,CD8+ T activated
+677,group6.0+SEACell-33,CD8+ T activated
+678,group6.0+SEACell-34,CD8+ T activated
+679,group6.0+SEACell-35,CD8+ T activated
+680,group6.0+SEACell-36,CD8+ T activated
+681,group6.0+SEACell-37,CD8+ T activated
+682,group6.0+SEACell-38,CD8+ T activated
+683,group6.0+SEACell-39,CD8+ T activated
+684,group6.0+SEACell-4,CD8+ T activated
+685,group6.0+SEACell-40,CD8+ T activated
+686,group6.0+SEACell-41,CD8+ T activated
+687,group6.0+SEACell-42,CD8+ T activated
+688,group6.0+SEACell-43,CD8+ T activated
+689,group6.0+SEACell-44,CD8+ T activated
+690,group6.0+SEACell-45,CD8+ T activated
+691,group6.0+SEACell-46,CD8+ T activated
+692,group6.0+SEACell-47,CD8+ T activated
+693,group6.0+SEACell-48,CD8+ T activated
+694,group6.0+SEACell-49,CD8+ T activated
+695,group6.0+SEACell-5,CD8+ T activated
+696,group6.0+SEACell-50,CD8+ T activated
+697,group6.0+SEACell-51,CD8+ T activated
+698,group6.0+SEACell-52,CD8+ T activated
+699,group6.0+SEACell-6,CD8+ T activated
+700,group6.0+SEACell-7,CD8+ T activated
+701,group6.0+SEACell-8,CD8+ T activated
+702,group6.0+SEACell-9,CD8+ T activated
+703,group6.1+SEACell-0,CD8+ T activated
+704,group6.1+SEACell-1,CD8+ T activated
+705,group6.1+SEACell-10,CD8+ T activated
+706,group6.1+SEACell-11,CD8+ T activated
+707,group6.1+SEACell-12,CD8+ T activated
+708,group6.1+SEACell-13,CD8+ T activated
+709,group6.1+SEACell-14,CD8+ T activated
+710,group6.1+SEACell-15,CD8+ T activated
+711,group6.1+SEACell-16,CD8+ T activated
+712,group6.1+SEACell-17,CD8+ T activated
+713,group6.1+SEACell-18,CD8+ T activated
+714,group6.1+SEACell-19,CD8+ T activated
+715,group6.1+SEACell-2,CD8+ T activated
+716,group6.1+SEACell-20,CD8+ T activated
+717,group6.1+SEACell-21,CD8+ T activated
+718,group6.1+SEACell-22,CD8+ T activated
+719,group6.1+SEACell-23,CD8+ T activated
+720,group6.1+SEACell-24,CD8+ T activated
+721,group6.1+SEACell-25,CD8+ T activated
+722,group6.1+SEACell-26,CD8+ T activated
+723,group6.1+SEACell-27,CD8+ T activated
+724,group6.1+SEACell-28,CD8+ T activated
+725,group6.1+SEACell-29,CD8+ T activated
+726,group6.1+SEACell-3,CD8+ T activated
+727,group6.1+SEACell-4,CD8+ T activated
+728,group6.1+SEACell-5,CD8+ T activated
+729,group6.1+SEACell-6,CD8+ T activated
+730,group6.1+SEACell-7,CD8+ T activated
+731,group6.1+SEACell-8,CD8+ T activated
+732,group6.1+SEACell-9,CD8+ T activated
+733,group6.2+SEACell-0,CD8+ T activated
+734,group6.2+SEACell-1,CD8+ T activated
+735,group6.2+SEACell-10,CD8+ T activated
+736,group6.2+SEACell-11,CD8+ T activated
+737,group6.2+SEACell-12,CD8+ T activated
+738,group6.2+SEACell-13,CD8+ T activated
+739,group6.2+SEACell-14,CD8+ T activated
+740,group6.2+SEACell-15,CD8+ T activated
+741,group6.2+SEACell-16,CD8+ T activated
+742,group6.2+SEACell-17,CD8+ T activated
+743,group6.2+SEACell-18,CD8+ T activated
+744,group6.2+SEACell-19,CD8+ T activated
+745,group6.2+SEACell-2,CD8+ T activated
+746,group6.2+SEACell-20,CD8+ T activated
+747,group6.2+SEACell-21,CD8+ T activated
+748,group6.2+SEACell-22,CD8+ T activated
+749,group6.2+SEACell-23,CD8+ T activated
+750,group6.2+SEACell-24,CD8+ T activated
+751,group6.2+SEACell-25,CD8+ T activated
+752,group6.2+SEACell-26,CD8+ T activated
+753,group6.2+SEACell-27,CD8+ T activated
+754,group6.2+SEACell-28,CD8+ T activated
+755,group6.2+SEACell-29,CD8+ T activated
+756,group6.2+SEACell-3,CD8+ T activated
+757,group6.2+SEACell-30,CD8+ T activated
+758,group6.2+SEACell-31,CD8+ T activated
+759,group6.2+SEACell-32,CD8+ T activated
+760,group6.2+SEACell-33,CD8+ T activated
+761,group6.2+SEACell-34,CD8+ T activated
+762,group6.2+SEACell-35,CD8+ T activated
+763,group6.2+SEACell-36,CD8+ T activated
+764,group6.2+SEACell-37,CD8+ T activated
+765,group6.2+SEACell-38,CD8+ T activated
+766,group6.2+SEACell-39,CD8+ T activated
+767,group6.2+SEACell-4,CD8+ T activated
+768,group6.2+SEACell-40,CD8+ T activated
+769,group6.2+SEACell-41,CD8+ T activated
+770,group6.2+SEACell-42,CD8+ T activated
+771,group6.2+SEACell-43,CD8+ T activated
+772,group6.2+SEACell-44,CD8+ T activated
+773,group6.2+SEACell-45,CD8+ T activated
+774,group6.2+SEACell-46,CD8+ T activated
+775,group6.2+SEACell-47,CD8+ T activated
+776,group6.2+SEACell-48,CD8+ T activated
+777,group6.2+SEACell-49,CD8+ T activated
+778,group6.2+SEACell-5,CD8+ T activated
+779,group6.2+SEACell-50,CD8+ T activated
+780,group6.2+SEACell-51,CD8+ T activated
+781,group6.2+SEACell-52,CD8+ T activated
+782,group6.2+SEACell-53,CD8+ T activated
+783,group6.2+SEACell-54,CD8+ T activated
+784,group6.2+SEACell-55,CD8+ T activated
+785,group6.2+SEACell-56,CD8+ T activated
+786,group6.2+SEACell-57,CD8+ T activated
+787,group6.2+SEACell-58,CD8+ T activated
+788,group6.2+SEACell-59,CD8+ T activated
+789,group6.2+SEACell-6,CD8+ T activated
+790,group6.2+SEACell-60,CD8+ T activated
+791,group6.2+SEACell-61,CD8+ T activated
+792,group6.2+SEACell-62,CD8+ T activated
+793,group6.2+SEACell-63,CD8+ T activated
+794,group6.2+SEACell-64,CD8+ T activated
+795,group6.2+SEACell-65,CD8+ T activated
+796,group6.2+SEACell-66,CD8+ T activated
+797,group6.2+SEACell-67,CD8+ T activated
+798,group6.2+SEACell-68,CD8+ T activated
+799,group6.2+SEACell-69,CD8+ T activated
+800,group6.2+SEACell-7,CD8+ T activated
+801,group6.2+SEACell-8,CD8+ T activated
+802,group6.2+SEACell-9,CD8+ T activated
+803,group7+SEACell-0,ILC
+804,group7+SEACell-1,ILC
+805,group7+SEACell-10,ILC
+806,group7+SEACell-2,ILC
+807,group7+SEACell-3,ILC
+808,group7+SEACell-4,ILC
+809,group7+SEACell-5,ILC
+810,group7+SEACell-6,ILC
+811,group7+SEACell-7,ILC
+812,group7+SEACell-8,ILC
+813,group7+SEACell-9,ILC
+814,group8.0+SEACell-0,NK
+815,group8.0+SEACell-1,NK
+816,group8.0+SEACell-10,NK
+817,group8.0+SEACell-11,NK
+818,group8.0+SEACell-12,NK
+819,group8.0+SEACell-13,NK
+820,group8.0+SEACell-14,NK
+821,group8.0+SEACell-15,NK
+822,group8.0+SEACell-16,NK
+823,group8.0+SEACell-17,NK
+824,group8.0+SEACell-18,NK
+825,group8.0+SEACell-19,NK
+826,group8.0+SEACell-2,NK
+827,group8.0+SEACell-20,NK
+828,group8.0+SEACell-21,NK
+829,group8.0+SEACell-22,NK
+830,group8.0+SEACell-23,NK
+831,group8.0+SEACell-24,NK
+832,group8.0+SEACell-25,NK
+833,group8.0+SEACell-26,NK
+834,group8.0+SEACell-27,NK
+835,group8.0+SEACell-28,NK
+836,group8.0+SEACell-29,NK
+837,group8.0+SEACell-3,NK
+838,group8.0+SEACell-30,NK
+839,group8.0+SEACell-31,NK
+840,group8.0+SEACell-32,NK
+841,group8.0+SEACell-33,NK
+842,group8.0+SEACell-34,NK
+843,group8.0+SEACell-35,NK
+844,group8.0+SEACell-36,NK
+845,group8.0+SEACell-37,NK
+846,group8.0+SEACell-38,NK
+847,group8.0+SEACell-39,NK
+848,group8.0+SEACell-4,NK
+849,group8.0+SEACell-40,NK
+850,group8.0+SEACell-41,NK
+851,group8.0+SEACell-42,NK
+852,group8.0+SEACell-43,NK
+853,group8.0+SEACell-44,NK
+854,group8.0+SEACell-45,NK
+855,group8.0+SEACell-46,NK
+856,group8.0+SEACell-47,NK
+857,group8.0+SEACell-48,NK
+858,group8.0+SEACell-49,NK
+859,group8.0+SEACell-5,NK
+860,group8.0+SEACell-50,NK
+861,group8.0+SEACell-51,NK
+862,group8.0+SEACell-6,NK
+863,group8.0+SEACell-7,NK
+864,group8.0+SEACell-8,NK
+865,group8.0+SEACell-9,NK
+866,group8.1+SEACell-0,NK
+867,group8.1+SEACell-1,NK
+868,group8.1+SEACell-10,NK
+869,group8.1+SEACell-11,NK
+870,group8.1+SEACell-12,NK
+871,group8.1+SEACell-13,NK
+872,group8.1+SEACell-14,NK
+873,group8.1+SEACell-15,NK
+874,group8.1+SEACell-16,NK
+875,group8.1+SEACell-17,NK
+876,group8.1+SEACell-18,NK
+877,group8.1+SEACell-19,NK
+878,group8.1+SEACell-2,NK
+879,group8.1+SEACell-20,NK
+880,group8.1+SEACell-21,NK
+881,group8.1+SEACell-22,NK
+882,group8.1+SEACell-23,NK
+883,group8.1+SEACell-24,NK
+884,group8.1+SEACell-25,NK
+885,group8.1+SEACell-26,NK
+886,group8.1+SEACell-27,NK
+887,group8.1+SEACell-28,NK
+888,group8.1+SEACell-29,NK
+889,group8.1+SEACell-3,NK
+890,group8.1+SEACell-30,NK
+891,group8.1+SEACell-31,NK
+892,group8.1+SEACell-32,NK
+893,group8.1+SEACell-33,NK
+894,group8.1+SEACell-34,NK
+895,group8.1+SEACell-35,NK
+896,group8.1+SEACell-36,NK
+897,group8.1+SEACell-37,NK
+898,group8.1+SEACell-38,NK
+899,group8.1+SEACell-4,NK
+900,group8.1+SEACell-5,NK
+901,group8.1+SEACell-6,NK
+902,group8.1+SEACell-7,NK
+903,group8.1+SEACell-8,NK
+904,group8.1+SEACell-9,NK
+905,group9+SEACell-0,Early Lymphoid
+906,group9+SEACell-1.0,Early Lymphoid
+907,group9+SEACell-1.1,Early Lymphoid
+908,group9+SEACell-10.0,Early Lymphoid
+909,group9+SEACell-10.1,Early Lymphoid
+910,group9+SEACell-11,Early Lymphoid
+911,group9+SEACell-12.0,Early Lymphoid
+912,group9+SEACell-12.1,Early Lymphoid
+913,group9+SEACell-13,Early Lymphoid
+914,group9+SEACell-14,Early Lymphoid
+915,group9+SEACell-15,Early Lymphoid
+916,group9+SEACell-16,Early Lymphoid
+917,group9+SEACell-17,Early Lymphoid
+918,group9+SEACell-18,Early Lymphoid
+919,group9+SEACell-19,Early Lymphoid
+920,group9+SEACell-2,Early Lymphoid
+921,group9+SEACell-20,Early Lymphoid
+922,group9+SEACell-21,Early Lymphoid
+923,group9+SEACell-22,Early Lymphoid
+924,group9+SEACell-3,Early Lymphoid
+925,group9+SEACell-4,Early Lymphoid
+926,group9+SEACell-5,Early Lymphoid
+927,group9+SEACell-6,Early Lymphoid
+928,group9+SEACell-7,Early Lymphoid
+929,group9+SEACell-8,Early Lymphoid
+930,group9+SEACell-9,Early Lymphoid

@@ -1,0 +1,18 @@
+{
+  "card_sha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663",
+  "decoder": "vcc",
+  "reference": "Pinned model card lines 144,154\u2013173,187\u2013194,208\u2013220,244\u2013275. Omit malformed docstring. Compare prompts and every raw generation decoded through original definitions.",
+  "results": {
+    "1024": {
+      "checked": 12,
+      "max_abs_difference": 0.0,
+      "prompt_matches": 12
+    },
+    "256": {
+      "checked": 100,
+      "max_abs_difference": 0.0,
+      "prompt_matches": 100
+    }
+  },
+  "utc": "2026-12-13T01:28:18+00:00"
+}

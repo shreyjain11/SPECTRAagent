@@ -1,0 +1,29 @@
+{
+  "expression": [
+    {
+      "lower": 0.032466690802110884,
+      "panel": "A",
+      "positive_target_contrasts": 20,
+      "primary": 0.03651879572721095,
+      "smallest_leave_one_target_out": 0.03475191524901942,
+      "source_and_target_FE": 0.04056238264932865,
+      "targets": 20,
+      "upper": 0.04057090065231102
+    },
+    {
+      "lower": 0.033657366694497814,
+      "panel": "B",
+      "positive_target_contrasts": 20,
+      "primary": 0.03890607272627822,
+      "smallest_leave_one_target_out": 0.0379360205859609,
+      "source_and_target_FE": 0.036639180024865735,
+      "targets": 20,
+      "upper": 0.04415477875805862
+    }
+  ],
+  "variants": {
+    "benchmark_units": 1167,
+    "replay": "all overall estimates, intervals, per-band denominators and accuracies agree",
+    "scored_units": 3857
+  }
+}

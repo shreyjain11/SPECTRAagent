@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "results/B_curve.csv": "d8e886727ee5ddd243d31e4a5b52eb2fe295729773f1f376fe66e9390c726f0d",
+    "results/B_deletions.csv": "29f433e922436c39757667e4b54942f79545b622c22fc810399c2f36ccc0999e",
+    "results/B_distance.csv": "02b97c0712e9f6ceceaf65acc04ae3abe742915a7b559a13dbe32b1ff6e88afe",
+    "results/B_matched.csv": "41cf7804b248f636b3a0015500e99c3a07a32daa5fb494d867251bfe614f48e4",
+    "results/B_metrics.json": "e484155fb50e1f9f78b5d6e5fb838e753663b8694c44680ba537ae86c449bdd7",
+    "results/B_scores.csv.gz": "a10f6f1e0cc40fcd8184829044a27bf0526fee34394c7393cc34383b067b1aab"
+  },
+  "utc": "2026-12-13T00:31:01.752972+00:00"
+}

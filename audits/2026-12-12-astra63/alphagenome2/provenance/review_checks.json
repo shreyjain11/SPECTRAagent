@@ -1,0 +1,56 @@
+{
+  "A": {
+    "assayed_rows": 1821,
+    "atlas_full_cell_key_matches": 0,
+    "cells_below_20_detected_shared_genes": 0,
+    "cells_checked": 72023,
+    "core_conflicts": 0,
+    "distinct_cell_profiles": 72023,
+    "lookup_terms": 1133171,
+    "matched_targets": 221,
+    "max_absolute_difference": {
+      "agnostic": 5.00155472593633e-13,
+      "length": 4.341804693552831e-13,
+      "r": 5.002942504717112e-13,
+      "raw": 5.000444502911705e-13,
+      "sim": 4.961586697049825e-13
+    },
+    "model_condition_terms": 27321,
+    "primary_genes": 1301,
+    "scored_pairs": 4420,
+    "unresolved_used_keys": 0
+  },
+  "B": {
+    "assayed_rows": 1976,
+    "atlas_full_cell_key_matches": 0,
+    "cells_below_20_detected_shared_genes": 1,
+    "cells_checked": 29720,
+    "core_conflicts": 0,
+    "distinct_cell_profiles": 29719,
+    "lookup_terms": 1137526,
+    "matched_targets": 68,
+    "max_absolute_difference": {
+      "agnostic": 4.938272013532696e-13,
+      "length": 4.5208281562736374e-13,
+      "r": 4.995448499300892e-13,
+      "raw": 4.998224056862455e-13,
+      "sim": 4.961586697049825e-13
+    },
+    "model_condition_terms": 27426,
+    "primary_genes": 1306,
+    "scored_pairs": 1360,
+    "unresolved_used_keys": 0
+  },
+  "atlas_members": 65039,
+  "atlas_membership_terms": 9873656,
+  "held_core_overlaps": 0,
+  "overlap": {
+    "common_genes": 1821,
+    "exact_shared_profiles_ge20": 0,
+    "maximum_r": 0.9348522294039098,
+    "n_above_0999": 0,
+    "target_pairs": 15028
+  },
+  "scope": "External counts. Identity of provider training counts is not assumed.",
+  "training_coordinate_genes": 11336
+}

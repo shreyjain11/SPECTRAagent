@@ -1,0 +1,28 @@
+{
+  "rows": 5094,
+  "exact": [
+    "cache_row",
+    "gene_id",
+    "linkage",
+    "template_index",
+    "panel",
+    "chrom",
+    "start",
+    "end",
+    "tss",
+    "gtex_blood_tpm",
+    "central_fold",
+    "training_window_overlap",
+    "exclusion",
+    "eligible",
+    "block"
+  ],
+  "diagnostic": "link_abs_log2_error",
+  "original_panel_sha256": "91788c3574173882d7c5e2c159dc3d9dbd376be49c978c3388a1da1dc7f0d66d",
+  "recomputed_panel_sha256": "359299af42a266857210fa15d9706db0435bfff4ffb4fa2adf62ed9e886a13e4",
+  "max_abs_difference": 1.7763568394002505e-15,
+  "unchanged_pairs": true,
+  "unchanged_criteria": true,
+  "original_A": 0.03651879572721095,
+  "recalculated_A": 0.03651879572721095
+}

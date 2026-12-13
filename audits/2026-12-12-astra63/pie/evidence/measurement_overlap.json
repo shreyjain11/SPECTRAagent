@@ -1,0 +1,50 @@
+{
+  "hepg2": {
+    "centered": {
+      "max_cosine": 0.769025776549939,
+      "near": 0
+    },
+    "exact": 0,
+    "pairs": 1166543,
+    "raw": {
+      "max_cosine": 0.7764364662361504,
+      "near": 0
+    }
+  },
+  "jurkat": {
+    "centered": {
+      "max_cosine": 0.8000741328046488,
+      "near": 0
+    },
+    "exact": 0,
+    "pairs": 1339709,
+    "raw": {
+      "max_cosine": 0.7989688686194764,
+      "near": 0
+    }
+  },
+  "k562": {
+    "centered": {
+      "max_cosine": 0.8971212158089773,
+      "near": 0
+    },
+    "exact": 0,
+    "pairs": 1223334,
+    "raw": {
+      "max_cosine": 0.9187836135966561,
+      "near": 0
+    }
+  },
+  "rpe1": {
+    "centered": {
+      "max_cosine": 0.7536795896336292,
+      "near": 0
+    },
+    "exact": 0,
+    "pairs": 1352743,
+    "raw": {
+      "max_cosine": 0.8024941323555201,
+      "near": 0
+    }
+  }
+}

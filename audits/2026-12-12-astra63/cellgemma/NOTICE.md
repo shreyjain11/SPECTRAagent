@@ -1,0 +1,3 @@
+# Source notices
+
+Portions of `src/generate.py` are adapted from Google DeepMind's CellGemma model-card examples, published with [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b/blob/6212145e0131d3744171739ea5232afc6aaa7c76/README.md) under the Apache License, Version 2.0. See [LICENSE-APACHE.txt](LICENSE-APACHE.txt). Changes include local loading, a locked retrospective panel, pooled inputs, batch scheduling, fixed generation caps, hash receipts and independent replay. The Google model, original data and external papers retain their respective terms. Data attribution and transformations are listed in README.md. This independent analysis does not imply endorsement by the source authors.

@@ -1,0 +1,78 @@
+{
+  "binding": {
+    "api_client_tag": "v2.0.0",
+    "borzoi_commit": "5c9358222b5026abb733ed5fb84f3f6c77239b37",
+    "client_commit": "f7b58d65f1dca93f9050086908b505a3304945fb",
+    "evidence": "Source assertions in src/linkage.py. Gayoso et al. Data splits, training stages, Supplementary Table 1. FOLD_1 is identified by API contract. No server build digest, per-request logs, final track files or exact sampled training examples.",
+    "model": "DeepMind V2 ModelVersion.FOLD_1, joint valid fold3 and test fold4, reference SC_GENE_EXPRESSION",
+    "path": "fold4/cache/scores_rna.pkl \u2192 r4 \u2192 ref-FOLD_1 \u2192 lp; ordered by Scooby, track preference by strand, observed then matched protocol, remaining tracks averaged",
+    "repository_commit": "12b4ebb09584fb68f21821a8078b590fba14ce5b"
+  },
+  "commands": "python src/linkage.py then python src/panel.py A and B",
+  "counts": {
+    "test": {
+      "fold0": 0,
+      "fold1": 0,
+      "fold2": 0,
+      "fold3": 0,
+      "fold4": 6910,
+      "fold5": 0,
+      "fold6": 0,
+      "fold7": 0
+    },
+    "train": {
+      "fold0": 7090,
+      "fold1": 6713,
+      "fold2": 6526,
+      "fold3": 0,
+      "fold4": 0,
+      "fold5": 6994,
+      "fold6": 7363,
+      "fold7": 7013
+    },
+    "valid": {
+      "fold0": 0,
+      "fold1": 0,
+      "fold2": 0,
+      "fold3": 6888,
+      "fold4": 0,
+      "fold5": 0,
+      "fold6": 0,
+      "fold7": 0
+    }
+  },
+  "genes": {
+    "ambiguous_name": 0,
+    "cache": 2712,
+    "cache_only_roles": "r4.average.lp used for identification only. r3 excluded. No lt/dt labels or cells predictions used.",
+    "candidate_scales": 206,
+    "candidates": 2922,
+    "earliest_latest_conflicts": 0,
+    "exact_float32_replay": 2712,
+    "in_train_window": 170,
+    "inside_test_core": 2390,
+    "main": 1306,
+    "main_blocks": 145,
+    "main_chromosomes": 14,
+    "scales_after24": 1,
+    "scooby": 2918,
+    "strict": 2006,
+    "v46_missing_or_ambiguous": 0
+  },
+  "reference": {
+    "all_features": 25629,
+    "cell_members": 69247,
+    "cells_in_used_metacells": 65039,
+    "entries": 9873656,
+    "excluded": 14293,
+    "holdout_used": 0,
+    "metacells": 931,
+    "missing_mc": 0,
+    "mixed": 59,
+    "pure_mapped": 871,
+    "rule": "Only pure mapped metacells \u00d7 protein-coding genes contained in a train core, neither holdout. External reprocessing, no claim of identity to training responses.",
+    "source_genes": 11336,
+    "unmapped_or_nonunique": 190,
+    "unmapped_pure": 1
+  }
+}

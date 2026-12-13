@@ -1,0 +1,4 @@
+# Byte-verified scientific packages must retain their original line endings on checkout.
+alphagenome2/** -text
+cellgemma/** -text
+pie/** -text

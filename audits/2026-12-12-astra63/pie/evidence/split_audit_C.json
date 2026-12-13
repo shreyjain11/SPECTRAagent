@@ -1,0 +1,67 @@
+{
+  "aliases": "17505cb3c77ab265345ad8982a84e3d0313acc6f7d18ee38329296894015b8e5",
+  "ambiguous_source_rows": 0,
+  "baseline_and_proxy_links": 2258,
+  "candidate_cells": 183715,
+  "checkpoint": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+  "command": "python scripts/preflight.py",
+  "controls": 75328,
+  "counts_by_donor_number": {
+    "0": 8607,
+    "1": 315,
+    "2": 544,
+    "3": 400
+  },
+  "data_stats": "76225c44a60c6ab1d4d887385ba2175cd39aed289101e62b4d46a589798a10c9",
+  "epoch": 113,
+  "evidence_key": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+  "experiment": "replogle_wdataset/k562",
+  "heldout_source_links": 0,
+  "join_sha256": "bebdf79ba02f04dce82680ca4c9f239cc4fafce4d966ac9943d5e57b498e5685",
+  "metadata": "cab1394a9d4c2f3f1c6949555f170b77557e8c152abd014cc2a6bc7b2d177a15",
+  "model_revision": "055c7a2cabdaff5659121c64fa2b609c231fc5be",
+  "outside_scored_A": 237,
+  "overrides": [
+    "verified local paths",
+    "num_workers=0 for inference"
+  ],
+  "perturbations": 931,
+  "query_genes": 6544,
+  "query_hash": "762225f1e537c9ca8e4c0b06c4195068e2661f806af6d4faa29fc3f819501573",
+  "query_rows": 931,
+  "release_conditions": 9866,
+  "roles": {
+    "control_row": "Public unperturbed query context mean, allowed at prediction",
+    "knowledge": "Pinned external lookup sources, no new response access",
+    "row": "Release metadata ordinal and later measured endpoint only",
+    "sources": "Train row ordinals for query proxy, baseline and covariates. See join and loader."
+  },
+  "screen_revision": {
+    "bytes": 8805466154,
+    "doi": "10.5281/zenodo.7041849",
+    "file": "ReplogleWeissman2022_K562_gwps.h5ad",
+    "license": "cc-by-4.0",
+    "md5": "13db594f8f1d2ccb88fec44a13e414dc",
+    "sha256": "d3269d9c863d96555eba768b42ab330cc1b57493cd33b4ac8fe7fbab8278f104",
+    "source": "https://zenodo.org/api/records/7041849",
+    "url": "https://zenodo.org/records/7041849/files/ReplogleWeissman2022_K562_gwps.h5ad"
+  },
+  "shared_with_A": 694,
+  "shared_with_A_eligible": 694,
+  "source_commit": "e6eae9f78a05961edd6e090183e3bccb15950e8c",
+  "source_revision": "cb1aaa4e7655605bdc70a9bd77bbd62016b8c7d7",
+  "source_rows_by_context": {
+    "hepg2": 697,
+    "jurkat": 785,
+    "rpe1": 776
+  },
+  "split": "PIE_splits@396ab9563175ee887750c9eed7ccaea6f5fdbf50/replogle_wdataset/unseen_ctx/k562",
+  "step": 2384,
+  "train_config": "bd8eab2dafaf2eb9a4daac3788ade8de96286506658e8ef5f1df6ef3e133243e",
+  "train_sha256": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb",
+  "training_dataset": "20c9faef76fc96fdc809871340bd93499413dfe7",
+  "training_universe": "Exactly as independently reconstructed in split_audit_A. No K562 or external GWPS training or validation rows.",
+  "under_30_multi": 13,
+  "unmatched_source_links": 0,
+  "verified_actual_evidence_donors": 2603
+}

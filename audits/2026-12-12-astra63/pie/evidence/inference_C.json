@@ -1,0 +1,30 @@
+{
+  "batch": 8,
+  "checkpoint": "b9d5a0b3943666d892a56e7a9368f7850826b3f1fe6879e63a1a590f8add7d84",
+  "code": "e6eae9f78a05961edd6e090183e3bccb15950e8c",
+  "coverage": {
+    "context_text": 931,
+    "depmap_gene_effect": 901,
+    "esm2": 905,
+    "ncbi_text": 905,
+    "perturbation_text": 931,
+    "string_space": 918
+  },
+  "ctrl": "8bb05062b955cd137bbc63125a841e58586f817d97036da28f746f2031fe3c6e",
+  "cuda": "12.8",
+  "join": "bebdf79ba02f04dce82680ca4c9f239cc4fafce4d966ac9943d5e57b498e5685",
+  "mode": "query",
+  "model_seconds": 59.1983739840216,
+  "outputs": 6544,
+  "peak_gpu_GiB": 1.0636892318725586,
+  "precision": "bf16-mixed",
+  "query": "762225f1e537c9ca8e4c0b06c4195068e2661f806af6d4faa29fc3f819501573",
+  "rows": 931,
+  "sha256": "fe773e6632a3239289e3a12fd086e80e0ca1ff530635477ac6f0d1f3efb8792c",
+  "source_indices": "89be5b57ee25d052a3de28384c3c8e744056188fd1d4ac92f737a2941e5fe396",
+  "stats_evidence": "9931c69f8107896760cef64a777b1e072601f17b99675f0f18e6ffbcbcd38ce2",
+  "torch": "2.10.0+cu128",
+  "total_seconds": 62.46222632797435,
+  "train": "6143b4d1bdc30f09a323a5af944fe9049c77c724909fb20fdde0039b7faeddfb",
+  "utc": "2026-12-13T00:50:23.664774+00:00"
+}

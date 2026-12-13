@@ -1,0 +1,41 @@
+{
+  "interpretation": "First local observation of the final digest of each captured design file during this run. These timestamps are not signatures or independent proof of outcome blinding.",
+  "records": [
+    {
+      "observed_utc": "2026-12-13T00:13:34.903288+00:00",
+      "path": "audit/spec/search.md",
+      "sha256": "f897d324ad57e89cc37986c4d9787f8535b8a15f21834ed67f313b1b9c63a9a8",
+      "bytes": 2719
+    },
+    {
+      "observed_utc": "2026-12-13T00:25:23.395949+00:00",
+      "path": "audit/spec/discovery.md",
+      "sha256": "8c5a9eb0a71bdf6ebf6aabb4b37db832959eac25715b7404473755bd67bb1fa7",
+      "bytes": 10029
+    },
+    {
+      "observed_utc": "2026-12-13T00:25:23.396768+00:00",
+      "path": "audit/spec/mapping.csv",
+      "sha256": "f9e3b522c03010bad3f69abc44cc79b1a53165fbeadeee00daec4797def417e8",
+      "bytes": 284
+    },
+    {
+      "observed_utc": "2026-12-13T00:30:11.675240+00:00",
+      "path": "audit/spec/replication.md",
+      "sha256": "7a658d51c4feda2b8d024281fff34b16708f498aa43c339a22637a359a66938c",
+      "bytes": 2461
+    },
+    {
+      "observed_utc": "2026-12-13T00:33:35.822098+00:00",
+      "path": "audit/spec/diagnostics.md",
+      "sha256": "a57057c894547f88189d67e94edd0b79a38535d4f439aaf4cf3175423aba9bb3",
+      "bytes": 1955
+    },
+    {
+      "observed_utc": "2026-12-13T00:35:11.887825+00:00",
+      "path": "audit/spec/variant_replication.md",
+      "sha256": "b0936c89a191b61a41410157af61889ed16b73cdc2fcea69a5ead9a7e6350a8b",
+      "bytes": 1476
+    }
+  ]
+}

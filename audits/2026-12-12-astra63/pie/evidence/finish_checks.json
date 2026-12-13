@@ -1,0 +1,113 @@
+{
+  "A": {
+    "raw": {
+      "compared": 310385,
+      "controls": 10691,
+      "cross_screen_fingerprint_matches": 0,
+      "groups_checked": 884,
+      "release_cells": 310385,
+      "release_groups": 2057,
+      "release_groups_with_multiple_donors": 810,
+      "response_cells": 125939,
+      "reused_index_strings": 0,
+      "shared_genes": 6544,
+      "shared_with_A": 884,
+      "unique_fingerprints": 310385,
+      "unique_index": 310385
+    },
+    "recovered": {
+      "checks": {
+        "agreement": 698,
+        "basal": 698,
+        "mean": 884,
+        "pie": 884
+      },
+      "day6_raw_vs_official_cosine_min_median_max": [
+        0.8119288028996253,
+        0.987591987702972,
+        0.9999999991421709
+      ],
+      "max_absolute_error": {
+        "agreement": 5.015987625256457e-13,
+        "basal": 4.998224056862455e-13,
+        "mean": 4.973799150320701e-13,
+        "pie": 5.012101844670269e-13
+      },
+      "reconstructed_rows": 884,
+      "training_links": 1885,
+      "verified_baseline_vectors": 884
+    }
+  },
+  "C": {
+    "raw": {
+      "compared": 259043,
+      "controls": 75328,
+      "controls_max_abs_diff": 1.8887413144597076e-07,
+      "cross_screen_fingerprint_matches": 0,
+      "cross_screen_index_overlap_all": 654,
+      "groups_checked": 931,
+      "max_abs_difference_double": 2.3762951517625197e-07,
+      "missing_in_A": 237,
+      "release_cells": 1989578,
+      "release_groups": 9866,
+      "release_groups_with_multiple_donors": 944,
+      "response_cells": 183715,
+      "reused_index_strings": 87,
+      "shared_genes": 6544,
+      "shared_with_A": 694,
+      "unique_fingerprints": 259043,
+      "unique_index": 1989578
+    },
+    "recovered": {
+      "checks": {
+        "agreement": 931,
+        "basal": 926,
+        "mean": 931,
+        "pie": 931
+      },
+      "max_absolute_error": {
+        "agreement": 4.984207491176562e-13,
+        "basal": 4.994893387788579e-13,
+        "mean": 4.997668945350142e-13,
+        "pie": 4.981570711493077e-13
+      },
+      "reconstructed_rows": 931,
+      "training_links": 2258,
+      "verified_baseline_vectors": 931
+    }
+  },
+  "aggregate_overlap": {
+    "hepg2": {
+      "comparisons_each": 1166543,
+      "maximum_cosine": {
+        "centered": 0.7690257765499376,
+        "raw": 0.7764364662361504
+      }
+    },
+    "jurkat": {
+      "comparisons_each": 1339709,
+      "maximum_cosine": {
+        "centered": 0.8000741328046486,
+        "raw": 0.798968868619475
+      }
+    },
+    "k562": {
+      "comparisons_each": 1223334,
+      "maximum_cosine": {
+        "centered": 0.8971212158089776,
+        "raw": 0.9187836135966578
+      }
+    },
+    "rpe1": {
+      "comparisons_each": 1352743,
+      "maximum_cosine": {
+        "centered": 0.7536795896336296,
+        "raw": 0.8024941323555195
+      }
+    }
+  },
+  "command": "python scripts/finish_checks.py",
+  "fingerprint": "SHA-256 on common unnormalized uint16 expression vectors",
+  "finished_UTC": "2026-12-13T01:00:18.031111+00:00",
+  "started_UTC": "2026-12-13T00:56:57.047541+00:00"
+}

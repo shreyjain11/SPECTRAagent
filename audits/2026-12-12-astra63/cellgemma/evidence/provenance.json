@@ -1,0 +1,81 @@
+{
+  "access": "Read-only local weights and configs first verified against upstream revision Git blobs or LFS SHA256. Uncached companion files fetched by /resolve/{revision}. Public metadata and measured count files, no credentials.",
+  "inventory_items": 51,
+  "links": {
+    "arc_blog": {
+      "bytes": 116233,
+      "sha256": "9270324bfe8911879bfe49f5a46f64d2e1ac0227d81803d87a1ec47178b909a0",
+      "url": "https://arcinstitute.org/news/behind-the-data-virtual-cell-challenge"
+    },
+    "arc_pinned": {
+      "bytes": 1929,
+      "sha256": "e61c3e5dbe4c18a10f9545f7441c43e3a6ae6061fad9f6aaa21cb375e43c4e58",
+      "url": "https://raw.githubusercontent.com/ArcInstitute/arc-virtual-cell-atlas/a52cb854f48eb561298167002894826ab1eac53e/virtual-cell-challenge/README.md"
+    },
+    "commits": {
+      "bytes": 608,
+      "sha256": "92bb0f6783caf823f0f93ea49e5bfac88c415f95951b05f19ed07bbfed48cc6c",
+      "url": "https://huggingface.co/api/models/google/cellgemma-e4b/commits/main"
+    },
+    "dm": {
+      "bytes": 143611,
+      "sha256": "a7afbab775be0c71a27efb18fb73278eeed2417aa5c2ccd3fab12bed0539d280",
+      "url": "https://deepmind.google/models/gemma/cellgemma/"
+    },
+    "fig": {
+      "bytes": 11400,
+      "sha256": "8fca06c135b0a5ec3f37f15b6e27f841ab865578f33aa96e14c124d21ecb1eda",
+      "url": "https://api.figshare.com/v2/articles/20029387"
+    },
+    "gd": {
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "url": "https://huggingface.co/api/datasets?author=google&search=cellgemma"
+    },
+    "inference": {
+      "bytes": 196678,
+      "sha256": "a0e48e69833a8c418d872d23912259f3f48cd73b0dcff8c50520990729646dd8",
+      "url": "https://gemma.ai/models/cellgemma/inference/"
+    },
+    "tutorial": {
+      "bytes": 21953,
+      "sha256": "a1cae04c206fdb735621d0afe1d14039dbb33823659c435a97ee4e4c17737fba",
+      "url": "https://raw.githubusercontent.com/google-gemma/docs/13cc94d8f2be8935226d4e050dcba35b06b41374/docs/notebooks/cellgemma-inference.ipynb"
+    },
+    "zen": {
+      "bytes": 19968,
+      "sha256": "827a8d43f6665328a78e4d5ebee9a916986fda1fccb587143d6f4bddede4bf5e",
+      "url": "https://zenodo.org/api/records/13350497"
+    }
+  },
+  "named_organization_datasets": 0,
+  "paths": "File receipts in evidence/. Cache alias work/ for raw corpus and raw outputs, MODEL_DIR for supplied assets. No local infrastructure in receipts. All checks in src/.",
+  "possible_splits": [],
+  "release_commit": {
+    "date": "2026-12-01T13:21:17.000Z",
+    "id": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "title": "Preparing for release :)"
+  },
+  "revision_api": "https://huggingface.co/api/models/google/cellgemma-e4b/revision/6212145e0131d3744171739ea5232afc6aaa7c76?blobs=true",
+  "source_code": "Pinned README and tokenizer/model package. Google inference notebook checked. Local adaptations in src/generate.py. Release record covers exact hashes.",
+  "studies": {
+    "Arc": {
+      "documentation": "https://raw.githubusercontent.com/ArcInstitute/arc-virtual-cell-atlas/a52cb854f48eb561298167002894826ab1eac53e/virtual-cell-challenge/README.md",
+      "license": "CC0 1.0",
+      "release": "2025 H1 VCC",
+      "units": "One published target name, pooled cells. Exact train and test count check. Controls shared across files and partitioned once.",
+      "url": "https://arcinstitute.org/tools/virtualcellatlas"
+    },
+    "Replogle": {
+      "doi": "10.25452/figshare.plus.20029387.v1",
+      "filename": "ReplogleWeissman2022_K562_gwps.h5ad",
+      "harmonization": "10.5281/zenodo.13350497",
+      "license": "cc-by-4.0",
+      "md5": "md5:13db594f8f1d2ccb88fec44a13e414dc",
+      "paper": "https://doi.org/10.1016/j.cell.2022.05.013",
+      "size": 8805466154,
+      "source": "The scPerturb public single-cell K562 GWPS file, not the essential-gene screen. Original public Figshare checked as catalog and schema only."
+    }
+  },
+  "training": "Authors report one joint model, synchronized holdouts (M.2.3), training-only decoders (M.1.3), global reference (M.6). VCC fixed split per A. No complete run-level loader or prior-contributor manifest in release. Effective row membership unknown."
+}

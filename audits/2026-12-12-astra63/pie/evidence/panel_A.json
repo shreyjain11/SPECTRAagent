@@ -1,0 +1,686 @@
+{
+  "agreement": {
+    "10": {
+      "cuts": [
+        0.023700000000000002,
+        0.08,
+        0.1361,
+        0.22140000000000004,
+        0.2935,
+        0.351,
+        0.43279999999999996,
+        0.5140000000000001,
+        0.6003000000000001
+      ],
+      "levels": [
+        {
+          "distinct": 57,
+          "donors": {
+            "hepg2+jurkat": 2,
+            "hepg2+jurkat+rpe1": 37,
+            "hepg2+rpe1": 23,
+            "jurkat+rpe1": 8
+          },
+          "level": 10,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.808,
+          "mean": 0.6693285714285715,
+          "median": 0.664,
+          "min": 0.601,
+          "rows": 70,
+          "sd": 0.04545127074595782,
+          "units": 70
+        },
+        {
+          "distinct": 51,
+          "donors": {
+            "hepg2+jurkat": 9,
+            "hepg2+jurkat+rpe1": 31,
+            "hepg2+rpe1": 26,
+            "jurkat+rpe1": 4
+          },
+          "level": 9,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.6,
+          "mean": 0.5492285714285716,
+          "median": 0.5425,
+          "min": 0.516,
+          "rows": 70,
+          "sd": 0.024095324838835978,
+          "units": 70
+        },
+        {
+          "distinct": 53,
+          "donors": {
+            "hepg2+jurkat": 15,
+            "hepg2+jurkat+rpe1": 40,
+            "hepg2+rpe1": 6,
+            "jurkat+rpe1": 9
+          },
+          "level": 8,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.511,
+          "mean": 0.4702857142857143,
+          "median": 0.469,
+          "min": 0.433,
+          "rows": 70,
+          "sd": 0.022288713499939865,
+          "units": 70
+        },
+        {
+          "distinct": 46,
+          "donors": {
+            "hepg2+jurkat": 13,
+            "hepg2+jurkat+rpe1": 29,
+            "hepg2+rpe1": 10,
+            "jurkat+rpe1": 16
+          },
+          "level": 7,
+          "lines": {
+            "line_k562": 68
+          },
+          "max": 0.431,
+          "mean": 0.39327941176470593,
+          "median": 0.392,
+          "min": 0.352,
+          "rows": 68,
+          "sd": 0.0258669648065932,
+          "units": 68
+        },
+        {
+          "distinct": 43,
+          "donors": {
+            "hepg2+jurkat": 19,
+            "hepg2+jurkat+rpe1": 29,
+            "hepg2+rpe1": 7,
+            "jurkat+rpe1": 16
+          },
+          "level": 6,
+          "lines": {
+            "line_k562": 71
+          },
+          "max": 0.351,
+          "mean": 0.3224788732394366,
+          "median": 0.326,
+          "min": 0.294,
+          "rows": 71,
+          "sd": 0.016924925958841708,
+          "units": 71
+        },
+        {
+          "distinct": 44,
+          "donors": {
+            "hepg2+jurkat": 15,
+            "hepg2+jurkat+rpe1": 28,
+            "hepg2+rpe1": 7,
+            "jurkat+rpe1": 20
+          },
+          "level": 5,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.293,
+          "mean": 0.25805714285714293,
+          "median": 0.258,
+          "min": 0.222,
+          "rows": 70,
+          "sd": 0.019135584663502674,
+          "units": 70
+        },
+        {
+          "distinct": 50,
+          "donors": {
+            "hepg2+jurkat": 11,
+            "hepg2+jurkat+rpe1": 32,
+            "hepg2+rpe1": 8,
+            "jurkat+rpe1": 18
+          },
+          "level": 4,
+          "lines": {
+            "line_k562": 69
+          },
+          "max": 0.219,
+          "mean": 0.17950724637681162,
+          "median": 0.178,
+          "min": 0.137,
+          "rows": 69,
+          "sd": 0.0242854490375021,
+          "units": 69
+        },
+        {
+          "distinct": 38,
+          "donors": {
+            "hepg2+jurkat": 13,
+            "hepg2+jurkat+rpe1": 28,
+            "hepg2+rpe1": 7,
+            "jurkat+rpe1": 20
+          },
+          "level": 3,
+          "lines": {
+            "line_k562": 68
+          },
+          "max": 0.136,
+          "mean": 0.1110735294117647,
+          "median": 0.113,
+          "min": 0.081,
+          "rows": 68,
+          "sd": 0.01641469688798716,
+          "units": 68
+        },
+        {
+          "distinct": 42,
+          "donors": {
+            "hepg2+jurkat": 19,
+            "hepg2+jurkat+rpe1": 26,
+            "hepg2+rpe1": 4,
+            "jurkat+rpe1": 23
+          },
+          "level": 2,
+          "lines": {
+            "line_k562": 72
+          },
+          "max": 0.08,
+          "mean": 0.05550000000000001,
+          "median": 0.057,
+          "min": 0.024,
+          "rows": 72,
+          "sd": 0.017328637861668328,
+          "units": 72
+        },
+        {
+          "distinct": 49,
+          "donors": {
+            "hepg2+jurkat": 9,
+            "hepg2+jurkat+rpe1": 23,
+            "hepg2+rpe1": 9,
+            "jurkat+rpe1": 29
+          },
+          "level": 1,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.023,
+          "mean": -0.01592857142857143,
+          "median": -0.008,
+          "min": -0.175,
+          "rows": 70,
+          "sd": 0.03294981754411511,
+          "units": 70
+        }
+      ]
+    },
+    "5": {
+      "cuts": [
+        0.08,
+        0.22140000000000004,
+        0.351,
+        0.5140000000000001
+      ],
+      "levels": [
+        {
+          "distinct": 108,
+          "donors": {
+            "hepg2+jurkat": 11,
+            "hepg2+jurkat+rpe1": 68,
+            "hepg2+rpe1": 49,
+            "jurkat+rpe1": 12
+          },
+          "level": 5,
+          "lines": {
+            "line_k562": 140
+          },
+          "max": 0.808,
+          "mean": 0.6092785714285714,
+          "median": 0.6005,
+          "min": 0.516,
+          "rows": 140,
+          "sd": 0.07032515108865633,
+          "units": 140
+        },
+        {
+          "distinct": 99,
+          "donors": {
+            "hepg2+jurkat": 28,
+            "hepg2+jurkat+rpe1": 69,
+            "hepg2+rpe1": 16,
+            "jurkat+rpe1": 25
+          },
+          "level": 4,
+          "lines": {
+            "line_k562": 138
+          },
+          "max": 0.511,
+          "mean": 0.4323405797101449,
+          "median": 0.4335,
+          "min": 0.352,
+          "rows": 138,
+          "sd": 0.04550198461650926,
+          "units": 138
+        },
+        {
+          "distinct": 87,
+          "donors": {
+            "hepg2+jurkat": 34,
+            "hepg2+jurkat+rpe1": 57,
+            "hepg2+rpe1": 14,
+            "jurkat+rpe1": 36
+          },
+          "level": 3,
+          "lines": {
+            "line_k562": 141
+          },
+          "max": 0.351,
+          "mean": 0.2904964539007092,
+          "median": 0.294,
+          "min": 0.222,
+          "rows": 141,
+          "sd": 0.036994521624052694,
+          "units": 141
+        },
+        {
+          "distinct": 88,
+          "donors": {
+            "hepg2+jurkat": 24,
+            "hepg2+jurkat+rpe1": 60,
+            "hepg2+rpe1": 15,
+            "jurkat+rpe1": 38
+          },
+          "level": 2,
+          "lines": {
+            "line_k562": 137
+          },
+          "max": 0.219,
+          "mean": 0.14554014598540146,
+          "median": 0.137,
+          "min": 0.081,
+          "rows": 137,
+          "sd": 0.040087040336244675,
+          "units": 137
+        },
+        {
+          "distinct": 91,
+          "donors": {
+            "hepg2+jurkat": 28,
+            "hepg2+jurkat+rpe1": 49,
+            "hepg2+rpe1": 13,
+            "jurkat+rpe1": 52
+          },
+          "level": 1,
+          "lines": {
+            "line_k562": 142
+          },
+          "max": 0.08,
+          "mean": 0.0202887323943662,
+          "median": 0.0245,
+          "min": -0.175,
+          "rows": 142,
+          "sd": 0.04434864786186955,
+          "units": 142
+        }
+      ]
+    },
+    "adequate": true,
+    "distinct": 473,
+    "max": 0.808,
+    "max_multiplicity": 5,
+    "min": -0.175,
+    "plan_halfwidth": 0.07436996866823882,
+    "tied_excess": 225,
+    "units": 698
+  },
+  "basal": {
+    "10": {
+      "cuts": [
+        0.5733999999999999,
+        0.6424,
+        0.696,
+        0.729,
+        0.7665,
+        0.801,
+        0.834,
+        0.8736,
+        0.9173000000000001
+      ],
+      "levels": [
+        {
+          "distinct": 36,
+          "donors": {
+            "hepg2+jurkat": 15,
+            "hepg2+jurkat+rpe1": 28,
+            "hepg2+rpe1": 11,
+            "jurkat+rpe1": 16
+          },
+          "level": 10,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.989,
+          "mean": 0.9438000000000001,
+          "median": 0.9415,
+          "min": 0.918,
+          "rows": 70,
+          "sd": 0.020362369384639905,
+          "units": 70
+        },
+        {
+          "distinct": 35,
+          "donors": {
+            "hepg2+jurkat": 11,
+            "hepg2+jurkat+rpe1": 22,
+            "hepg2+rpe1": 14,
+            "jurkat+rpe1": 23
+          },
+          "level": 9,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.917,
+          "mean": 0.8954428571428571,
+          "median": 0.896,
+          "min": 0.874,
+          "rows": 70,
+          "sd": 0.012614272701047723,
+          "units": 70
+        },
+        {
+          "distinct": 31,
+          "donors": {
+            "hepg2+jurkat": 15,
+            "hepg2+jurkat+rpe1": 27,
+            "hepg2+rpe1": 6,
+            "jurkat+rpe1": 20
+          },
+          "level": 8,
+          "lines": {
+            "line_k562": 68
+          },
+          "max": 0.873,
+          "mean": 0.8550735294117646,
+          "median": 0.856,
+          "min": 0.835,
+          "rows": 68,
+          "sd": 0.010715195203674715,
+          "units": 68
+        },
+        {
+          "distinct": 28,
+          "donors": {
+            "hepg2+jurkat": 15,
+            "hepg2+jurkat+rpe1": 31,
+            "hepg2+rpe1": 10,
+            "jurkat+rpe1": 12
+          },
+          "level": 7,
+          "lines": {
+            "line_k562": 68
+          },
+          "max": 0.834,
+          "mean": 0.8182058823529412,
+          "median": 0.817,
+          "min": 0.802,
+          "rows": 68,
+          "sd": 0.00922287685154626,
+          "units": 68
+        },
+        {
+          "distinct": 29,
+          "donors": {
+            "hepg2+jurkat": 10,
+            "hepg2+jurkat+rpe1": 35,
+            "hepg2+rpe1": 13,
+            "jurkat+rpe1": 15
+          },
+          "level": 6,
+          "lines": {
+            "line_k562": 73
+          },
+          "max": 0.801,
+          "mean": 0.7837671232876712,
+          "median": 0.784,
+          "min": 0.767,
+          "rows": 73,
+          "sd": 0.01034746419277208,
+          "units": 73
+        },
+        {
+          "distinct": 30,
+          "donors": {
+            "hepg2+jurkat": 8,
+            "hepg2+jurkat+rpe1": 36,
+            "hepg2+rpe1": 8,
+            "jurkat+rpe1": 17
+          },
+          "level": 5,
+          "lines": {
+            "line_k562": 69
+          },
+          "max": 0.766,
+          "mean": 0.7488260869565216,
+          "median": 0.748,
+          "min": 0.732,
+          "rows": 69,
+          "sd": 0.009565496392117958,
+          "units": 69
+        },
+        {
+          "distinct": 30,
+          "donors": {
+            "hepg2+jurkat": 12,
+            "hepg2+jurkat+rpe1": 31,
+            "hepg2+rpe1": 9,
+            "jurkat+rpe1": 15
+          },
+          "level": 4,
+          "lines": {
+            "line_k562": 67
+          },
+          "max": 0.729,
+          "mean": 0.7136119402985075,
+          "median": 0.714,
+          "min": 0.697,
+          "rows": 67,
+          "sd": 0.009877975537712908,
+          "units": 67
+        },
+        {
+          "distinct": 40,
+          "donors": {
+            "hepg2+jurkat": 15,
+            "hepg2+jurkat+rpe1": 35,
+            "hepg2+rpe1": 9,
+            "jurkat+rpe1": 14
+          },
+          "level": 3,
+          "lines": {
+            "line_k562": 73
+          },
+          "max": 0.696,
+          "mean": 0.6689315068493151,
+          "median": 0.667,
+          "min": 0.643,
+          "rows": 73,
+          "sd": 0.014856095613065211,
+          "units": 73
+        },
+        {
+          "distinct": 48,
+          "donors": {
+            "hepg2+jurkat": 13,
+            "hepg2+jurkat+rpe1": 34,
+            "hepg2+rpe1": 10,
+            "jurkat+rpe1": 13
+          },
+          "level": 2,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.642,
+          "mean": 0.6088714285714286,
+          "median": 0.608,
+          "min": 0.574,
+          "rows": 70,
+          "sd": 0.019586982832491887,
+          "units": 70
+        },
+        {
+          "distinct": 58,
+          "donors": {
+            "hepg2+jurkat": 11,
+            "hepg2+jurkat+rpe1": 24,
+            "hepg2+rpe1": 17,
+            "jurkat+rpe1": 18
+          },
+          "level": 1,
+          "lines": {
+            "line_k562": 70
+          },
+          "max": 0.572,
+          "mean": 0.4851142857142858,
+          "median": 0.515,
+          "min": 0.156,
+          "rows": 70,
+          "sd": 0.08767389227793848,
+          "units": 70
+        }
+      ]
+    },
+    "5": {
+      "cuts": [
+        0.6424,
+        0.729,
+        0.801,
+        0.8736
+      ],
+      "levels": [
+        {
+          "distinct": 71,
+          "donors": {
+            "hepg2+jurkat": 26,
+            "hepg2+jurkat+rpe1": 50,
+            "hepg2+rpe1": 25,
+            "jurkat+rpe1": 39
+          },
+          "level": 5,
+          "lines": {
+            "line_k562": 140
+          },
+          "max": 0.989,
+          "mean": 0.9196214285714287,
+          "median": 0.9175,
+          "min": 0.874,
+          "rows": 140,
+          "sd": 0.02955703372378252,
+          "units": 140
+        },
+        {
+          "distinct": 59,
+          "donors": {
+            "hepg2+jurkat": 30,
+            "hepg2+jurkat+rpe1": 58,
+            "hepg2+rpe1": 16,
+            "jurkat+rpe1": 32
+          },
+          "level": 4,
+          "lines": {
+            "line_k562": 136
+          },
+          "max": 0.873,
+          "mean": 0.8366397058823529,
+          "median": 0.8345,
+          "min": 0.802,
+          "rows": 136,
+          "sd": 0.021012402966614083,
+          "units": 136
+        },
+        {
+          "distinct": 59,
+          "donors": {
+            "hepg2+jurkat": 18,
+            "hepg2+jurkat+rpe1": 71,
+            "hepg2+rpe1": 21,
+            "jurkat+rpe1": 32
+          },
+          "level": 3,
+          "lines": {
+            "line_k562": 142
+          },
+          "max": 0.801,
+          "mean": 0.7667887323943662,
+          "median": 0.7685,
+          "min": 0.732,
+          "rows": 142,
+          "sd": 0.02014797421698885,
+          "units": 142
+        },
+        {
+          "distinct": 70,
+          "donors": {
+            "hepg2+jurkat": 27,
+            "hepg2+jurkat+rpe1": 66,
+            "hepg2+rpe1": 18,
+            "jurkat+rpe1": 29
+          },
+          "level": 2,
+          "lines": {
+            "line_k562": 140
+          },
+          "max": 0.729,
+          "mean": 0.6903142857142858,
+          "median": 0.696,
+          "min": 0.643,
+          "rows": 140,
+          "sd": 0.02573721257240021,
+          "units": 140
+        },
+        {
+          "distinct": 106,
+          "donors": {
+            "hepg2+jurkat": 24,
+            "hepg2+jurkat+rpe1": 58,
+            "hepg2+rpe1": 27,
+            "jurkat+rpe1": 31
+          },
+          "level": 1,
+          "lines": {
+            "line_k562": 140
+          },
+          "max": 0.642,
+          "mean": 0.5469928571428572,
+          "median": 0.573,
+          "min": 0.156,
+          "rows": 140,
+          "sd": 0.08867161115527071,
+          "units": 140
+        }
+      ]
+    },
+    "adequate": true,
+    "distinct": 365,
+    "max": 0.989,
+    "max_multiplicity": 6,
+    "min": 0.156,
+    "plan_halfwidth": 0.0746332260177201,
+    "tied_excess": 333,
+    "units": 698
+  },
+  "baseline_sha": "16288f285fded5d563a96eed2267fa49e9b149703edbc8836af48575e8e41405",
+  "block_missing": 12,
+  "multi_rows": 698,
+  "n_units": 698,
+  "output_gene_hash": "702c873ab3c6556afbc7bb041341b3ef7be44f4ef7b56fcf36632f932380aae9",
+  "pilot": {
+    "mean": 0.31400037841263156,
+    "sd": 0.22224674000139913,
+    "train_triplets": 400
+  },
+  "rows": 884,
+  "unit_lines": {
+    "1": 698
+  }
+}

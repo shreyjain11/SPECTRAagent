@@ -1,0 +1,13 @@
+Counter rotation initially overflowed int64 at metadata allocation. Reduce unsigned hash modulo group count before addition. Algebraically identical. No matrix accessed yet.
+Sun Dec 13 00:34:56 UTC 2026
+c37500326151ade68bdfeb007303c3d458370d2a166054c17a95e9ca4b6ce032  audit/src/membership.py
+
+2026-12-13 00:38 UTC. First GPU loader attempt stopped before any generation because Transformers requested an optional Hub activation kernel unavailable offline. Set USE_HUB_KERNELS=NO and retain HF_HUB_OFFLINE=1 for the native inference path. No checkpoint, sample, precision or decoding change. A CUDA capability warning on this platform is recorded here. Acceptance requires successful native BF16 computation and decoder parity.
+
+A 12-case probe ran in 27.3s + 20.6s with 86.72s load, peak allocation 22.30 GB, all yielded mapped signed output. Remaining eleven blocks estimated 5–7 min incl. load. Continue within recorded 30 min cap, then release GPU and use 15 min cap on long runs.
+
+H1 completed 100 and K562 completed 97 primary cases, plus exactly 12 long cases per study. GPU lock windows were released between stages. The 1024-token prefixes are identical through token 256. See sampling.json for measured stage times and truncation. The ranges of the historical score had many ties. Ties remained intact. An independently reproduced archive mean accompanied each gate before any truth access.
+
+The only post-lock scoring-path edit was the hash-rotation overflow correction above. The B presentation scripts later added a separate direction plot and notebook displays for signs and measurement agreement. Old versions are recoverable in design as text snapshots, reconstructed by reversing these edits and verified against each original lock. The added agreement decomposition and prior sign summaries are explanatory, with no change to the frozen verdict.
+
+The finish review added an independent reaggregation and batch matching diagnostic, recomputation of the frozen criteria and an archive check. The package script now checks for the review filename required by the live document. The original packaging script is preserved by its lock digest.

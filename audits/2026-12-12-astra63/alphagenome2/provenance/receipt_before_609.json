@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "provenance/609_gate.json": "589ab28a4fb0cc6a5dbc0a0365817050c797c5a1ea49e1706a73dabf7625a872",
+    "provenance/609_panel.csv": "f42074100c7d32755e827fd2215a140c3e937f9fea1a9f44e1b2f05c82b75882",
+    "provenance/609_ranges.csv": "57c5f1b3fb9ad14dfffcdab31bd06361d0f060baa191ade43b3ee2bb59f92072",
+    "spec/discovery.md": "8c5a9eb0a71bdf6ebf6aabb4b37db832959eac25715b7404473755bd67bb1fa7"
+  },
+  "utc": "2026-12-13T00:34:30.718761+00:00"
+}

@@ -1,0 +1,7074 @@
+[
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2698,
+    "esm2": 12707,
+    "ncbi_text": 12794,
+    "perturbation_text": 203,
+    "string_space": 2886
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16570,
+    "esm2": 7775,
+    "ncbi_text": 7848,
+    "perturbation_text": 1668,
+    "string_space": 17712
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12789,
+    "esm2": 3954,
+    "ncbi_text": 3988,
+    "perturbation_text": 1222,
+    "string_space": 13753
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13469,
+    "esm2": 4143,
+    "ncbi_text": 4177,
+    "perturbation_text": 1354,
+    "string_space": 14456
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4514,
+    "esm2": 7431,
+    "ncbi_text": 7503,
+    "perturbation_text": 397,
+    "string_space": 4759
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10012,
+    "esm2": 5303,
+    "ncbi_text": 5342,
+    "perturbation_text": 933,
+    "string_space": 10827
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13409,
+    "esm2": 4118,
+    "ncbi_text": 4152,
+    "perturbation_text": 1304,
+    "string_space": 14393
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6140,
+    "esm2": 12043,
+    "ncbi_text": 12125,
+    "perturbation_text": 538,
+    "string_space": 6644
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5004,
+    "esm2": 7195,
+    "ncbi_text": 7265,
+    "perturbation_text": 468,
+    "string_space": 5395
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3665,
+    "esm2": 5498,
+    "ncbi_text": 5565,
+    "perturbation_text": 293,
+    "string_space": 3870
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 66,
+    "esm2": 4078,
+    "ncbi_text": 4112,
+    "perturbation_text": 9,
+    "string_space": 67
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13718,
+    "esm2": 10490,
+    "ncbi_text": 10566,
+    "perturbation_text": 1405,
+    "string_space": 14713
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12056,
+    "esm2": 8879,
+    "ncbi_text": 8952,
+    "perturbation_text": 1121,
+    "string_space": 12978
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7333,
+    "esm2": 10066,
+    "ncbi_text": 10141,
+    "perturbation_text": 635,
+    "string_space": 7953
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5921,
+    "esm2": 8533,
+    "ncbi_text": 8606,
+    "perturbation_text": 514,
+    "string_space": 6420
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6094,
+    "esm2": 5787,
+    "ncbi_text": 5855,
+    "perturbation_text": 533,
+    "string_space": 6598
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9608,
+    "esm2": 10441,
+    "ncbi_text": 10517,
+    "perturbation_text": 872,
+    "string_space": 10393
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9788,
+    "esm2": 12742,
+    "ncbi_text": 12829,
+    "perturbation_text": 887,
+    "string_space": 10587
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7307,
+    "esm2": 2405,
+    "ncbi_text": 2415,
+    "perturbation_text": 631,
+    "string_space": 7926
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13451,
+    "esm2": 7304,
+    "ncbi_text": 7375,
+    "perturbation_text": 1340,
+    "string_space": 14437
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15529,
+    "esm2": 5899,
+    "ncbi_text": 5969,
+    "perturbation_text": 1571,
+    "string_space": 16614
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": 2005,
+    "ncbi_text": 2009,
+    "perturbation_text": 560,
+    "string_space": 6973
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3428,
+    "esm2": 7371,
+    "ncbi_text": 7442,
+    "perturbation_text": 277,
+    "string_space": 3598
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3380,
+    "esm2": 939,
+    "ncbi_text": 939,
+    "perturbation_text": 272,
+    "string_space": 3551
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15129,
+    "esm2": 4575,
+    "ncbi_text": 4611,
+    "perturbation_text": 1525,
+    "string_space": 16185
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 990,
+    "esm2": 8455,
+    "ncbi_text": 8528,
+    "perturbation_text": 56,
+    "string_space": 1009
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12343,
+    "esm2": 10745,
+    "ncbi_text": 10822,
+    "perturbation_text": 1165,
+    "string_space": 13288
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15154,
+    "esm2": 4325,
+    "ncbi_text": 4360,
+    "perturbation_text": 1534,
+    "string_space": 16211
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13428,
+    "esm2": 4133,
+    "ncbi_text": 4167,
+    "perturbation_text": 1323,
+    "string_space": 14414
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 219,
+    "esm2": 10908,
+    "ncbi_text": 10986,
+    "perturbation_text": 17,
+    "string_space": 221
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5815,
+    "esm2": 9983,
+    "ncbi_text": 10058,
+    "perturbation_text": 508,
+    "string_space": 6317
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12770,
+    "esm2": 3943,
+    "ncbi_text": 3977,
+    "perturbation_text": 1215,
+    "string_space": 13734
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8150,
+    "esm2": 14242,
+    "ncbi_text": 14333,
+    "perturbation_text": 691,
+    "string_space": 8819
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16684,
+    "esm2": 9786,
+    "ncbi_text": 9860,
+    "perturbation_text": 1673,
+    "string_space": 17842
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1166,
+    "string_space": 13290
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5013,
+    "esm2": 9383,
+    "ncbi_text": 9457,
+    "perturbation_text": 473,
+    "string_space": 5404
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17855,
+    "esm2": 10950,
+    "ncbi_text": 11028,
+    "perturbation_text": 1838,
+    "string_space": 19096
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17476,
+    "esm2": 12229,
+    "ncbi_text": 12312,
+    "perturbation_text": 1801,
+    "string_space": 18705
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4268,
+    "esm2": 7733,
+    "ncbi_text": 7806,
+    "perturbation_text": 367,
+    "string_space": 4506
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6224,
+    "esm2": 7691,
+    "ncbi_text": 7763,
+    "perturbation_text": 542,
+    "string_space": 6746
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3943,
+    "esm2": 5830,
+    "ncbi_text": 5898,
+    "perturbation_text": 324,
+    "string_space": 4164
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9433,
+    "esm2": 12089,
+    "ncbi_text": 12172,
+    "perturbation_text": 817,
+    "string_space": 10203
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16883,
+    "esm2": 8957,
+    "ncbi_text": 9030,
+    "perturbation_text": 1699,
+    "string_space": 18055
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11481,
+    "esm2": 3450,
+    "ncbi_text": 3481,
+    "perturbation_text": 1049,
+    "string_space": 12391
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5104,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 482,
+    "string_space": 5519
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6958,
+    "esm2": 15588,
+    "ncbi_text": 15687,
+    "perturbation_text": 610,
+    "string_space": 7554
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5197,
+    "esm2": 5991,
+    "ncbi_text": 6061,
+    "perturbation_text": 485,
+    "string_space": 5651
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1004,
+    "esm2": 291,
+    "ncbi_text": 291,
+    "perturbation_text": 57,
+    "string_space": 1024
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3972,
+    "esm2": 10084,
+    "ncbi_text": 10159,
+    "perturbation_text": 339,
+    "string_space": 4194
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4382,
+    "esm2": 3122,
+    "ncbi_text": 3150,
+    "perturbation_text": 384,
+    "string_space": 4618
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9437,
+    "esm2": 12087,
+    "ncbi_text": 12170,
+    "perturbation_text": 821,
+    "string_space": 10207
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15402,
+    "esm2": 4648,
+    "ncbi_text": 4684,
+    "perturbation_text": 1558,
+    "string_space": 16472
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16731,
+    "esm2": 12834,
+    "ncbi_text": 12921,
+    "perturbation_text": 1677,
+    "string_space": 17889
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13557,
+    "esm2": 7989,
+    "ncbi_text": 8062,
+    "perturbation_text": 1387,
+    "string_space": 14550
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10211,
+    "esm2": 9083,
+    "ncbi_text": 9156,
+    "perturbation_text": 952,
+    "string_space": 11026
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4452,
+    "esm2": 1300,
+    "ncbi_text": 1300,
+    "perturbation_text": 390,
+    "string_space": 4692
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17463,
+    "esm2": 10199,
+    "ncbi_text": 10274,
+    "perturbation_text": 1797,
+    "string_space": 18688
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16344,
+    "esm2": 6019,
+    "ncbi_text": 6089,
+    "perturbation_text": 1640,
+    "string_space": 17477
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7619,
+    "esm2": 6927,
+    "ncbi_text": 6997,
+    "perturbation_text": 670,
+    "string_space": 8258
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12836,
+    "esm2": 3969,
+    "ncbi_text": 4003,
+    "perturbation_text": 1229,
+    "string_space": 13803
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2174,
+    "esm2": 7416,
+    "ncbi_text": 7488,
+    "perturbation_text": 153,
+    "string_space": 2328
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6441,
+    "esm2": 2000,
+    "ncbi_text": 2004,
+    "perturbation_text": 555,
+    "string_space": 6968
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15399,
+    "esm2": 4646,
+    "ncbi_text": 4682,
+    "perturbation_text": 1556,
+    "string_space": 16469
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1765,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10956,
+    "esm2": 3297,
+    "ncbi_text": 3325,
+    "perturbation_text": 1012,
+    "string_space": 11863
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16516,
+    "esm2": 4905,
+    "ncbi_text": 4944,
+    "perturbation_text": 1658,
+    "string_space": 17655
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11992,
+    "esm2": 10780,
+    "ncbi_text": 10857,
+    "perturbation_text": 1108,
+    "string_space": 12911
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16448,
+    "esm2": 11202,
+    "ncbi_text": 11282,
+    "perturbation_text": 1646,
+    "string_space": 17582
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12243,
+    "esm2": 9385,
+    "ncbi_text": 9459,
+    "perturbation_text": 1150,
+    "string_space": 13187
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12946,
+    "esm2": 12271,
+    "ncbi_text": 12356,
+    "perturbation_text": 1246,
+    "string_space": 13915
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5349,
+    "esm2": 9432,
+    "ncbi_text": 9506,
+    "perturbation_text": 495,
+    "string_space": 5828
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13427,
+    "esm2": 4132,
+    "ncbi_text": 4166,
+    "perturbation_text": 1322,
+    "string_space": 14413
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 551,
+    "esm2": 160,
+    "ncbi_text": 160,
+    "perturbation_text": 32,
+    "string_space": 556
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16958,
+    "esm2": 9582,
+    "ncbi_text": 9656,
+    "perturbation_text": 1714,
+    "string_space": 18142
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12678,
+    "esm2": 10551,
+    "ncbi_text": 10627,
+    "perturbation_text": 1210,
+    "string_space": 13640
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13467,
+    "esm2": 4168,
+    "ncbi_text": 4202,
+    "perturbation_text": 1352,
+    "string_space": 14454
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 140,
+    "esm2": 12098,
+    "ncbi_text": 12181,
+    "perturbation_text": 14,
+    "string_space": 144
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 679,
+    "esm2": 9144,
+    "ncbi_text": 9217,
+    "perturbation_text": 44,
+    "string_space": 691
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15342,
+    "esm2": 4634,
+    "ncbi_text": 4670,
+    "perturbation_text": 1547,
+    "string_space": 16413
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1506,
+    "string_space": 16011
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17234,
+    "esm2": 13256,
+    "ncbi_text": 13344,
+    "perturbation_text": 1756,
+    "string_space": 18447
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9043,
+    "esm2": 9106,
+    "ncbi_text": 9179,
+    "perturbation_text": 764,
+    "string_space": 9810
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6442,
+    "esm2": 2001,
+    "ncbi_text": 2005,
+    "perturbation_text": 556,
+    "string_space": 6969
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16943,
+    "esm2": 8137,
+    "ncbi_text": 8210,
+    "perturbation_text": 1709,
+    "string_space": 18121
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10385,
+    "esm2": 8537,
+    "ncbi_text": 8610,
+    "perturbation_text": 977,
+    "string_space": 11225
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13601,
+    "esm2": 5610,
+    "ncbi_text": 5677,
+    "perturbation_text": 1390,
+    "string_space": 14594
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4996,
+    "esm2": 10831,
+    "ncbi_text": 10909,
+    "perturbation_text": 464,
+    "string_space": 5387
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15666,
+    "esm2": 4712,
+    "ncbi_text": 4748,
+    "perturbation_text": 1589,
+    "string_space": 16761
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17344,
+    "esm2": 10807,
+    "ncbi_text": 10884,
+    "perturbation_text": 1775,
+    "string_space": 18566
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6820,
+    "esm2": 2140,
+    "ncbi_text": 2148,
+    "perturbation_text": 600,
+    "string_space": 7411
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4498,
+    "esm2": 1311,
+    "ncbi_text": 1311,
+    "perturbation_text": 395,
+    "string_space": 4733
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11484,
+    "esm2": 3453,
+    "ncbi_text": 3484,
+    "perturbation_text": 1052,
+    "string_space": 12394
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3946,
+    "esm2": 7628,
+    "ncbi_text": 7700,
+    "perturbation_text": 326,
+    "string_space": 4168
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1673,
+    "esm2": 481,
+    "ncbi_text": 481,
+    "perturbation_text": 122,
+    "string_space": 1711
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9869,
+    "esm2": 8107,
+    "ncbi_text": 8180,
+    "perturbation_text": 899,
+    "string_space": 10682
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9462,
+    "esm2": 12080,
+    "ncbi_text": 12163,
+    "perturbation_text": 839,
+    "string_space": 10232
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4147,
+    "esm2": 1205,
+    "ncbi_text": 1205,
+    "perturbation_text": 360,
+    "string_space": 4391
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9453,
+    "esm2": 9572,
+    "ncbi_text": 9646,
+    "perturbation_text": 834,
+    "string_space": 10223
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3853,
+    "esm2": 9506,
+    "ncbi_text": 9580,
+    "perturbation_text": 310,
+    "string_space": 4070
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3967,
+    "esm2": 17134,
+    "ncbi_text": 17249,
+    "perturbation_text": 336,
+    "string_space": 4189
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4228,
+    "esm2": 5960,
+    "ncbi_text": 6030,
+    "perturbation_text": 363,
+    "string_space": 4465
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11345,
+    "esm2": 6691,
+    "ncbi_text": 6761,
+    "perturbation_text": 1037,
+    "string_space": 12253
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14442,
+    "esm2": 6872,
+    "ncbi_text": 6942,
+    "perturbation_text": 1453,
+    "string_space": 15459
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9785,
+    "esm2": 11747,
+    "ncbi_text": 11828,
+    "perturbation_text": 886,
+    "string_space": 10584
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 483,
+    "string_space": 5587
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15442,
+    "esm2": 8548,
+    "ncbi_text": 8621,
+    "perturbation_text": 1560,
+    "string_space": 16512
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13065,
+    "esm2": 8577,
+    "ncbi_text": 8650,
+    "perturbation_text": 1257,
+    "string_space": 14039
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10351,
+    "esm2": 10366,
+    "ncbi_text": 10442,
+    "perturbation_text": 974,
+    "string_space": 11191
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10155,
+    "esm2": 10012,
+    "ncbi_text": 10087,
+    "perturbation_text": 949,
+    "string_space": 10969
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10468,
+    "esm2": 8828,
+    "ncbi_text": 8901,
+    "perturbation_text": 990,
+    "string_space": 11308
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16878,
+    "esm2": 9515,
+    "ncbi_text": 9589,
+    "perturbation_text": 1695,
+    "string_space": 18050
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9215,
+    "esm2": 2896,
+    "ncbi_text": 2909,
+    "perturbation_text": 782,
+    "string_space": 9983
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1479,
+    "esm2": 10874,
+    "ncbi_text": 10952,
+    "perturbation_text": 106,
+    "string_space": 1514
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12113,
+    "esm2": 4753,
+    "ncbi_text": 4792,
+    "perturbation_text": 1131,
+    "string_space": 13042
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5922,
+    "esm2": 12531,
+    "ncbi_text": 12617,
+    "perturbation_text": 515,
+    "string_space": 6421
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16520,
+    "esm2": 9376,
+    "ncbi_text": 9450,
+    "perturbation_text": 1659,
+    "string_space": 17659
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3325,
+    "esm2": 6116,
+    "ncbi_text": 6186,
+    "perturbation_text": 255,
+    "string_space": 3495
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17340,
+    "esm2": 9503,
+    "ncbi_text": 9577,
+    "perturbation_text": 1772,
+    "string_space": 18562
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13867,
+    "esm2": 7417,
+    "ncbi_text": 7489,
+    "perturbation_text": 1419,
+    "string_space": 14872
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10441,
+    "esm2": 7253,
+    "ncbi_text": 7324,
+    "perturbation_text": 985,
+    "string_space": 11280
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14212,
+    "esm2": 16392,
+    "ncbi_text": 16500,
+    "perturbation_text": 1445,
+    "string_space": 15225
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4041,
+    "esm2": 9382,
+    "ncbi_text": 9456,
+    "perturbation_text": 343,
+    "string_space": 4283
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15116,
+    "esm2": 4568,
+    "ncbi_text": 4604,
+    "perturbation_text": 1520,
+    "string_space": 16170
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6629,
+    "esm2": 7281,
+    "ncbi_text": 7352,
+    "perturbation_text": 584,
+    "string_space": 7217
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9452,
+    "esm2": 10047,
+    "ncbi_text": 10122,
+    "perturbation_text": 833,
+    "string_space": 10222
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2413,
+    "esm2": 635,
+    "ncbi_text": 635,
+    "perturbation_text": 173,
+    "string_space": 2587
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9475,
+    "esm2": 12078,
+    "ncbi_text": 12161,
+    "perturbation_text": 851,
+    "string_space": 10245
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1398,
+    "esm2": 5421,
+    "ncbi_text": 5461,
+    "perturbation_text": 99,
+    "string_space": 1432
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2850,
+    "esm2": 15000,
+    "ncbi_text": 15097,
+    "perturbation_text": 213,
+    "string_space": 3029
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9417,
+    "esm2": 12074,
+    "ncbi_text": 12157,
+    "perturbation_text": 803,
+    "string_space": 10187
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16461,
+    "esm2": 4887,
+    "ncbi_text": 4926,
+    "perturbation_text": 1650,
+    "string_space": 17595
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9872,
+    "esm2": 8175,
+    "ncbi_text": 8248,
+    "perturbation_text": 902,
+    "string_space": 10685
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4368,
+    "esm2": 1261,
+    "ncbi_text": 1261,
+    "perturbation_text": 382,
+    "string_space": 4605
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14794,
+    "esm2": 4491,
+    "ncbi_text": 4527,
+    "perturbation_text": 1492,
+    "string_space": 15828
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7389,
+    "esm2": 8508,
+    "ncbi_text": 8581,
+    "perturbation_text": 652,
+    "string_space": 8010
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3362,
+    "esm2": 6727,
+    "ncbi_text": 6797,
+    "perturbation_text": 267,
+    "string_space": 3533
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13461,
+    "esm2": 4162,
+    "ncbi_text": 4196,
+    "perturbation_text": 1346,
+    "string_space": 14448
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15127,
+    "esm2": 4573,
+    "ncbi_text": 4609,
+    "perturbation_text": 1523,
+    "string_space": 16183
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9095,
+    "esm2": 11989,
+    "ncbi_text": 12071,
+    "perturbation_text": 774,
+    "string_space": 9861
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15155,
+    "esm2": 4326,
+    "ncbi_text": 4361,
+    "perturbation_text": 1535,
+    "string_space": 16212
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9473,
+    "esm2": 11170,
+    "ncbi_text": 11249,
+    "perturbation_text": 849,
+    "string_space": 10243
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1050,
+    "esm2": 6750,
+    "ncbi_text": 6820,
+    "perturbation_text": 61,
+    "string_space": 1073
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3421,
+    "esm2": 958,
+    "ncbi_text": 958,
+    "perturbation_text": 274,
+    "string_space": 3591
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14784,
+    "esm2": 12364,
+    "ncbi_text": 12449,
+    "perturbation_text": 1483,
+    "string_space": 15818
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9464,
+    "esm2": 11799,
+    "ncbi_text": 11880,
+    "perturbation_text": 841,
+    "string_space": 10234
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4472,
+    "esm2": 5650,
+    "ncbi_text": 5717,
+    "perturbation_text": 393,
+    "string_space": 4711
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13926,
+    "esm2": 7818,
+    "ncbi_text": 7891,
+    "perturbation_text": 1426,
+    "string_space": 14931
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17060,
+    "esm2": 8158,
+    "ncbi_text": 8231,
+    "perturbation_text": 1728,
+    "string_space": 18245
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13400,
+    "esm2": 4110,
+    "ncbi_text": 4144,
+    "perturbation_text": 1298,
+    "string_space": 14383
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17236,
+    "esm2": 9023,
+    "ncbi_text": 9096,
+    "perturbation_text": 1758,
+    "string_space": 18449
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16719,
+    "esm2": 5413,
+    "ncbi_text": 5453,
+    "perturbation_text": 1676,
+    "string_space": 17877
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3113,
+    "esm2": 858,
+    "ncbi_text": 858,
+    "perturbation_text": 230,
+    "string_space": 3278
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1270,
+    "esm2": 367,
+    "ncbi_text": 367,
+    "perturbation_text": 88,
+    "string_space": 1298
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15796,
+    "esm2": 4769,
+    "ncbi_text": 4808,
+    "perturbation_text": 1597,
+    "string_space": 16902
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9413,
+    "esm2": 14734,
+    "ncbi_text": 14828,
+    "perturbation_text": 800,
+    "string_space": 10183
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11904,
+    "esm2": 7679,
+    "ncbi_text": 7751,
+    "perturbation_text": 1080,
+    "string_space": 12820
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16948,
+    "esm2": 6718,
+    "ncbi_text": 6788,
+    "perturbation_text": 1711,
+    "string_space": 18132
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17460,
+    "esm2": 7526,
+    "ncbi_text": 7598,
+    "perturbation_text": 1796,
+    "string_space": 18685
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17235,
+    "esm2": 9449,
+    "ncbi_text": 9523,
+    "perturbation_text": 1757,
+    "string_space": 18448
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13407,
+    "esm2": 6139,
+    "ncbi_text": 6209,
+    "perturbation_text": 1302,
+    "string_space": 14391
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10230,
+    "esm2": 12433,
+    "ncbi_text": 12519,
+    "perturbation_text": 962,
+    "string_space": 11045
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10980,
+    "esm2": 10732,
+    "ncbi_text": 10809,
+    "perturbation_text": 1015,
+    "string_space": 11887
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16836,
+    "esm2": 4949,
+    "ncbi_text": 4988,
+    "perturbation_text": 1690,
+    "string_space": 18006
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9855,
+    "esm2": 9779,
+    "ncbi_text": 9853,
+    "perturbation_text": 896,
+    "string_space": 10655
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4095,
+    "esm2": 5493,
+    "ncbi_text": 5560,
+    "perturbation_text": 350,
+    "string_space": 4337
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8979,
+    "esm2": 12579,
+    "ncbi_text": 12665,
+    "perturbation_text": 748,
+    "string_space": 9746
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16045,
+    "esm2": 4855,
+    "ncbi_text": 4894,
+    "perturbation_text": 1630,
+    "string_space": 17166
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 625,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9094,
+    "esm2": 12216,
+    "ncbi_text": 12299,
+    "perturbation_text": 773,
+    "string_space": 9860
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13697,
+    "esm2": 6449,
+    "ncbi_text": 6519,
+    "perturbation_text": 1402,
+    "string_space": 14694
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2540,
+    "esm2": 702,
+    "ncbi_text": 702,
+    "perturbation_text": 186,
+    "string_space": 2717
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2409,
+    "esm2": 7141,
+    "ncbi_text": 7211,
+    "perturbation_text": 169,
+    "string_space": 2583
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17478,
+    "esm2": 12799,
+    "ncbi_text": 12886,
+    "perturbation_text": 1802,
+    "string_space": 18708
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13380,
+    "esm2": 4094,
+    "ncbi_text": 4128,
+    "perturbation_text": 1287,
+    "string_space": 14363
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6220,
+    "esm2": 8965,
+    "ncbi_text": 9038,
+    "perturbation_text": 541,
+    "string_space": 6742
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10214,
+    "esm2": 11909,
+    "ncbi_text": 11991,
+    "perturbation_text": 954,
+    "string_space": 11029
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17946,
+    "esm2": 5157,
+    "ncbi_text": 5196,
+    "perturbation_text": 1842,
+    "string_space": 19189
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4745,
+    "esm2": 11116,
+    "ncbi_text": 11194,
+    "perturbation_text": 450,
+    "string_space": 4996
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3708,
+    "esm2": 9281,
+    "ncbi_text": 9354,
+    "perturbation_text": 300,
+    "string_space": 3913
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13870,
+    "esm2": 7637,
+    "ncbi_text": 7709,
+    "perturbation_text": 1422,
+    "string_space": 14875
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14225,
+    "esm2": 4375,
+    "ncbi_text": 4410,
+    "perturbation_text": 1447,
+    "string_space": 15236
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2452,
+    "esm2": 7011,
+    "ncbi_text": 7081,
+    "perturbation_text": 176,
+    "string_space": 2628
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9461,
+    "esm2": 10461,
+    "ncbi_text": 10537,
+    "perturbation_text": 838,
+    "string_space": 10231
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1693,
+    "esm2": 486,
+    "ncbi_text": 486,
+    "perturbation_text": 125,
+    "string_space": 1731
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9436,
+    "esm2": 9626,
+    "ncbi_text": 9700,
+    "perturbation_text": 820,
+    "string_space": 10206
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12486,
+    "esm2": 3832,
+    "ncbi_text": 3865,
+    "perturbation_text": 1187,
+    "string_space": 13449
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13735,
+    "esm2": 7826,
+    "ncbi_text": 7899,
+    "perturbation_text": 1407,
+    "string_space": 14729
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12463,
+    "esm2": 3813,
+    "ncbi_text": 3846,
+    "perturbation_text": 1174,
+    "string_space": 13426
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15579,
+    "esm2": 12745,
+    "ncbi_text": 12832,
+    "perturbation_text": 1582,
+    "string_space": 16662
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12016,
+    "esm2": 7406,
+    "ncbi_text": 7477,
+    "perturbation_text": 1116,
+    "string_space": 12937
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17612,
+    "esm2": 9422,
+    "ncbi_text": 9496,
+    "perturbation_text": 1817,
+    "string_space": 18846
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2189,
+    "esm2": 10818,
+    "ncbi_text": 10895,
+    "perturbation_text": 154,
+    "string_space": 2343
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2280,
+    "esm2": 9107,
+    "ncbi_text": 9180,
+    "perturbation_text": 158,
+    "string_space": 2453
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9460,
+    "esm2": 12091,
+    "ncbi_text": 12174,
+    "perturbation_text": 837,
+    "string_space": 10230
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16676,
+    "esm2": 9728,
+    "ncbi_text": 9802,
+    "perturbation_text": 1671,
+    "string_space": 17834
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11408,
+    "esm2": 3428,
+    "ncbi_text": 3456,
+    "perturbation_text": 1041,
+    "string_space": 12319
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16051,
+    "esm2": 10584,
+    "ncbi_text": 10660,
+    "perturbation_text": 1631,
+    "string_space": 17172
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6671,
+    "esm2": 10422,
+    "ncbi_text": 10498,
+    "perturbation_text": 587,
+    "string_space": 7259
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11411,
+    "esm2": 12943,
+    "ncbi_text": 13031,
+    "perturbation_text": 1042,
+    "string_space": 12322
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13471,
+    "esm2": 4170,
+    "ncbi_text": 4204,
+    "perturbation_text": 1356,
+    "string_space": 14458
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5923,
+    "esm2": 12477,
+    "ncbi_text": 12563,
+    "perturbation_text": 516,
+    "string_space": 6422
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13398,
+    "esm2": 5922,
+    "ncbi_text": 5992,
+    "perturbation_text": 1296,
+    "string_space": 14381
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10237,
+    "esm2": 5606,
+    "ncbi_text": 5673,
+    "perturbation_text": 966,
+    "string_space": 11053
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16357,
+    "esm2": 9430,
+    "ncbi_text": 9504,
+    "perturbation_text": 1641,
+    "string_space": 17490
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5012,
+    "esm2": 8181,
+    "ncbi_text": 8254,
+    "perturbation_text": 472,
+    "string_space": 5403
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4517,
+    "esm2": 7689,
+    "ncbi_text": 7761,
+    "perturbation_text": 398,
+    "string_space": 4762
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15523,
+    "esm2": 4688,
+    "ncbi_text": 4724,
+    "perturbation_text": 1567,
+    "string_space": 16595
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2307,
+    "esm2": 12226,
+    "ncbi_text": 12309,
+    "perturbation_text": 161,
+    "string_space": 2481
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 575,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16683,
+    "esm2": 11474,
+    "ncbi_text": 11555,
+    "perturbation_text": 1672,
+    "string_space": 17841
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2383,
+    "esm2": 11216,
+    "ncbi_text": 11296,
+    "perturbation_text": 166,
+    "string_space": 2558
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16450,
+    "esm2": 7036,
+    "ncbi_text": 7106,
+    "perturbation_text": 1647,
+    "string_space": 17584
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15921,
+    "esm2": 6664,
+    "ncbi_text": 6734,
+    "perturbation_text": 1610,
+    "string_space": 17037
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12382,
+    "esm2": 5295,
+    "ncbi_text": 5334,
+    "perturbation_text": 1168,
+    "string_space": 13338
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17474,
+    "esm2": 13250,
+    "ncbi_text": 13338,
+    "perturbation_text": 1800,
+    "string_space": 18703
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9108,
+    "esm2": 11064,
+    "ncbi_text": 11142,
+    "perturbation_text": 777,
+    "string_space": 9873
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17618,
+    "esm2": 10767,
+    "ncbi_text": 10844,
+    "perturbation_text": 1820,
+    "string_space": 18852
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13693,
+    "esm2": 13385,
+    "ncbi_text": 13473,
+    "perturbation_text": 1399,
+    "string_space": 14689
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13458,
+    "esm2": 4159,
+    "ncbi_text": 4193,
+    "perturbation_text": 1343,
+    "string_space": 14445
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11346,
+    "esm2": 6690,
+    "ncbi_text": 6760,
+    "perturbation_text": 1038,
+    "string_space": 12254
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15525,
+    "esm2": 4690,
+    "ncbi_text": 4726,
+    "perturbation_text": 1569,
+    "string_space": 16610
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11951,
+    "esm2": 8358,
+    "ncbi_text": 8431,
+    "perturbation_text": 1086,
+    "string_space": 12869
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15896,
+    "esm2": 10437,
+    "ncbi_text": 10513,
+    "perturbation_text": 1607,
+    "string_space": 17010
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1776,
+    "esm2": 9073,
+    "ncbi_text": 9146,
+    "perturbation_text": 134,
+    "string_space": 1860
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13481,
+    "esm2": 4146,
+    "ncbi_text": 4180,
+    "perturbation_text": 1366,
+    "string_space": 14470
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9966,
+    "esm2": 3114,
+    "ncbi_text": 3142,
+    "perturbation_text": 925,
+    "string_space": 10780
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1276,
+    "esm2": 9787,
+    "ncbi_text": 9861,
+    "perturbation_text": 91,
+    "string_space": 1305
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17,
+    "esm2": 6,
+    "ncbi_text": 6,
+    "perturbation_text": 1,
+    "string_space": 18
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17450,
+    "esm2": 7294,
+    "ncbi_text": 7365,
+    "perturbation_text": 1793,
+    "string_space": 18675
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17336,
+    "esm2": 13376,
+    "ncbi_text": 13464,
+    "perturbation_text": 1771,
+    "string_space": 18558
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10232,
+    "esm2": 11958,
+    "ncbi_text": 12040,
+    "perturbation_text": 964,
+    "string_space": 11047
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15918,
+    "esm2": 10305,
+    "ncbi_text": 10381,
+    "perturbation_text": 1609,
+    "string_space": 17034
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5019,
+    "esm2": 3589,
+    "ncbi_text": 3621,
+    "perturbation_text": 479,
+    "string_space": 5410
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15543,
+    "esm2": 14944,
+    "ncbi_text": 15041,
+    "perturbation_text": 1578,
+    "string_space": 16628
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8605,
+    "esm2": 10605,
+    "ncbi_text": 10681,
+    "perturbation_text": 710,
+    "string_space": 9328
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15923,
+    "esm2": 13384,
+    "ncbi_text": 13472,
+    "perturbation_text": 1612,
+    "string_space": 17039
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11482,
+    "esm2": 3451,
+    "ncbi_text": 3482,
+    "perturbation_text": 1050,
+    "string_space": 12392
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7055,
+    "esm2": 7097,
+    "ncbi_text": 7167,
+    "perturbation_text": 624,
+    "string_space": 7660
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1782,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3973,
+    "esm2": 13054,
+    "ncbi_text": 13142,
+    "perturbation_text": 340,
+    "string_space": 4196
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6437,
+    "esm2": 1997,
+    "ncbi_text": 2001,
+    "perturbation_text": 552,
+    "string_space": 6964
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6058,
+    "esm2": 7109,
+    "ncbi_text": 7179,
+    "perturbation_text": 530,
+    "string_space": 6562
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1636,
+    "esm2": 10896,
+    "ncbi_text": 10974,
+    "perturbation_text": 120,
+    "string_space": 1674
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4310,
+    "esm2": 13052,
+    "ncbi_text": 13140,
+    "perturbation_text": 373,
+    "string_space": 4548
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9412,
+    "esm2": 12092,
+    "ncbi_text": 12175,
+    "perturbation_text": 799,
+    "string_space": 10182
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5538,
+    "esm2": 8146,
+    "ncbi_text": 8219,
+    "perturbation_text": 500,
+    "string_space": 6017
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10236,
+    "esm2": 10647,
+    "ncbi_text": 10724,
+    "perturbation_text": 965,
+    "string_space": 11052
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 18375,
+    "esm2": 10106,
+    "ncbi_text": 10181,
+    "perturbation_text": 1852,
+    "string_space": 19633
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3667,
+    "esm2": 5496,
+    "ncbi_text": 5563,
+    "perturbation_text": 295,
+    "string_space": 3872
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3341,
+    "esm2": 13341,
+    "ncbi_text": 13429,
+    "perturbation_text": 263,
+    "string_space": 3511
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8514,
+    "esm2": 14642,
+    "ncbi_text": 14736,
+    "perturbation_text": 709,
+    "string_space": 9232
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4735,
+    "esm2": 8313,
+    "ncbi_text": 8386,
+    "perturbation_text": 446,
+    "string_space": 4986
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15537,
+    "esm2": 4684,
+    "ncbi_text": 4720,
+    "perturbation_text": 1575,
+    "string_space": 16622
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9296,
+    "esm2": 16577,
+    "ncbi_text": 16687,
+    "perturbation_text": 791,
+    "string_space": 10063
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10228,
+    "esm2": 9680,
+    "ncbi_text": 9754,
+    "perturbation_text": 960,
+    "string_space": 11043
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3332,
+    "esm2": 7391,
+    "ncbi_text": 7462,
+    "perturbation_text": 260,
+    "string_space": 3502
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1191,
+    "esm2": 11898,
+    "ncbi_text": 11980,
+    "perturbation_text": 67,
+    "string_space": 1219
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13432,
+    "esm2": 4134,
+    "ncbi_text": 4168,
+    "perturbation_text": 1325,
+    "string_space": 14418
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7604,
+    "esm2": 10270,
+    "ncbi_text": 10345,
+    "perturbation_text": 665,
+    "string_space": 8243
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7399,
+    "esm2": 9529,
+    "ncbi_text": 9603,
+    "perturbation_text": 654,
+    "string_space": 8020
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14587,
+    "esm2": 13257,
+    "ncbi_text": 13345,
+    "perturbation_text": 1458,
+    "string_space": 15606
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6856,
+    "esm2": 6871,
+    "ncbi_text": 6941,
+    "perturbation_text": 607,
+    "string_space": 7452
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5551,
+    "esm2": 1637,
+    "ncbi_text": 1639,
+    "perturbation_text": 501,
+    "string_space": 6030
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13519,
+    "esm2": 10109,
+    "ncbi_text": 10184,
+    "perturbation_text": 1377,
+    "string_space": 14508
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 386,
+    "esm2": 110,
+    "ncbi_text": 110,
+    "perturbation_text": 25,
+    "string_space": 390
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9456,
+    "esm2": 14464,
+    "ncbi_text": 14556,
+    "perturbation_text": 835,
+    "string_space": 10226
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9487,
+    "esm2": 9435,
+    "ncbi_text": 9509,
+    "perturbation_text": 863,
+    "string_space": 10258
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9429,
+    "esm2": 9576,
+    "ncbi_text": 9650,
+    "perturbation_text": 814,
+    "string_space": 10199
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9841,
+    "esm2": 3074,
+    "ncbi_text": 3102,
+    "perturbation_text": 894,
+    "string_space": 10640
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13423,
+    "esm2": 4135,
+    "ncbi_text": 4169,
+    "perturbation_text": 1318,
+    "string_space": 14408
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13408,
+    "esm2": 4116,
+    "ncbi_text": 4150,
+    "perturbation_text": 1303,
+    "string_space": 14392
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17361,
+    "esm2": 4740,
+    "ncbi_text": 4777,
+    "perturbation_text": 1780,
+    "string_space": 18583
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13414,
+    "esm2": 4123,
+    "ncbi_text": 4157,
+    "perturbation_text": 1309,
+    "string_space": 14398
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12491,
+    "esm2": 3836,
+    "ncbi_text": 3869,
+    "perturbation_text": 1188,
+    "string_space": 13454
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10494,
+    "esm2": 3256,
+    "ncbi_text": 3284,
+    "perturbation_text": 1002,
+    "string_space": 11334
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14022,
+    "esm2": 13036,
+    "ncbi_text": 13124,
+    "perturbation_text": 1438,
+    "string_space": 15031
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16426,
+    "esm2": 8274,
+    "ncbi_text": 8347,
+    "perturbation_text": 1642,
+    "string_space": 17560
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13723,
+    "esm2": 11663,
+    "ncbi_text": 11744,
+    "perturbation_text": 1406,
+    "string_space": 14718
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7577,
+    "esm2": 8026,
+    "ncbi_text": 8099,
+    "perturbation_text": 663,
+    "string_space": 8203
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17130,
+    "esm2": 12112,
+    "ncbi_text": 12195,
+    "perturbation_text": 1735,
+    "string_space": 18318
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4103,
+    "esm2": 11534,
+    "ncbi_text": 11615,
+    "perturbation_text": 354,
+    "string_space": 4345
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13477,
+    "esm2": 4177,
+    "ncbi_text": 4211,
+    "perturbation_text": 1363,
+    "string_space": 14466
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2543,
+    "esm2": 12337,
+    "ncbi_text": 12422,
+    "perturbation_text": 188,
+    "string_space": 2720
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13484,
+    "esm2": 4148,
+    "ncbi_text": 4182,
+    "perturbation_text": 1367,
+    "string_space": 14473
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17619,
+    "esm2": 5348,
+    "ncbi_text": 5388,
+    "perturbation_text": 1821,
+    "string_space": 18853
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13521,
+    "esm2": 8038,
+    "ncbi_text": 8111,
+    "perturbation_text": 1379,
+    "string_space": 14511
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1273,
+    "esm2": 6298,
+    "ncbi_text": 6368,
+    "perturbation_text": 90,
+    "string_space": 1302
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 85,
+    "esm2": 13022,
+    "ncbi_text": 13110,
+    "perturbation_text": 11,
+    "string_space": 89
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15141,
+    "esm2": 6885,
+    "ncbi_text": 6955,
+    "perturbation_text": 1529,
+    "string_space": 16197
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11542,
+    "esm2": 7698,
+    "ncbi_text": 7770,
+    "perturbation_text": 1062,
+    "string_space": 12453
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9451,
+    "esm2": 514,
+    "ncbi_text": 514,
+    "perturbation_text": 832,
+    "string_space": 10221
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5070,
+    "esm2": 8015,
+    "ncbi_text": 8088,
+    "perturbation_text": 480,
+    "string_space": 5476
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11440,
+    "esm2": 18386,
+    "ncbi_text": 18536,
+    "perturbation_text": 1043,
+    "string_space": 12351
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4691,
+    "esm2": 11743,
+    "ncbi_text": 11824,
+    "perturbation_text": 438,
+    "string_space": 4940
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9607,
+    "esm2": 1652,
+    "ncbi_text": 1654,
+    "perturbation_text": 871,
+    "string_space": 10392
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9955,
+    "esm2": 3102,
+    "ncbi_text": 3130,
+    "perturbation_text": 920,
+    "string_space": 10768
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4937,
+    "esm2": 9772,
+    "ncbi_text": 9846,
+    "perturbation_text": 460,
+    "string_space": 5326
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12293,
+    "esm2": 5597,
+    "ncbi_text": 5664,
+    "perturbation_text": 1154,
+    "string_space": 13238
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 22,
+    "esm2": 11420,
+    "ncbi_text": 11501,
+    "perturbation_text": 4,
+    "string_space": 23
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10955,
+    "esm2": 8320,
+    "ncbi_text": 8393,
+    "perturbation_text": 1011,
+    "string_space": 11862
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16530,
+    "esm2": 7837,
+    "ncbi_text": 7910,
+    "perturbation_text": 1661,
+    "string_space": 17672
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6771,
+    "esm2": 10616,
+    "ncbi_text": 10692,
+    "perturbation_text": 593,
+    "string_space": 7362
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15797,
+    "esm2": 4770,
+    "ncbi_text": 4809,
+    "perturbation_text": 1598,
+    "string_space": 16903
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17480,
+    "esm2": 9677,
+    "ncbi_text": 9751,
+    "perturbation_text": 1803,
+    "string_space": 18710
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9046,
+    "esm2": 14241,
+    "ncbi_text": 14332,
+    "perturbation_text": 767,
+    "string_space": 9813
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16733,
+    "esm2": 16892,
+    "ncbi_text": 17005,
+    "perturbation_text": 1679,
+    "string_space": 17891
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9474,
+    "esm2": 9809,
+    "ncbi_text": 9883,
+    "perturbation_text": 850,
+    "string_space": 10244
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13417,
+    "esm2": 4125,
+    "ncbi_text": 4159,
+    "perturbation_text": 1312,
+    "string_space": 14402
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9875,
+    "esm2": 7808,
+    "ncbi_text": 7881,
+    "perturbation_text": 905,
+    "string_space": 10688
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10092,
+    "esm2": 17560,
+    "ncbi_text": 17678,
+    "perturbation_text": 942,
+    "string_space": 10905
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14689,
+    "esm2": 8162,
+    "ncbi_text": 8235,
+    "perturbation_text": 1468,
+    "string_space": 15712
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1636,
+    "string_space": 17309
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12928,
+    "esm2": 13686,
+    "ncbi_text": 13775,
+    "perturbation_text": 1239,
+    "string_space": 13897
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3680,
+    "esm2": 10227,
+    "ncbi_text": 10302,
+    "perturbation_text": 298,
+    "string_space": 3885
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15893,
+    "esm2": 14208,
+    "ncbi_text": 14299,
+    "perturbation_text": 1606,
+    "string_space": 17007
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9960,
+    "esm2": 3107,
+    "ncbi_text": 3135,
+    "perturbation_text": 924,
+    "string_space": 10773
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13399,
+    "esm2": 4109,
+    "ncbi_text": 4143,
+    "perturbation_text": 1297,
+    "string_space": 14382
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7800,
+    "esm2": 11379,
+    "ncbi_text": 11460,
+    "perturbation_text": 679,
+    "string_space": 8447
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4079,
+    "esm2": 1194,
+    "ncbi_text": 1194,
+    "perturbation_text": 348,
+    "string_space": 4321
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15147,
+    "esm2": 7285,
+    "ncbi_text": 7356,
+    "perturbation_text": 1533,
+    "string_space": 16204
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2410,
+    "esm2": 4920,
+    "ncbi_text": 4959,
+    "perturbation_text": 170,
+    "string_space": 2584
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1290,
+    "esm2": 375,
+    "ncbi_text": 375,
+    "perturbation_text": 92,
+    "string_space": 1319
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9485,
+    "esm2": 12083,
+    "ncbi_text": 12166,
+    "perturbation_text": 861,
+    "string_space": 10256
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4567,
+    "esm2": 1336,
+    "ncbi_text": 1336,
+    "perturbation_text": 402,
+    "string_space": 4814
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17595,
+    "esm2": 5116,
+    "ncbi_text": 5155,
+    "perturbation_text": 1810,
+    "string_space": 18829
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7060,
+    "esm2": 10776,
+    "ncbi_text": 10853,
+    "perturbation_text": 626,
+    "string_space": 7667
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14150,
+    "esm2": 10453,
+    "ncbi_text": 10529,
+    "perturbation_text": 1443,
+    "string_space": 15161
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6132,
+    "esm2": 9182,
+    "ncbi_text": 9255,
+    "perturbation_text": 534,
+    "string_space": 6636
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14675,
+    "esm2": 7155,
+    "ncbi_text": 7225,
+    "perturbation_text": 1464,
+    "string_space": 15698
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3496,
+    "esm2": 10103,
+    "ncbi_text": 10178,
+    "perturbation_text": 281,
+    "string_space": 3666
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11976,
+    "esm2": 11950,
+    "ncbi_text": 12032,
+    "perturbation_text": 1097,
+    "string_space": 12894
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13676,
+    "esm2": 8449,
+    "ncbi_text": 8522,
+    "perturbation_text": 1395,
+    "string_space": 14674
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17352,
+    "esm2": 8882,
+    "ncbi_text": 8955,
+    "perturbation_text": 1777,
+    "string_space": 18574
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15241,
+    "esm2": 11141,
+    "ncbi_text": 11220,
+    "perturbation_text": 1542,
+    "string_space": 16310
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14777,
+    "esm2": 7664,
+    "ncbi_text": 7736,
+    "perturbation_text": 1480,
+    "string_space": 15811
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7386,
+    "esm2": 12851,
+    "ncbi_text": 12938,
+    "perturbation_text": 650,
+    "string_space": 8007
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8972,
+    "esm2": 5832,
+    "ncbi_text": 5900,
+    "perturbation_text": 743,
+    "string_space": 9738
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14673,
+    "esm2": 5396,
+    "ncbi_text": 5436,
+    "perturbation_text": 1463,
+    "string_space": 15696
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13652,
+    "esm2": 6719,
+    "ncbi_text": 6789,
+    "perturbation_text": 1393,
+    "string_space": 14649
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9466,
+    "esm2": 9393,
+    "ncbi_text": 9467,
+    "perturbation_text": 842,
+    "string_space": 10236
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3329,
+    "esm2": 7440,
+    "ncbi_text": 7512,
+    "perturbation_text": 259,
+    "string_space": 3499
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 76,
+    "esm2": 13044,
+    "ncbi_text": 13132,
+    "perturbation_text": 10,
+    "string_space": 79
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14496,
+    "esm2": 5300,
+    "ncbi_text": 5339,
+    "perturbation_text": 1455,
+    "string_space": 15515
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": 4174,
+    "ncbi_text": 4208,
+    "perturbation_text": 1360,
+    "string_space": 14462
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6444,
+    "esm2": 2003,
+    "ncbi_text": 2007,
+    "perturbation_text": 558,
+    "string_space": 6971
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6991,
+    "esm2": 9520,
+    "ncbi_text": 9594,
+    "perturbation_text": 614,
+    "string_space": 7593
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16564,
+    "esm2": 8896,
+    "ncbi_text": 8969,
+    "perturbation_text": 1665,
+    "string_space": 17706
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14788,
+    "esm2": 15726,
+    "ncbi_text": 15826,
+    "perturbation_text": 1487,
+    "string_space": 15822
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4651,
+    "esm2": 1360,
+    "ncbi_text": 1360,
+    "perturbation_text": 416,
+    "string_space": 4898
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12018,
+    "esm2": 9657,
+    "ncbi_text": 9731,
+    "perturbation_text": 1118,
+    "string_space": 12939
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10223,
+    "esm2": 12266,
+    "ncbi_text": 12350,
+    "perturbation_text": 958,
+    "string_space": 11038
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4102,
+    "esm2": 16046,
+    "ncbi_text": 16151,
+    "perturbation_text": 353,
+    "string_space": 4344
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10011,
+    "esm2": 9724,
+    "ncbi_text": 9798,
+    "perturbation_text": 932,
+    "string_space": 10826
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8976,
+    "esm2": 2835,
+    "ncbi_text": 2847,
+    "perturbation_text": 747,
+    "string_space": 9742
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3195,
+    "esm2": 7872,
+    "ncbi_text": 7945,
+    "perturbation_text": 241,
+    "string_space": 3359
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2848,
+    "esm2": 9490,
+    "ncbi_text": 9564,
+    "perturbation_text": 211,
+    "string_space": 3027
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4400,
+    "esm2": 12638,
+    "ncbi_text": 12724,
+    "perturbation_text": 386,
+    "string_space": 4636
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9044,
+    "esm2": 6677,
+    "ncbi_text": 6747,
+    "perturbation_text": 765,
+    "string_space": 9811
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12303,
+    "esm2": 2231,
+    "ncbi_text": 2239,
+    "perturbation_text": 1155,
+    "string_space": 13249
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13422,
+    "esm2": 8492,
+    "ncbi_text": 8565,
+    "perturbation_text": 1317,
+    "string_space": 14407
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12088,
+    "esm2": 8385,
+    "ncbi_text": 8458,
+    "perturbation_text": 1127,
+    "string_space": 13017
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13199,
+    "esm2": 13120,
+    "ncbi_text": 13208,
+    "perturbation_text": 1265,
+    "string_space": 14182
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9780,
+    "esm2": 12709,
+    "ncbi_text": 12796,
+    "perturbation_text": 882,
+    "string_space": 10579
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10126,
+    "esm2": 7610,
+    "ncbi_text": 7682,
+    "perturbation_text": 946,
+    "string_space": 10937
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15146,
+    "esm2": 4320,
+    "ncbi_text": 4355,
+    "perturbation_text": 1532,
+    "string_space": 16203
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3369,
+    "esm2": 931,
+    "ncbi_text": 931,
+    "perturbation_text": 269,
+    "string_space": 3540
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9420,
+    "esm2": 11771,
+    "ncbi_text": 11852,
+    "perturbation_text": 806,
+    "string_space": 10190
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12634,
+    "esm2": 7563,
+    "ncbi_text": 7635,
+    "perturbation_text": 1207,
+    "string_space": 13596
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9989,
+    "esm2": 3126,
+    "ncbi_text": 3154,
+    "perturbation_text": 929,
+    "string_space": 10803
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9039,
+    "esm2": 12775,
+    "ncbi_text": 12862,
+    "perturbation_text": 760,
+    "string_space": 9806
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11512,
+    "esm2": 3470,
+    "ncbi_text": 3501,
+    "perturbation_text": 1057,
+    "string_space": 12424
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4175,
+    "esm2": 10947,
+    "ncbi_text": 11025,
+    "perturbation_text": 361,
+    "string_space": 4419
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15105,
+    "esm2": 10428,
+    "ncbi_text": 10504,
+    "perturbation_text": 1519,
+    "string_space": 16159
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15136,
+    "esm2": 11640,
+    "ncbi_text": 11721,
+    "perturbation_text": 1528,
+    "string_space": 16192
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10009,
+    "esm2": 5089,
+    "ncbi_text": 5128,
+    "perturbation_text": 930,
+    "string_space": 10824
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17153,
+    "esm2": 8891,
+    "ncbi_text": 8964,
+    "perturbation_text": 1741,
+    "string_space": 18341
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13505,
+    "esm2": 13604,
+    "ncbi_text": 13692,
+    "perturbation_text": 1374,
+    "string_space": 14494
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13450,
+    "esm2": 7123,
+    "ncbi_text": 7193,
+    "perturbation_text": 1339,
+    "string_space": 14436
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16924,
+    "esm2": 10290,
+    "ncbi_text": 10365,
+    "perturbation_text": 1707,
+    "string_space": 18100
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7,
+    "esm2": 5346,
+    "ncbi_text": 5386,
+    "perturbation_text": 0,
+    "string_space": 8
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12558,
+    "esm2": 3869,
+    "ncbi_text": 3902,
+    "perturbation_text": 1200,
+    "string_space": 13521
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12500,
+    "esm2": 13329,
+    "ncbi_text": 13417,
+    "perturbation_text": 1193,
+    "string_space": 13463
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8970,
+    "esm2": 2830,
+    "ncbi_text": 2842,
+    "perturbation_text": 741,
+    "string_space": 9736
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9476,
+    "esm2": 11957,
+    "ncbi_text": 12039,
+    "perturbation_text": 852,
+    "string_space": 10246
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6032,
+    "esm2": 1816,
+    "ncbi_text": 1819,
+    "perturbation_text": 527,
+    "string_space": 6535
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6454,
+    "esm2": 6126,
+    "ncbi_text": 6196,
+    "perturbation_text": 566,
+    "string_space": 6985
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9032,
+    "esm2": 6189,
+    "ncbi_text": 6259,
+    "perturbation_text": 757,
+    "string_space": 9799
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13527,
+    "esm2": 5997,
+    "ncbi_text": 6067,
+    "perturbation_text": 1382,
+    "string_space": 14517
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 138,
+    "string_space": 2048
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12963,
+    "esm2": 18354,
+    "ncbi_text": 18496,
+    "perturbation_text": 1250,
+    "string_space": 13932
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13496,
+    "esm2": 4155,
+    "ncbi_text": 4189,
+    "perturbation_text": 1369,
+    "string_space": 14485
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16735,
+    "esm2": 4934,
+    "ncbi_text": 4973,
+    "perturbation_text": 1681,
+    "string_space": 17893
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2583,
+    "esm2": 7013,
+    "ncbi_text": 7083,
+    "perturbation_text": 190,
+    "string_space": 2759
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11994,
+    "esm2": 456,
+    "ncbi_text": 456,
+    "perturbation_text": 1110,
+    "string_space": 12913
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1945,
+    "esm2": 9866,
+    "ncbi_text": 9940,
+    "perturbation_text": 141,
+    "string_space": 2086
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9940,
+    "esm2": 3095,
+    "ncbi_text": 3123,
+    "perturbation_text": 914,
+    "string_space": 10753
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2701,
+    "esm2": 17675,
+    "ncbi_text": 17794,
+    "perturbation_text": 204,
+    "string_space": 2892
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10570,
+    "esm2": 10520,
+    "ncbi_text": 10596,
+    "perturbation_text": 1006,
+    "string_space": 11416
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4335,
+    "esm2": 1253,
+    "ncbi_text": 1253,
+    "perturbation_text": 377,
+    "string_space": 4572
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15095,
+    "esm2": 16082,
+    "ncbi_text": 16187,
+    "perturbation_text": 1517,
+    "string_space": 16148
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 508,
+    "esm2": 10419,
+    "ncbi_text": 10495,
+    "perturbation_text": 31,
+    "string_space": 511
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4739,
+    "esm2": 7910,
+    "ncbi_text": 7983,
+    "perturbation_text": 448,
+    "string_space": 4990
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6440,
+    "esm2": 1999,
+    "ncbi_text": 2003,
+    "perturbation_text": 554,
+    "string_space": 6967
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3949,
+    "esm2": 11233,
+    "ncbi_text": 11314,
+    "perturbation_text": 329,
+    "string_space": 4171
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10215,
+    "esm2": 12208,
+    "ncbi_text": 12291,
+    "perturbation_text": 955,
+    "string_space": 11030
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6808,
+    "esm2": 2145,
+    "ncbi_text": 2153,
+    "perturbation_text": 596,
+    "string_space": 7399
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3492,
+    "esm2": 982,
+    "ncbi_text": 982,
+    "perturbation_text": 280,
+    "string_space": 3662
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5267,
+    "esm2": 1455,
+    "ncbi_text": 1456,
+    "perturbation_text": 492,
+    "string_space": 5747
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15406,
+    "esm2": 4654,
+    "ncbi_text": 4690,
+    "perturbation_text": 1559,
+    "string_space": 16476
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6845,
+    "esm2": 2163,
+    "ncbi_text": 2171,
+    "perturbation_text": 602,
+    "string_space": 7437
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12518,
+    "esm2": 10359,
+    "ncbi_text": 10435,
+    "perturbation_text": 1197,
+    "string_space": 13481
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15926,
+    "esm2": 12702,
+    "ncbi_text": 12789,
+    "perturbation_text": 1615,
+    "string_space": 17042
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4094,
+    "esm2": 1173,
+    "ncbi_text": 1173,
+    "perturbation_text": 349,
+    "string_space": 4336
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11347,
+    "esm2": 6740,
+    "ncbi_text": 6810,
+    "perturbation_text": 1039,
+    "string_space": 12255
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11986,
+    "esm2": 3617,
+    "ncbi_text": 3649,
+    "perturbation_text": 1103,
+    "string_space": 12902
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12240,
+    "esm2": 8940,
+    "ncbi_text": 9013,
+    "perturbation_text": 1149,
+    "string_space": 13184
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11497,
+    "esm2": 3467,
+    "ncbi_text": 3498,
+    "perturbation_text": 1055,
+    "string_space": 12410
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14643,
+    "esm2": 7135,
+    "ncbi_text": 7205,
+    "perturbation_text": 1459,
+    "string_space": 15665
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9463,
+    "esm2": 4140,
+    "ncbi_text": 4174,
+    "perturbation_text": 840,
+    "string_space": 10233
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9486,
+    "esm2": 12082,
+    "ncbi_text": 12165,
+    "perturbation_text": 862,
+    "string_space": 10257
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3022,
+    "esm2": 7978,
+    "ncbi_text": 8051,
+    "perturbation_text": 229,
+    "string_space": 3184
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9422,
+    "esm2": 6509,
+    "ncbi_text": 6579,
+    "perturbation_text": 808,
+    "string_space": 10192
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 456,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2416,
+    "esm2": 7238,
+    "ncbi_text": 7309,
+    "perturbation_text": 175,
+    "string_space": 2590
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12952,
+    "esm2": 13213,
+    "ncbi_text": 13301,
+    "perturbation_text": 1247,
+    "string_space": 13921
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8010,
+    "esm2": 7538,
+    "ncbi_text": 7610,
+    "perturbation_text": 690,
+    "string_space": 8664
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12186,
+    "esm2": 7923,
+    "ncbi_text": 7996,
+    "perturbation_text": 1144,
+    "string_space": 13117
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16532,
+    "esm2": 4328,
+    "ncbi_text": 4363,
+    "perturbation_text": 1662,
+    "string_space": 17674
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11344,
+    "esm2": 6001,
+    "ncbi_text": 6071,
+    "perturbation_text": 1036,
+    "string_space": 12252
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6312,
+    "esm2": 1927,
+    "ncbi_text": 1931,
+    "perturbation_text": 545,
+    "string_space": 6838
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8973,
+    "esm2": 2832,
+    "ncbi_text": 2844,
+    "perturbation_text": 744,
+    "string_space": 9739
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13820,
+    "esm2": 15936,
+    "ncbi_text": 16041,
+    "perturbation_text": 1412,
+    "string_space": 14825
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1164,
+    "esm2": 326,
+    "ncbi_text": 326,
+    "perturbation_text": 64,
+    "string_space": 1191
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5384,
+    "esm2": 1557,
+    "ncbi_text": 1559,
+    "perturbation_text": 498,
+    "string_space": 5865
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15966,
+    "esm2": 8777,
+    "ncbi_text": 8850,
+    "perturbation_text": 1620,
+    "string_space": 17084
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5247,
+    "esm2": 1528,
+    "ncbi_text": 1530,
+    "perturbation_text": 487,
+    "string_space": 5727
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10483,
+    "esm2": 5324,
+    "ncbi_text": 5364,
+    "perturbation_text": 996,
+    "string_space": 11323
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9952,
+    "esm2": 3109,
+    "ncbi_text": 3137,
+    "perturbation_text": 919,
+    "string_space": 10765
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3321,
+    "esm2": 7686,
+    "ncbi_text": 7758,
+    "perturbation_text": 254,
+    "string_space": 3491
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16881,
+    "esm2": 7329,
+    "ncbi_text": 7400,
+    "perturbation_text": 1697,
+    "string_space": 18053
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9438,
+    "esm2": 9568,
+    "ncbi_text": 9642,
+    "perturbation_text": 822,
+    "string_space": 10208
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4886,
+    "esm2": 1446,
+    "ncbi_text": 1446,
+    "perturbation_text": 459,
+    "string_space": 5273
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 451,
+    "esm2": 134,
+    "ncbi_text": 134,
+    "perturbation_text": 29,
+    "string_space": 454
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17249,
+    "esm2": 12703,
+    "ncbi_text": 12790,
+    "perturbation_text": 1763,
+    "string_space": 18462
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1230,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13070,
+    "esm2": 4030,
+    "ncbi_text": 4064,
+    "perturbation_text": 1259,
+    "string_space": 14044
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2895,
+    "esm2": 14020,
+    "ncbi_text": 14109,
+    "perturbation_text": 222,
+    "string_space": 3072
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1626,
+    "esm2": 2010,
+    "ncbi_text": 2014,
+    "perturbation_text": 117,
+    "string_space": 1665
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9808,
+    "esm2": 14073,
+    "ncbi_text": 14162,
+    "perturbation_text": 890,
+    "string_space": 10608
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9181,
+    "esm2": 18240,
+    "ncbi_text": 18374,
+    "perturbation_text": 780,
+    "string_space": 9949
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10015,
+    "esm2": 6006,
+    "ncbi_text": 6076,
+    "perturbation_text": 934,
+    "string_space": 10830
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12930,
+    "esm2": 6598,
+    "ncbi_text": 6668,
+    "perturbation_text": 1240,
+    "string_space": 13899
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3360,
+    "esm2": 943,
+    "ncbi_text": 943,
+    "perturbation_text": 266,
+    "string_space": 3531
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9445,
+    "esm2": 13459,
+    "ncbi_text": 13547,
+    "perturbation_text": 828,
+    "string_space": 10215
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17155,
+    "esm2": 6572,
+    "ncbi_text": 6642,
+    "perturbation_text": 1742,
+    "string_space": 18343
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10381,
+    "esm2": 3239,
+    "ncbi_text": 3267,
+    "perturbation_text": 976,
+    "string_space": 11221
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11092,
+    "esm2": 10090,
+    "ncbi_text": 10165,
+    "perturbation_text": 1021,
+    "string_space": 11999
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7878,
+    "esm2": 12039,
+    "ncbi_text": 12121,
+    "perturbation_text": 686,
+    "string_space": 8531
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14486,
+    "esm2": 11308,
+    "ncbi_text": 11389,
+    "perturbation_text": 1454,
+    "string_space": 15505
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11026,
+    "esm2": 3310,
+    "ncbi_text": 3338,
+    "perturbation_text": 1017,
+    "string_space": 11933
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17129,
+    "esm2": 8594,
+    "ncbi_text": 8667,
+    "perturbation_text": 1734,
+    "string_space": 18317
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13358,
+    "esm2": 15267,
+    "ncbi_text": 15364,
+    "perturbation_text": 1279,
+    "string_space": 14341
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2859,
+    "esm2": 788,
+    "ncbi_text": 788,
+    "perturbation_text": 214,
+    "string_space": 3037
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15368,
+    "esm2": 7382,
+    "ncbi_text": 7453,
+    "perturbation_text": 1551,
+    "string_space": 16438
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3951,
+    "esm2": 10746,
+    "ncbi_text": 10823,
+    "perturbation_text": 330,
+    "string_space": 4173
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1771,
+    "esm2": 15511,
+    "ncbi_text": 15610,
+    "perturbation_text": 133,
+    "string_space": 1854
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17029,
+    "esm2": 9656,
+    "ncbi_text": 9730,
+    "perturbation_text": 1726,
+    "string_space": 18214
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9782,
+    "esm2": 9477,
+    "ncbi_text": 9551,
+    "perturbation_text": 883,
+    "string_space": 10581
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8640,
+    "esm2": 13657,
+    "ncbi_text": 13746,
+    "perturbation_text": 719,
+    "string_space": 9363
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4338,
+    "esm2": 13833,
+    "ncbi_text": 13922,
+    "perturbation_text": 379,
+    "string_space": 4575
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9019,
+    "esm2": 13315,
+    "ncbi_text": 13403,
+    "perturbation_text": 751,
+    "string_space": 9786
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1269,
+    "esm2": 9668,
+    "ncbi_text": 9742,
+    "perturbation_text": 87,
+    "string_space": 1297
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15444,
+    "esm2": 5372,
+    "ncbi_text": 5412,
+    "perturbation_text": 1561,
+    "string_space": 16514
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9030,
+    "esm2": 16331,
+    "ncbi_text": 16438,
+    "perturbation_text": 756,
+    "string_space": 9797
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4998,
+    "esm2": 10837,
+    "ncbi_text": 10915,
+    "perturbation_text": 465,
+    "string_space": 5389
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9778,
+    "esm2": 5397,
+    "ncbi_text": 5437,
+    "perturbation_text": 881,
+    "string_space": 10577
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6618,
+    "esm2": 14139,
+    "ncbi_text": 14228,
+    "perturbation_text": 583,
+    "string_space": 7202
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 307,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7316,
+    "esm2": 14110,
+    "ncbi_text": 14199,
+    "perturbation_text": 632,
+    "string_space": 7935
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16588,
+    "esm2": 9725,
+    "ncbi_text": 9799,
+    "perturbation_text": 1669,
+    "string_space": 17732
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14778,
+    "esm2": 12472,
+    "ncbi_text": 12558,
+    "perturbation_text": 1481,
+    "string_space": 15812
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3378,
+    "esm2": 938,
+    "ncbi_text": 938,
+    "perturbation_text": 271,
+    "string_space": 3549
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 740,
+    "esm2": 9991,
+    "ncbi_text": 10066,
+    "perturbation_text": 47,
+    "string_space": 756
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10493,
+    "esm2": 12588,
+    "ncbi_text": 12674,
+    "perturbation_text": 1001,
+    "string_space": 11333
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 499,
+    "string_space": 5918
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6439,
+    "esm2": 1998,
+    "ncbi_text": 2002,
+    "perturbation_text": 553,
+    "string_space": 6966
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6391,
+    "esm2": 1975,
+    "ncbi_text": 1979,
+    "perturbation_text": 548,
+    "string_space": 6918
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3237,
+    "esm2": 18346,
+    "ncbi_text": 18488,
+    "perturbation_text": 247,
+    "string_space": 3403
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1260,
+    "esm2": 5977,
+    "ncbi_text": 6047,
+    "perturbation_text": 83,
+    "string_space": 1288
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10376,
+    "esm2": 7005,
+    "ncbi_text": 7075,
+    "perturbation_text": 975,
+    "string_space": 11216
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13712,
+    "esm2": 9471,
+    "ncbi_text": 9545,
+    "perturbation_text": 1404,
+    "string_space": 14707
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5007,
+    "esm2": 8074,
+    "ncbi_text": 8147,
+    "perturbation_text": 469,
+    "string_space": 5398
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13200,
+    "esm2": 10846,
+    "ncbi_text": 10924,
+    "perturbation_text": 1266,
+    "string_space": 14183
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17159,
+    "esm2": 12952,
+    "ncbi_text": 13040,
+    "perturbation_text": 1744,
+    "string_space": 18348
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 130,
+    "string_space": 1786
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13069,
+    "esm2": 4029,
+    "ncbi_text": 4063,
+    "perturbation_text": 1258,
+    "string_space": 14043
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12153,
+    "esm2": 3672,
+    "ncbi_text": 3704,
+    "perturbation_text": 1137,
+    "string_space": 13083
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3189,
+    "esm2": 883,
+    "ncbi_text": 883,
+    "perturbation_text": 240,
+    "string_space": 3353
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2412,
+    "esm2": 7831,
+    "ncbi_text": 7904,
+    "perturbation_text": 172,
+    "string_space": 2586
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 892,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11219,
+    "esm2": 3365,
+    "ncbi_text": 3393,
+    "perturbation_text": 1028,
+    "string_space": 12126
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3905,
+    "esm2": 1153,
+    "ncbi_text": 1153,
+    "perturbation_text": 312,
+    "string_space": 4122
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2711,
+    "esm2": 7855,
+    "ncbi_text": 7928,
+    "perturbation_text": 205,
+    "string_space": 2901
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13485,
+    "esm2": 4149,
+    "ncbi_text": 4183,
+    "perturbation_text": 1368,
+    "string_space": 14474
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1259,
+    "esm2": 365,
+    "ncbi_text": 365,
+    "perturbation_text": 82,
+    "string_space": 1287
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9092,
+    "esm2": 11590,
+    "ncbi_text": 11671,
+    "perturbation_text": 772,
+    "string_space": 9858
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17633,
+    "esm2": 7205,
+    "ncbi_text": 7275,
+    "perturbation_text": 1822,
+    "string_space": 18867
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13874,
+    "esm2": 13024,
+    "ncbi_text": 13112,
+    "perturbation_text": 1423,
+    "string_space": 14879
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13278,
+    "esm2": 6338,
+    "ncbi_text": 6408,
+    "perturbation_text": 1270,
+    "string_space": 14259
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7820,
+    "esm2": 6620,
+    "ncbi_text": 6690,
+    "perturbation_text": 681,
+    "string_space": 8473
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14498,
+    "esm2": 10599,
+    "ncbi_text": 10675,
+    "perturbation_text": 1456,
+    "string_space": 15517
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5986,
+    "esm2": 9816,
+    "ncbi_text": 9890,
+    "perturbation_text": 524,
+    "string_space": 6488
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13345,
+    "esm2": 5708,
+    "ncbi_text": 5776,
+    "perturbation_text": 1277,
+    "string_space": 14327
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5955,
+    "esm2": 6220,
+    "ncbi_text": 6290,
+    "perturbation_text": 522,
+    "string_space": 6453
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6614,
+    "esm2": 10266,
+    "ncbi_text": 10341,
+    "perturbation_text": 581,
+    "string_space": 7198
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12182,
+    "esm2": 3693,
+    "ncbi_text": 3725,
+    "perturbation_text": 1143,
+    "string_space": 13113
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17113,
+    "esm2": 8560,
+    "ncbi_text": 8633,
+    "perturbation_text": 1732,
+    "string_space": 18301
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12482,
+    "esm2": 3840,
+    "ncbi_text": 3873,
+    "perturbation_text": 1184,
+    "string_space": 13445
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3909,
+    "esm2": 13443,
+    "ncbi_text": 13531,
+    "perturbation_text": 316,
+    "string_space": 4126
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7043,
+    "esm2": 6735,
+    "ncbi_text": 6805,
+    "perturbation_text": 623,
+    "string_space": 7650
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2694,
+    "esm2": 10891,
+    "ncbi_text": 10969,
+    "perturbation_text": 202,
+    "string_space": 2880
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6059,
+    "esm2": 9544,
+    "ncbi_text": 9618,
+    "perturbation_text": 531,
+    "string_space": 6563
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3831,
+    "esm2": 5267,
+    "ncbi_text": 5306,
+    "perturbation_text": 306,
+    "string_space": 4044
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10231,
+    "esm2": 6057,
+    "ncbi_text": 6127,
+    "perturbation_text": 963,
+    "string_space": 11046
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5933,
+    "esm2": 13772,
+    "ncbi_text": 13861,
+    "perturbation_text": 520,
+    "string_space": 6432
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3974,
+    "esm2": 1167,
+    "ncbi_text": 1167,
+    "perturbation_text": 341,
+    "string_space": 4197
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 3,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9421,
+    "esm2": 9104,
+    "ncbi_text": 9177,
+    "perturbation_text": 807,
+    "string_space": 10191
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12431,
+    "esm2": 9239,
+    "ncbi_text": 9312,
+    "perturbation_text": 1170,
+    "string_space": 13393
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12776,
+    "esm2": 3946,
+    "ncbi_text": 3980,
+    "perturbation_text": 1216,
+    "string_space": 13740
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5920,
+    "esm2": 9326,
+    "ncbi_text": 9399,
+    "perturbation_text": 513,
+    "string_space": 6419
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17151,
+    "esm2": 5033,
+    "ncbi_text": 5072,
+    "perturbation_text": 1739,
+    "string_space": 18338
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6457,
+    "esm2": 14217,
+    "ncbi_text": 14308,
+    "perturbation_text": 569,
+    "string_space": 6988
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8719,
+    "esm2": 7042,
+    "ncbi_text": 7112,
+    "perturbation_text": 723,
+    "string_space": 9469
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14852,
+    "esm2": 4505,
+    "ncbi_text": 4541,
+    "perturbation_text": 1501,
+    "string_space": 15886
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3153,
+    "esm2": 9850,
+    "ncbi_text": 9924,
+    "perturbation_text": 236,
+    "string_space": 3316
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14236,
+    "esm2": 5290,
+    "ncbi_text": 5329,
+    "perturbation_text": 1449,
+    "string_space": 15247
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2893,
+    "esm2": 9731,
+    "ncbi_text": 9805,
+    "perturbation_text": 220,
+    "string_space": 3070
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1623,
+    "esm2": 7375,
+    "ncbi_text": 7446,
+    "perturbation_text": 116,
+    "string_space": 1662
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4653,
+    "esm2": 1362,
+    "ncbi_text": 1362,
+    "perturbation_text": 418,
+    "string_space": 4900
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4679,
+    "esm2": 1370,
+    "ncbi_text": 1370,
+    "perturbation_text": 433,
+    "string_space": 4928
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9028,
+    "esm2": 6208,
+    "ncbi_text": 6278,
+    "perturbation_text": 755,
+    "string_space": 9795
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10010,
+    "esm2": 8525,
+    "ncbi_text": 8598,
+    "perturbation_text": 931,
+    "string_space": 10825
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9871,
+    "esm2": 10235,
+    "ncbi_text": 10310,
+    "perturbation_text": 901,
+    "string_space": 10684
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12055,
+    "esm2": 3642,
+    "ncbi_text": 3674,
+    "perturbation_text": 1120,
+    "string_space": 12977
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10222,
+    "esm2": 8530,
+    "ncbi_text": 8603,
+    "perturbation_text": 957,
+    "string_space": 11037
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9212,
+    "esm2": 10006,
+    "ncbi_text": 10081,
+    "perturbation_text": 781,
+    "string_space": 9980
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3844,
+    "esm2": 7396,
+    "ncbi_text": 7467,
+    "perturbation_text": 309,
+    "string_space": 4061
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7346,
+    "esm2": 13037,
+    "ncbi_text": 13125,
+    "perturbation_text": 637,
+    "string_space": 7966
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9423,
+    "esm2": 9424,
+    "ncbi_text": 9498,
+    "perturbation_text": 809,
+    "string_space": 10193
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14214,
+    "esm2": 16423,
+    "ncbi_text": 16531,
+    "perturbation_text": 1446,
+    "string_space": 15227
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1674,
+    "esm2": 13976,
+    "ncbi_text": 14065,
+    "perturbation_text": 123,
+    "string_space": 1712
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3935,
+    "esm2": 1162,
+    "ncbi_text": 1162,
+    "perturbation_text": 319,
+    "string_space": 4153
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 110,
+    "esm2": 9157,
+    "ncbi_text": 9230,
+    "perturbation_text": 12,
+    "string_space": 115
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12019,
+    "esm2": 6883,
+    "ncbi_text": 6953,
+    "perturbation_text": 1119,
+    "string_space": 12940
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4139,
+    "esm2": 1203,
+    "ncbi_text": 1203,
+    "perturbation_text": 359,
+    "string_space": 4383
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16734,
+    "esm2": 6759,
+    "ncbi_text": 6829,
+    "perturbation_text": 1680,
+    "string_space": 17892
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8974,
+    "esm2": 2833,
+    "ncbi_text": 2845,
+    "perturbation_text": 745,
+    "string_space": 9740
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12174,
+    "esm2": 3687,
+    "ncbi_text": 3719,
+    "perturbation_text": 1141,
+    "string_space": 13104
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13262,
+    "esm2": 5220,
+    "ncbi_text": 5259,
+    "perturbation_text": 1269,
+    "string_space": 14243
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11955,
+    "esm2": 7243,
+    "ncbi_text": 7314,
+    "perturbation_text": 1089,
+    "string_space": 12873
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5857,
+    "esm2": 5707,
+    "ncbi_text": 5775,
+    "perturbation_text": 511,
+    "string_space": 6352
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14356,
+    "esm2": 3482,
+    "ncbi_text": 3513,
+    "perturbation_text": 1451,
+    "string_space": 15371
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13473,
+    "esm2": 4172,
+    "ncbi_text": 4206,
+    "perturbation_text": 1358,
+    "string_space": 14460
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15922,
+    "esm2": 11313,
+    "ncbi_text": 11394,
+    "perturbation_text": 1611,
+    "string_space": 17038
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16882,
+    "esm2": 7016,
+    "ncbi_text": 7086,
+    "perturbation_text": 1698,
+    "string_space": 18054
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": 4124,
+    "ncbi_text": 4158,
+    "perturbation_text": 1310,
+    "string_space": 14399
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8910,
+    "esm2": 2808,
+    "ncbi_text": 2820,
+    "perturbation_text": 731,
+    "string_space": 9672
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7384,
+    "esm2": 12116,
+    "ncbi_text": 12199,
+    "perturbation_text": 648,
+    "string_space": 8005
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6393,
+    "esm2": 13127,
+    "ncbi_text": 13215,
+    "perturbation_text": 549,
+    "string_space": 6920
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17602,
+    "esm2": 7722,
+    "ncbi_text": 7794,
+    "perturbation_text": 1815,
+    "string_space": 18836
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1581,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1853,
+    "string_space": 19634
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8617,
+    "esm2": 9830,
+    "ncbi_text": 9904,
+    "perturbation_text": 718,
+    "string_space": 9340
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15264,
+    "esm2": 4366,
+    "ncbi_text": 4401,
+    "perturbation_text": 1543,
+    "string_space": 16332
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13373,
+    "esm2": 4092,
+    "ncbi_text": 4126,
+    "perturbation_text": 1281,
+    "string_space": 14356
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 637,
+    "esm2": 8477,
+    "ncbi_text": 8550,
+    "perturbation_text": 40,
+    "string_space": 649
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11447,
+    "esm2": 8874,
+    "ncbi_text": 8947,
+    "perturbation_text": 1044,
+    "string_space": 12358
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9090,
+    "esm2": 2868,
+    "ncbi_text": 2881,
+    "perturbation_text": 771,
+    "string_space": 9856
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3971,
+    "esm2": 11568,
+    "ncbi_text": 11649,
+    "perturbation_text": 338,
+    "string_space": 4193
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7116,
+    "esm2": 7146,
+    "ncbi_text": 7216,
+    "perturbation_text": 628,
+    "string_space": 7725
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15652,
+    "esm2": 827,
+    "ncbi_text": 827,
+    "perturbation_text": 1585,
+    "string_space": 16746
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13468,
+    "esm2": 13991,
+    "ncbi_text": 14080,
+    "perturbation_text": 1353,
+    "string_space": 14455
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14787,
+    "esm2": 6187,
+    "ncbi_text": 6257,
+    "perturbation_text": 1486,
+    "string_space": 15821
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4709,
+    "esm2": 5370,
+    "ncbi_text": 5410,
+    "perturbation_text": 439,
+    "string_space": 4956
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11889,
+    "esm2": 7645,
+    "ncbi_text": 7717,
+    "perturbation_text": 1077,
+    "string_space": 12803
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8195,
+    "esm2": 17847,
+    "ncbi_text": 17970,
+    "perturbation_text": 696,
+    "string_space": 8866
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9868,
+    "esm2": 6610,
+    "ncbi_text": 6680,
+    "perturbation_text": 898,
+    "string_space": 10681
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11339,
+    "esm2": 7846,
+    "ncbi_text": 7919,
+    "perturbation_text": 1034,
+    "string_space": 12247
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13463,
+    "esm2": 4164,
+    "ncbi_text": 4198,
+    "perturbation_text": 1348,
+    "string_space": 14450
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9478,
+    "esm2": 7941,
+    "ncbi_text": 8014,
+    "perturbation_text": 854,
+    "string_space": 10248
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13460,
+    "esm2": 4161,
+    "ncbi_text": 4195,
+    "perturbation_text": 1345,
+    "string_space": 14447
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2894,
+    "esm2": 12382,
+    "ncbi_text": 12467,
+    "perturbation_text": 221,
+    "string_space": 3071
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11920,
+    "esm2": 11135,
+    "ncbi_text": 11214,
+    "perturbation_text": 1082,
+    "string_space": 12837
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9807,
+    "esm2": 5828,
+    "ncbi_text": 5896,
+    "perturbation_text": 889,
+    "string_space": 10607
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11995,
+    "esm2": 10792,
+    "ncbi_text": 10869,
+    "perturbation_text": 1111,
+    "string_space": 12914
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13072,
+    "esm2": 4032,
+    "ncbi_text": 4066,
+    "perturbation_text": 1261,
+    "string_space": 14046
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3733,
+    "esm2": 9959,
+    "ncbi_text": 10034,
+    "perturbation_text": 302,
+    "string_space": 3946
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16075,
+    "esm2": 7423,
+    "ncbi_text": 7495,
+    "perturbation_text": 1633,
+    "string_space": 17197
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15473,
+    "esm2": 13852,
+    "ncbi_text": 13941,
+    "perturbation_text": 1562,
+    "string_space": 16544
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3910,
+    "esm2": 7223,
+    "ncbi_text": 7293,
+    "perturbation_text": 317,
+    "string_space": 4127
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12703,
+    "esm2": 7821,
+    "ncbi_text": 7894,
+    "perturbation_text": 1211,
+    "string_space": 13665
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15987,
+    "esm2": 10295,
+    "ncbi_text": 10370,
+    "perturbation_text": 1627,
+    "string_space": 17107
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5011,
+    "esm2": 3590,
+    "ncbi_text": 3622,
+    "perturbation_text": 471,
+    "string_space": 5402
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5930,
+    "esm2": 1777,
+    "ncbi_text": 1780,
+    "perturbation_text": 519,
+    "string_space": 6429
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15975,
+    "esm2": 1186,
+    "ncbi_text": 1186,
+    "perturbation_text": 1624,
+    "string_space": 17094
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12132,
+    "esm2": 3665,
+    "ncbi_text": 3697,
+    "perturbation_text": 1134,
+    "string_space": 13061
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15162,
+    "esm2": 9525,
+    "ncbi_text": 9599,
+    "perturbation_text": 1536,
+    "string_space": 16219
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12748,
+    "esm2": 3934,
+    "ncbi_text": 3968,
+    "perturbation_text": 1212,
+    "string_space": 13710
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11493,
+    "esm2": 3463,
+    "ncbi_text": 3494,
+    "perturbation_text": 1054,
+    "string_space": 12403
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8616,
+    "esm2": 7580,
+    "ncbi_text": 7652,
+    "perturbation_text": 717,
+    "string_space": 9339
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2843,
+    "esm2": 5380,
+    "ncbi_text": 5420,
+    "perturbation_text": 209,
+    "string_space": 3022
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1798,
+    "string_space": 18693
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4732,
+    "esm2": 10529,
+    "ncbi_text": 10605,
+    "perturbation_text": 443,
+    "string_space": 4983
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13446,
+    "esm2": 12584,
+    "ncbi_text": 12670,
+    "perturbation_text": 1337,
+    "string_space": 14432
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8513,
+    "esm2": 6779,
+    "ncbi_text": 6849,
+    "perturbation_text": 708,
+    "string_space": 9231
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3959,
+    "esm2": 9688,
+    "ncbi_text": 9762,
+    "perturbation_text": 332,
+    "string_space": 4181
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9477,
+    "esm2": 12077,
+    "ncbi_text": 12160,
+    "perturbation_text": 853,
+    "string_space": 10247
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1698,
+    "esm2": 487,
+    "ncbi_text": 487,
+    "perturbation_text": 129,
+    "string_space": 1737
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15164,
+    "esm2": 4584,
+    "ncbi_text": 4620,
+    "perturbation_text": 1537,
+    "string_space": 16221
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13868,
+    "esm2": 8234,
+    "ncbi_text": 8307,
+    "perturbation_text": 1420,
+    "string_space": 14873
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8613,
+    "esm2": 8983,
+    "ncbi_text": 9056,
+    "perturbation_text": 714,
+    "string_space": 9336
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1761,
+    "esm2": 16898,
+    "ncbi_text": 17011,
+    "perturbation_text": 131,
+    "string_space": 1838
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4318,
+    "esm2": 7747,
+    "ncbi_text": 7820,
+    "perturbation_text": 374,
+    "string_space": 4556
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6999,
+    "esm2": 2255,
+    "ncbi_text": 2263,
+    "perturbation_text": 617,
+    "string_space": 7604
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16985,
+    "esm2": 4993,
+    "ncbi_text": 5032,
+    "perturbation_text": 1718,
+    "string_space": 18169
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3683,
+    "esm2": 15327,
+    "ncbi_text": 15424,
+    "perturbation_text": 299,
+    "string_space": 3888
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1165,
+    "esm2": 7726,
+    "ncbi_text": 7798,
+    "perturbation_text": 65,
+    "string_space": 1192
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17226,
+    "esm2": 5393,
+    "ncbi_text": 5433,
+    "perturbation_text": 1753,
+    "string_space": 18439
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9443,
+    "esm2": 12084,
+    "ncbi_text": 12167,
+    "perturbation_text": 826,
+    "string_space": 10213
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7345,
+    "esm2": 10085,
+    "ncbi_text": 10160,
+    "perturbation_text": 636,
+    "string_space": 7965
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13681,
+    "esm2": 6912,
+    "ncbi_text": 6982,
+    "perturbation_text": 1397,
+    "string_space": 14677
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2891,
+    "esm2": 14921,
+    "ncbi_text": 15018,
+    "perturbation_text": 219,
+    "string_space": 3068
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9295,
+    "esm2": 11887,
+    "ncbi_text": 11969,
+    "perturbation_text": 790,
+    "string_space": 10062
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6412,
+    "esm2": 1980,
+    "ncbi_text": 1984,
+    "perturbation_text": 551,
+    "string_space": 6939
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16823,
+    "esm2": 4947,
+    "ncbi_text": 4986,
+    "perturbation_text": 1686,
+    "string_space": 17994
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17150,
+    "esm2": 5032,
+    "ncbi_text": 5071,
+    "perturbation_text": 1738,
+    "string_space": 18337
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11341,
+    "esm2": 3393,
+    "ncbi_text": 3421,
+    "perturbation_text": 1035,
+    "string_space": 12249
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15809,
+    "esm2": 10225,
+    "ncbi_text": 10300,
+    "perturbation_text": 1599,
+    "string_space": 16915
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 880,
+    "string_space": 10576
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7376,
+    "esm2": 8683,
+    "ncbi_text": 8756,
+    "perturbation_text": 641,
+    "string_space": 7998
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13071,
+    "esm2": 4031,
+    "ncbi_text": 4065,
+    "perturbation_text": 1260,
+    "string_space": 14045
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4724,
+    "esm2": 12038,
+    "ncbi_text": 12120,
+    "perturbation_text": 442,
+    "string_space": 4975
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3871,
+    "esm2": 10883,
+    "ncbi_text": 10961,
+    "perturbation_text": 311,
+    "string_space": 4088
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4956,
+    "esm2": 1462,
+    "ncbi_text": 1464,
+    "perturbation_text": 462,
+    "string_space": 5347
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16487,
+    "esm2": 14234,
+    "ncbi_text": 14325,
+    "perturbation_text": 1655,
+    "string_space": 17620
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2899,
+    "esm2": 8841,
+    "ncbi_text": 8914,
+    "perturbation_text": 223,
+    "string_space": 3077
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9799,
+    "esm2": 3064,
+    "ncbi_text": 3092,
+    "perturbation_text": 888,
+    "string_space": 10598
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9440,
+    "esm2": 9956,
+    "ncbi_text": 10030,
+    "perturbation_text": 824,
+    "string_space": 10210
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12078,
+    "esm2": 3652,
+    "ncbi_text": 3684,
+    "perturbation_text": 1123,
+    "string_space": 13001
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9431,
+    "esm2": 7631,
+    "ncbi_text": 7703,
+    "perturbation_text": 816,
+    "string_space": 10201
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9299,
+    "esm2": 2934,
+    "ncbi_text": 2947,
+    "perturbation_text": 792,
+    "string_space": 10066
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9268,
+    "esm2": 14143,
+    "ncbi_text": 14232,
+    "perturbation_text": 789,
+    "string_space": 10035
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13830,
+    "esm2": 4296,
+    "ncbi_text": 4330,
+    "perturbation_text": 1415,
+    "string_space": 14835
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14800,
+    "esm2": 4497,
+    "ncbi_text": 4533,
+    "perturbation_text": 1497,
+    "string_space": 15834
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10294,
+    "esm2": 6965,
+    "ncbi_text": 7035,
+    "perturbation_text": 972,
+    "string_space": 11132
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11919,
+    "esm2": 3597,
+    "ncbi_text": 3629,
+    "perturbation_text": 1081,
+    "string_space": 12836
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8946,
+    "esm2": 5698,
+    "ncbi_text": 5766,
+    "perturbation_text": 737,
+    "string_space": 9712
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9493,
+    "esm2": 9499,
+    "ncbi_text": 9573,
+    "perturbation_text": 865,
+    "string_space": 10264
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5695,
+    "esm2": 1650,
+    "ncbi_text": 1652,
+    "perturbation_text": 504,
+    "string_space": 6181
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11459,
+    "esm2": 18917,
+    "ncbi_text": 19133,
+    "perturbation_text": 1046,
+    "string_space": 12370
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 18373,
+    "esm2": 515,
+    "ncbi_text": 515,
+    "perturbation_text": 1850,
+    "string_space": 19631
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4647,
+    "esm2": 5834,
+    "ncbi_text": 5902,
+    "perturbation_text": 413,
+    "string_space": 4894
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2392,
+    "esm2": 6454,
+    "ncbi_text": 6524,
+    "perturbation_text": 168,
+    "string_space": 2566
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11625,
+    "esm2": 3507,
+    "ncbi_text": 3538,
+    "perturbation_text": 1069,
+    "string_space": 12535
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17433,
+    "esm2": 10827,
+    "ncbi_text": 10905,
+    "perturbation_text": 1787,
+    "string_space": 18657
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4250,
+    "esm2": 10478,
+    "ncbi_text": 10554,
+    "perturbation_text": 365,
+    "string_space": 4487
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14786,
+    "esm2": 7507,
+    "ncbi_text": 7579,
+    "perturbation_text": 1485,
+    "string_space": 15820
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2415,
+    "esm2": 7139,
+    "ncbi_text": 7209,
+    "perturbation_text": 174,
+    "string_space": 2589
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16949,
+    "esm2": 5918,
+    "ncbi_text": 5988,
+    "perturbation_text": 1712,
+    "string_space": 18133
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11534,
+    "esm2": 6249,
+    "ncbi_text": 6319,
+    "perturbation_text": 1060,
+    "string_space": 12446
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16457,
+    "esm2": 4884,
+    "ncbi_text": 4923,
+    "perturbation_text": 1648,
+    "string_space": 17591
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10238,
+    "esm2": 9720,
+    "ncbi_text": 9794,
+    "perturbation_text": 967,
+    "string_space": 11054
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9945,
+    "esm2": 8523,
+    "ncbi_text": 8596,
+    "perturbation_text": 916,
+    "string_space": 10758
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2164,
+    "esm2": 12563,
+    "ncbi_text": 12649,
+    "perturbation_text": 152,
+    "string_space": 2312
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1781,
+    "esm2": 7025,
+    "ncbi_text": 7095,
+    "perturbation_text": 135,
+    "string_space": 1869
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8796,
+    "esm2": 5286,
+    "ncbi_text": 5325,
+    "perturbation_text": 727,
+    "string_space": 9556
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 18390,
+    "esm2": 6184,
+    "ncbi_text": 6254,
+    "perturbation_text": 1854,
+    "string_space": 19649
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13378,
+    "esm2": 12562,
+    "ncbi_text": 12648,
+    "perturbation_text": 1285,
+    "string_space": 14361
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15316,
+    "esm2": 7594,
+    "ncbi_text": 7666,
+    "perturbation_text": 1544,
+    "string_space": 16387
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13479,
+    "esm2": 4144,
+    "ncbi_text": 4178,
+    "perturbation_text": 1364,
+    "string_space": 14468
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 25,
+    "esm2": 11739,
+    "ncbi_text": 11820,
+    "perturbation_text": 5,
+    "string_space": 26
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14034,
+    "esm2": 4327,
+    "ncbi_text": 4362,
+    "perturbation_text": 1440,
+    "string_space": 15043
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14809,
+    "esm2": 6734,
+    "ncbi_text": 6804,
+    "perturbation_text": 1499,
+    "string_space": 15843
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12554,
+    "esm2": 3865,
+    "ncbi_text": 3898,
+    "perturbation_text": 1199,
+    "string_space": 13517
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12921,
+    "esm2": 5394,
+    "ncbi_text": 5434,
+    "perturbation_text": 1236,
+    "string_space": 13889
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2411,
+    "esm2": 7140,
+    "ncbi_text": 7210,
+    "perturbation_text": 171,
+    "string_space": 2585
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3822,
+    "esm2": 1125,
+    "ncbi_text": 1125,
+    "perturbation_text": 305,
+    "string_space": 4035
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17443,
+    "esm2": 7361,
+    "ncbi_text": 7432,
+    "perturbation_text": 1790,
+    "string_space": 18667
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8008,
+    "esm2": 12109,
+    "ncbi_text": 12192,
+    "perturbation_text": 689,
+    "string_space": 8662
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9472,
+    "esm2": 9998,
+    "ncbi_text": 10073,
+    "perturbation_text": 848,
+    "string_space": 10242
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3592,
+    "esm2": 1043,
+    "ncbi_text": 1043,
+    "perturbation_text": 287,
+    "string_space": 3769
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3327,
+    "esm2": 9488,
+    "ncbi_text": 9562,
+    "perturbation_text": 257,
+    "string_space": 3497
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13472,
+    "esm2": 4171,
+    "ncbi_text": 4205,
+    "perturbation_text": 1357,
+    "string_space": 14459
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8194,
+    "esm2": 5645,
+    "ncbi_text": 5712,
+    "perturbation_text": 695,
+    "string_space": 8865
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9533,
+    "esm2": 9854,
+    "ncbi_text": 9928,
+    "perturbation_text": 867,
+    "string_space": 10308
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15117,
+    "esm2": 15709,
+    "ncbi_text": 15809,
+    "perturbation_text": 1521,
+    "string_space": 16171
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9430,
+    "esm2": 7138,
+    "ncbi_text": 7208,
+    "perturbation_text": 815,
+    "string_space": 10200
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2846,
+    "esm2": 14521,
+    "ncbi_text": 14614,
+    "perturbation_text": 210,
+    "string_space": 3025
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5014,
+    "esm2": 10036,
+    "ncbi_text": 10111,
+    "perturbation_text": 474,
+    "string_space": 5405
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3968,
+    "esm2": 7498,
+    "ncbi_text": 7570,
+    "perturbation_text": 337,
+    "string_space": 4190
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9938,
+    "esm2": 3093,
+    "ncbi_text": 3121,
+    "perturbation_text": 913,
+    "string_space": 10751
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16235,
+    "esm2": 518,
+    "ncbi_text": 518,
+    "perturbation_text": 1639,
+    "string_space": 17369
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11076,
+    "esm2": 5353,
+    "ncbi_text": 5393,
+    "perturbation_text": 1020,
+    "string_space": 11983
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7041,
+    "esm2": 2283,
+    "ncbi_text": 2291,
+    "perturbation_text": 622,
+    "string_space": 7648
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9426,
+    "esm2": 9118,
+    "ncbi_text": 9191,
+    "perturbation_text": 811,
+    "string_space": 10196
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13812,
+    "esm2": 10445,
+    "ncbi_text": 10521,
+    "perturbation_text": 1411,
+    "string_space": 14817
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6987,
+    "esm2": 4912,
+    "ncbi_text": 4951,
+    "perturbation_text": 613,
+    "string_space": 7589
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 227,
+    "esm2": 11956,
+    "ncbi_text": 12038,
+    "perturbation_text": 20,
+    "string_space": 229
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13420,
+    "esm2": 7632,
+    "ncbi_text": 7704,
+    "perturbation_text": 1315,
+    "string_space": 14405
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16989,
+    "esm2": 4994,
+    "ncbi_text": 5033,
+    "perturbation_text": 1720,
+    "string_space": 18173
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13339,
+    "esm2": 5908,
+    "ncbi_text": 5978,
+    "perturbation_text": 1275,
+    "string_space": 14321
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17013,
+    "esm2": 11696,
+    "ncbi_text": 11777,
+    "perturbation_text": 1723,
+    "string_space": 18198
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1272,
+    "esm2": 6106,
+    "ncbi_text": 6176,
+    "perturbation_text": 89,
+    "string_space": 1300
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3340,
+    "esm2": 9469,
+    "ncbi_text": 9543,
+    "perturbation_text": 262,
+    "string_space": 3510
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1209,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5985,
+    "esm2": 6539,
+    "ncbi_text": 6609,
+    "perturbation_text": 523,
+    "string_space": 6487
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3678,
+    "esm2": 9727,
+    "ncbi_text": 9801,
+    "perturbation_text": 296,
+    "string_space": 3883
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 642,
+    "esm2": 9691,
+    "ncbi_text": 9765,
+    "perturbation_text": 42,
+    "string_space": 654
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16471,
+    "esm2": 9038,
+    "ncbi_text": 9111,
+    "perturbation_text": 1652,
+    "string_space": 17604
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16446,
+    "esm2": 6511,
+    "ncbi_text": 6581,
+    "perturbation_text": 1645,
+    "string_space": 17580
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11335,
+    "esm2": 7700,
+    "ncbi_text": 7772,
+    "perturbation_text": 1033,
+    "string_space": 12243
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4501,
+    "esm2": 1312,
+    "ncbi_text": 1312,
+    "perturbation_text": 396,
+    "string_space": 4736
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11127,
+    "esm2": 9397,
+    "ncbi_text": 9471,
+    "perturbation_text": 1025,
+    "string_space": 12032
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17174,
+    "esm2": 5967,
+    "ncbi_text": 6037,
+    "perturbation_text": 1747,
+    "string_space": 18363
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4646,
+    "esm2": 5835,
+    "ncbi_text": 5903,
+    "perturbation_text": 412,
+    "string_space": 4893
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12335,
+    "esm2": 5583,
+    "ncbi_text": 5650,
+    "perturbation_text": 1158,
+    "string_space": 13280
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4296,
+    "esm2": 9286,
+    "ncbi_text": 9359,
+    "perturbation_text": 372,
+    "string_space": 4534
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3939,
+    "esm2": 1164,
+    "ncbi_text": 1164,
+    "perturbation_text": 320,
+    "string_space": 4160
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10484,
+    "esm2": 14934,
+    "ncbi_text": 15031,
+    "perturbation_text": 997,
+    "string_space": 11324
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17347,
+    "esm2": 15137,
+    "ncbi_text": 15234,
+    "perturbation_text": 1776,
+    "string_space": 18569
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16709,
+    "esm2": 10174,
+    "ncbi_text": 10249,
+    "perturbation_text": 1675,
+    "string_space": 17867
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6616,
+    "esm2": 10157,
+    "ncbi_text": 10232,
+    "perturbation_text": 582,
+    "string_space": 7200
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13520,
+    "esm2": 5591,
+    "ncbi_text": 5658,
+    "perturbation_text": 1378,
+    "string_space": 14510
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12492,
+    "esm2": 3841,
+    "ncbi_text": 3874,
+    "perturbation_text": 1189,
+    "string_space": 13455
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3133,
+    "esm2": 863,
+    "ncbi_text": 863,
+    "perturbation_text": 234,
+    "string_space": 3298
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6443,
+    "esm2": 2002,
+    "ncbi_text": 2006,
+    "perturbation_text": 557,
+    "string_space": 6970
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13695,
+    "esm2": 10274,
+    "ncbi_text": 10349,
+    "perturbation_text": 1400,
+    "string_space": 14691
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17341,
+    "esm2": 9835,
+    "ncbi_text": 9909,
+    "perturbation_text": 1773,
+    "string_space": 18563
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1312,
+    "esm2": 10325,
+    "ncbi_text": 10401,
+    "perturbation_text": 95,
+    "string_space": 1342
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7306,
+    "esm2": 2404,
+    "ncbi_text": 2414,
+    "perturbation_text": 630,
+    "string_space": 7925
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17023,
+    "esm2": 11126,
+    "ncbi_text": 11205,
+    "perturbation_text": 1724,
+    "string_space": 18208
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4649,
+    "esm2": 5836,
+    "ncbi_text": 5904,
+    "perturbation_text": 415,
+    "string_space": 4896
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9481,
+    "esm2": 6875,
+    "ncbi_text": 6945,
+    "perturbation_text": 857,
+    "string_space": 10251
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16833,
+    "esm2": 5501,
+    "ncbi_text": 5568,
+    "perturbation_text": 1687,
+    "string_space": 18003
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4463,
+    "esm2": 1235,
+    "ncbi_text": 1235,
+    "perturbation_text": 391,
+    "string_space": 4704
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1846,
+    "string_space": 19523
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": 4175,
+    "ncbi_text": 4209,
+    "perturbation_text": 1361,
+    "string_space": 14463
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3533,
+    "esm2": 1004,
+    "ncbi_text": 1004,
+    "perturbation_text": 282,
+    "string_space": 3706
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13416,
+    "esm2": 4121,
+    "ncbi_text": 4155,
+    "perturbation_text": 1311,
+    "string_space": 14401
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11959,
+    "esm2": 3606,
+    "ncbi_text": 3638,
+    "perturbation_text": 1090,
+    "string_space": 12877
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3427,
+    "esm2": 9832,
+    "ncbi_text": 9906,
+    "perturbation_text": 276,
+    "string_space": 3597
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12567,
+    "esm2": 14358,
+    "ncbi_text": 14449,
+    "perturbation_text": 1201,
+    "string_space": 13530
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15898,
+    "esm2": 11327,
+    "ncbi_text": 11408,
+    "perturbation_text": 1608,
+    "string_space": 17012
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15073,
+    "esm2": 13183,
+    "ncbi_text": 13271,
+    "perturbation_text": 1515,
+    "string_space": 16126
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5186,
+    "esm2": 8592,
+    "ncbi_text": 8665,
+    "perturbation_text": 484,
+    "string_space": 5637
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12782,
+    "esm2": 3950,
+    "ncbi_text": 3984,
+    "perturbation_text": 1220,
+    "string_space": 13746
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1253,
+    "esm2": 371,
+    "ncbi_text": 371,
+    "perturbation_text": 79,
+    "string_space": 1280
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1614,
+    "esm2": 467,
+    "ncbi_text": 467,
+    "perturbation_text": 113,
+    "string_space": 1653
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8446,
+    "esm2": 6149,
+    "ncbi_text": 6219,
+    "perturbation_text": 705,
+    "string_space": 9161
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1214,
+    "esm2": 332,
+    "ncbi_text": 332,
+    "perturbation_text": 69,
+    "string_space": 1240
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12259,
+    "esm2": 3709,
+    "ncbi_text": 3742,
+    "perturbation_text": 1152,
+    "string_space": 13204
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14585,
+    "esm2": 5362,
+    "ncbi_text": 5402,
+    "perturbation_text": 1457,
+    "string_space": 15604
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17747,
+    "esm2": 13745,
+    "ncbi_text": 13834,
+    "perturbation_text": 1833,
+    "string_space": 18987
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17429,
+    "esm2": 7592,
+    "ncbi_text": 7664,
+    "perturbation_text": 1785,
+    "string_space": 18653
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14000,
+    "esm2": 9103,
+    "ncbi_text": 9176,
+    "perturbation_text": 1431,
+    "string_space": 15008
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10435,
+    "esm2": 3077,
+    "ncbi_text": 3105,
+    "perturbation_text": 983,
+    "string_space": 11274
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11953,
+    "esm2": 3604,
+    "ncbi_text": 3636,
+    "perturbation_text": 1087,
+    "string_space": 12871
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2686,
+    "esm2": 763,
+    "ncbi_text": 763,
+    "perturbation_text": 197,
+    "string_space": 2871
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17158,
+    "esm2": 5703,
+    "ncbi_text": 5771,
+    "perturbation_text": 1743,
+    "string_space": 18347
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10507,
+    "esm2": 3259,
+    "ncbi_text": 3287,
+    "perturbation_text": 1005,
+    "string_space": 11349
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 903,
+    "esm2": 270,
+    "ncbi_text": 270,
+    "perturbation_text": 52,
+    "string_space": 917
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2541,
+    "esm2": 704,
+    "ncbi_text": 704,
+    "perturbation_text": 187,
+    "string_space": 2718
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17141,
+    "esm2": 13364,
+    "ncbi_text": 13452,
+    "perturbation_text": 1736,
+    "string_space": 18331
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3947,
+    "esm2": 6034,
+    "ncbi_text": 6104,
+    "perturbation_text": 327,
+    "string_space": 4169
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5017,
+    "esm2": 7870,
+    "ncbi_text": 7943,
+    "perturbation_text": 477,
+    "string_space": 5408
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3734,
+    "esm2": 8009,
+    "ncbi_text": 8082,
+    "perturbation_text": 303,
+    "string_space": 3947
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10291,
+    "esm2": 10751,
+    "ncbi_text": 10828,
+    "perturbation_text": 970,
+    "string_space": 11129
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16884,
+    "esm2": 14315,
+    "ncbi_text": 14406,
+    "perturbation_text": 1700,
+    "string_space": 18056
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12000,
+    "esm2": 9851,
+    "ncbi_text": 9925,
+    "perturbation_text": 1114,
+    "string_space": 12919
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9390,
+    "esm2": 10536,
+    "ncbi_text": 10612,
+    "perturbation_text": 798,
+    "string_space": 10159
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9353,
+    "esm2": 6836,
+    "ncbi_text": 6906,
+    "perturbation_text": 796,
+    "string_space": 10120
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4325,
+    "esm2": 1250,
+    "ncbi_text": 1250,
+    "perturbation_text": 376,
+    "string_space": 4562
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5003,
+    "esm2": 11722,
+    "ncbi_text": 11803,
+    "perturbation_text": 467,
+    "string_space": 5394
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14785,
+    "esm2": 7469,
+    "ncbi_text": 7541,
+    "perturbation_text": 1484,
+    "string_space": 15819
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4031,
+    "esm2": 5585,
+    "ncbi_text": 5652,
+    "perturbation_text": 342,
+    "string_space": 4273
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9217,
+    "esm2": 12177,
+    "ncbi_text": 12260,
+    "perturbation_text": 783,
+    "string_space": 9985
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3358,
+    "esm2": 942,
+    "ncbi_text": 942,
+    "perturbation_text": 265,
+    "string_space": 3529
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9956,
+    "esm2": 3103,
+    "ncbi_text": 3131,
+    "perturbation_text": 921,
+    "string_space": 10769
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17342,
+    "esm2": 12105,
+    "ncbi_text": 12188,
+    "perturbation_text": 1774,
+    "string_space": 18564
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11202,
+    "esm2": 14190,
+    "ncbi_text": 14280,
+    "perturbation_text": 1027,
+    "string_space": 12109
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4284,
+    "esm2": 6723,
+    "ncbi_text": 6793,
+    "perturbation_text": 369,
+    "string_space": 4522
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8975,
+    "esm2": 2834,
+    "ncbi_text": 2846,
+    "perturbation_text": 746,
+    "string_space": 9741
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 27,
+    "esm2": 8795,
+    "ncbi_text": 8868,
+    "perturbation_text": 6,
+    "string_space": 28
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13442,
+    "esm2": 4138,
+    "ncbi_text": 4172,
+    "perturbation_text": 1333,
+    "string_space": 14428
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11985,
+    "esm2": 3616,
+    "ncbi_text": 3648,
+    "perturbation_text": 1102,
+    "string_space": 12901
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15973,
+    "esm2": 7052,
+    "ncbi_text": 7122,
+    "perturbation_text": 1623,
+    "string_space": 17092
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 221,
+    "esm2": 6772,
+    "ncbi_text": 6842,
+    "perturbation_text": 18,
+    "string_space": 223
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14977,
+    "esm2": 11359,
+    "ncbi_text": 11440,
+    "perturbation_text": 1508,
+    "string_space": 16022
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6481,
+    "esm2": 2022,
+    "ncbi_text": 2026,
+    "perturbation_text": 572,
+    "string_space": 7013
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 1061,
+    "string_space": 12452
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17596,
+    "esm2": 5117,
+    "ncbi_text": 5156,
+    "perturbation_text": 1811,
+    "string_space": 18830
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8296,
+    "esm2": 14331,
+    "ncbi_text": 14422,
+    "perturbation_text": 701,
+    "string_space": 8968
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9007,
+    "esm2": 8013,
+    "ncbi_text": 8086,
+    "perturbation_text": 749,
+    "string_space": 9774
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17001,
+    "esm2": 12129,
+    "ncbi_text": 12212,
+    "perturbation_text": 1721,
+    "string_space": 18186
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": 5034,
+    "ncbi_text": 5073,
+    "perturbation_text": 1740,
+    "string_space": 18339
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9942,
+    "esm2": 3099,
+    "ncbi_text": 3127,
+    "perturbation_text": 915,
+    "string_space": 10755
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16972,
+    "esm2": 4986,
+    "ncbi_text": 5025,
+    "perturbation_text": 1715,
+    "string_space": 18156
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 177,
+    "string_space": 2645
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10184,
+    "esm2": 9423,
+    "ncbi_text": 9497,
+    "perturbation_text": 950,
+    "string_space": 10998
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12754,
+    "esm2": 3937,
+    "ncbi_text": 3971,
+    "perturbation_text": 1213,
+    "string_space": 13716
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6133,
+    "esm2": 8754,
+    "ncbi_text": 8827,
+    "perturbation_text": 535,
+    "string_space": 6637
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16674,
+    "esm2": 10267,
+    "ncbi_text": 10342,
+    "perturbation_text": 1670,
+    "string_space": 17832
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13413,
+    "esm2": 4122,
+    "ncbi_text": 4156,
+    "perturbation_text": 1308,
+    "string_space": 14397
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9418,
+    "esm2": 9114,
+    "ncbi_text": 9187,
+    "perturbation_text": 804,
+    "string_space": 10188
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7466,
+    "esm2": 14650,
+    "ncbi_text": 14744,
+    "perturbation_text": 657,
+    "string_space": 8087
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15539,
+    "esm2": 4685,
+    "ncbi_text": 4721,
+    "perturbation_text": 1576,
+    "string_space": 16624
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9025,
+    "esm2": 6097,
+    "ncbi_text": 6167,
+    "perturbation_text": 753,
+    "string_space": 9792
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11972,
+    "esm2": 8500,
+    "ncbi_text": 8573,
+    "perturbation_text": 1093,
+    "string_space": 12890
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9958,
+    "esm2": 3105,
+    "ncbi_text": 3133,
+    "perturbation_text": 922,
+    "string_space": 10771
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6134,
+    "esm2": 10063,
+    "ncbi_text": 10138,
+    "perturbation_text": 536,
+    "string_space": 6638
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6816,
+    "esm2": 2142,
+    "ncbi_text": 2150,
+    "perturbation_text": 598,
+    "string_space": 7407
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 5018,
+    "esm2": 7707,
+    "ncbi_text": 7779,
+    "perturbation_text": 478,
+    "string_space": 5409
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9045,
+    "esm2": 6211,
+    "ncbi_text": 6281,
+    "perturbation_text": 766,
+    "string_space": 9812
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10049,
+    "esm2": 13621,
+    "ncbi_text": 13709,
+    "perturbation_text": 937,
+    "string_space": 10865
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6446,
+    "esm2": 2006,
+    "ncbi_text": 2010,
+    "perturbation_text": 561,
+    "string_space": 6975
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12083,
+    "esm2": 7034,
+    "ncbi_text": 7104,
+    "perturbation_text": 1124,
+    "string_space": 13012
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9218,
+    "esm2": 9944,
+    "ncbi_text": 10018,
+    "perturbation_text": 784,
+    "string_space": 9986
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7403,
+    "esm2": 7099,
+    "ncbi_text": 7169,
+    "perturbation_text": 655,
+    "string_space": 8024
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9018,
+    "esm2": 3646,
+    "ncbi_text": 3678,
+    "perturbation_text": 750,
+    "string_space": 9785
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13346,
+    "esm2": 10693,
+    "ncbi_text": 10770,
+    "perturbation_text": 1278,
+    "string_space": 14328
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 16109,
+    "esm2": 10739,
+    "ncbi_text": 10816,
+    "perturbation_text": 1634,
+    "string_space": 17232
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13424,
+    "esm2": 4129,
+    "ncbi_text": 4163,
+    "perturbation_text": 1319,
+    "string_space": 14410
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3907,
+    "esm2": 7657,
+    "ncbi_text": 7729,
+    "perturbation_text": 314,
+    "string_space": 4124
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15142,
+    "esm2": 8265,
+    "ncbi_text": 8338,
+    "perturbation_text": 1530,
+    "string_space": 16198
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13342,
+    "esm2": 5709,
+    "ncbi_text": 5777,
+    "perturbation_text": 1276,
+    "string_space": 14324
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3569,
+    "esm2": 1028,
+    "ncbi_text": 1028,
+    "perturbation_text": 286,
+    "string_space": 3744
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4288,
+    "esm2": 1240,
+    "ncbi_text": 1240,
+    "perturbation_text": 371,
+    "string_space": 4526
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 6451,
+    "esm2": 2009,
+    "ncbi_text": 2013,
+    "perturbation_text": 563,
+    "string_space": 6982
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4819,
+    "esm2": 11526,
+    "ncbi_text": 11607,
+    "perturbation_text": 454,
+    "string_space": 5205
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12935,
+    "esm2": 11672,
+    "ncbi_text": 11753,
+    "perturbation_text": 1241,
+    "string_space": 13904
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3916,
+    "esm2": 13326,
+    "ncbi_text": 13414,
+    "perturbation_text": 318,
+    "string_space": 4133
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 48,
+    "esm2": 13,
+    "ncbi_text": 13,
+    "perturbation_text": 8,
+    "string_space": 49
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7470,
+    "esm2": 13014,
+    "ncbi_text": 13102,
+    "perturbation_text": 659,
+    "string_space": 8091
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": null,
+    "esm2": null,
+    "ncbi_text": null,
+    "perturbation_text": 577,
+    "string_space": null
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9483,
+    "esm2": 12150,
+    "ncbi_text": 12233,
+    "perturbation_text": 859,
+    "string_space": 10253
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7830,
+    "esm2": 6767,
+    "ncbi_text": 6837,
+    "perturbation_text": 683,
+    "string_space": 8483
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7994,
+    "esm2": 8345,
+    "ncbi_text": 8418,
+    "perturbation_text": 687,
+    "string_space": 8649
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14980,
+    "esm2": 11746,
+    "ncbi_text": 11827,
+    "perturbation_text": 1510,
+    "string_space": 16025
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 7383,
+    "esm2": 11423,
+    "ncbi_text": 11504,
+    "perturbation_text": 647,
+    "string_space": 8004
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10953,
+    "esm2": 3295,
+    "ncbi_text": 3323,
+    "perturbation_text": 1010,
+    "string_space": 11860
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12793,
+    "esm2": 3955,
+    "ncbi_text": 3989,
+    "perturbation_text": 1223,
+    "string_space": 13757
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15925,
+    "esm2": 12287,
+    "ncbi_text": 12372,
+    "perturbation_text": 1614,
+    "string_space": 17041
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13475,
+    "esm2": 4176,
+    "ncbi_text": 4210,
+    "perturbation_text": 1362,
+    "string_space": 14464
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13555,
+    "esm2": 9721,
+    "ncbi_text": 9795,
+    "perturbation_text": 1386,
+    "string_space": 14548
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11516,
+    "esm2": 3473,
+    "ncbi_text": 3504,
+    "perturbation_text": 1058,
+    "string_space": 12428
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10347,
+    "esm2": 9233,
+    "ncbi_text": 9306,
+    "perturbation_text": 973,
+    "string_space": 11187
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 17228,
+    "esm2": 6845,
+    "ncbi_text": 6915,
+    "perturbation_text": 1754,
+    "string_space": 18441
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10070,
+    "esm2": 3163,
+    "ncbi_text": 3191,
+    "perturbation_text": 938,
+    "string_space": 10886
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9040,
+    "esm2": 10688,
+    "ncbi_text": 10765,
+    "perturbation_text": 761,
+    "string_space": 9807
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2594,
+    "esm2": 729,
+    "ncbi_text": 729,
+    "perturbation_text": 193,
+    "string_space": 2772
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15651,
+    "esm2": 4706,
+    "ncbi_text": 4742,
+    "perturbation_text": 1584,
+    "string_space": 16745
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 9874,
+    "esm2": 3081,
+    "ncbi_text": 3109,
+    "perturbation_text": 904,
+    "string_space": 10687
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 14678,
+    "esm2": 7964,
+    "ncbi_text": 8037,
+    "perturbation_text": 1466,
+    "string_space": 15701
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2957,
+    "esm2": 11217,
+    "ncbi_text": 11297,
+    "perturbation_text": 226,
+    "string_space": 3136
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 15665,
+    "esm2": 7166,
+    "ncbi_text": 7236,
+    "perturbation_text": 1588,
+    "string_space": 16760
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4661,
+    "esm2": 5660,
+    "ncbi_text": 5727,
+    "perturbation_text": 424,
+    "string_space": 4910
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12938,
+    "esm2": 10426,
+    "ncbi_text": 10502,
+    "perturbation_text": 1242,
+    "string_space": 13907
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4671,
+    "esm2": 1367,
+    "ncbi_text": 1367,
+    "perturbation_text": 432,
+    "string_space": 4920
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 4733,
+    "esm2": 10433,
+    "ncbi_text": 10509,
+    "perturbation_text": 444,
+    "string_space": 4984
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 2094,
+    "esm2": 584,
+    "ncbi_text": 584,
+    "perturbation_text": 147,
+    "string_space": 2236
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12150,
+    "esm2": 3670,
+    "ncbi_text": 3702,
+    "perturbation_text": 1136,
+    "string_space": 13080
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13525,
+    "esm2": 9024,
+    "ncbi_text": 9097,
+    "perturbation_text": 1381,
+    "string_space": 14515
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13434,
+    "esm2": 4100,
+    "ncbi_text": 4134,
+    "perturbation_text": 1327,
+    "string_space": 14420
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 12342,
+    "esm2": 5989,
+    "ncbi_text": 6059,
+    "perturbation_text": 1164,
+    "string_space": 13287
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 10604,
+    "esm2": 3281,
+    "ncbi_text": 3309,
+    "perturbation_text": 1009,
+    "string_space": 11453
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 13198,
+    "esm2": 11748,
+    "ncbi_text": 11829,
+    "perturbation_text": 1264,
+    "string_space": 14181
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11896,
+    "esm2": 8020,
+    "ncbi_text": 8093,
+    "perturbation_text": 1078,
+    "string_space": 12812
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3328,
+    "esm2": 7445,
+    "ncbi_text": 7517,
+    "perturbation_text": 258,
+    "string_space": 3498
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11954,
+    "esm2": 3605,
+    "ncbi_text": 3637,
+    "perturbation_text": 1088,
+    "string_space": 12872
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 3430,
+    "esm2": 7495,
+    "ncbi_text": 7567,
+    "perturbation_text": 278,
+    "string_space": 3600
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 11483,
+    "esm2": 3452,
+    "ncbi_text": 3483,
+    "perturbation_text": 1051,
+    "string_space": 12393
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 8922,
+    "esm2": 2813,
+    "ncbi_text": 2825,
+    "perturbation_text": 733,
+    "string_space": 9683
+  },
+  {
+    "context_text": 2,
+    "depmap_gene_effect": 1466,
+    "esm2": 6485,
+    "ncbi_text": 6555,
+    "perturbation_text": 103,
+    "string_space": 1501
+  }
+]

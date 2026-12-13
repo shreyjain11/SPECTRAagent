@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "provenance/A_gate.json": "1b06c57991ea8e54032bc36662755f5e323fa64bf8057a70ae710f59a15a5173",
+    "provenance/A_genes.csv": "efe7712f03ea066110c4640dbbb6f893c02efc5843eadcd48115bb6b34b4d147",
+    "provenance/A_groups.csv": "4529c933b3a53de81231f622690d215f4ea876415808dadb6f6faa4f51e4c0a8",
+    "provenance/A_pairs.csv": "a1744872f7c734faff27c58bd3a2e61a880614737ed7d1df3c9761ce14e61512",
+    "provenance/metacells.csv": "0e6911e9b1b719c70b71a45d2c8ffa9f0b6cc968e3580fa1fd11ed72d899e473",
+    "provenance/reference_genes.csv.gz": "b65c7c2a9d7b73661d1dd2817307e45f423a9ff3126600ee29a31b477f4de3dc",
+    "provenance/split_audit.json": "6ce7039db2f108d91f59bdbff0c2d599e1a7cea5ee3a841619d252237a008f4f",
+    "spec/discovery.md": "8c5a9eb0a71bdf6ebf6aabb4b37db832959eac25715b7404473755bd67bb1fa7",
+    "spec/mapping.csv": "f9e3b522c03010bad3f69abc44cc79b1a53165fbeadeee00daec4797def417e8"
+  },
+  "utc": "2026-12-13T00:27:03.615852+00:00"
+}

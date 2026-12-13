@@ -1,0 +1,47 @@
+{
+  "batches": 48,
+  "change": {
+    "half_width": 0.0006762261820983243,
+    "hi": 0.0009587600276187661,
+    "lo": -0.0003936923365778825,
+    "mean": 0.0002825338455204418,
+    "n": 100,
+    "sd": 0.0034080254256353836
+  },
+  "completed": "2026-12-13T01:27:14+00:00",
+  "design": "Exploratory finish check. Weight disjoint truth controls to match each condition batch mixture before pooling counts. No changes to assignment or coverage.",
+  "exact_reaggregation": [
+    "history",
+    "mean",
+    "prompt",
+    "test",
+    "half1",
+    "half2",
+    "level5"
+  ],
+  "main": {
+    "half_width": 0.02372397779481513,
+    "hi": 0.11321382048107106,
+    "lo": 0.06576586489144082,
+    "mean": 0.08948984268625594,
+    "n": 100,
+    "sd": 0.11956342664972892
+  },
+  "matched": {
+    "half_width": 0.023660142355141023,
+    "hi": 0.11343251888691742,
+    "lo": 0.06611223417663538,
+    "mean": 0.0897723765317764,
+    "n": 100,
+    "sd": 0.11924171062153417
+  },
+  "max_pool_count_difference": 1,
+  "median_batch_TV": 0.07878904742435971,
+  "min_truth_controls_in_query_batches": 283,
+  "panel": "A",
+  "reference_entries": 2641800,
+  "rejoined_unique_cells": 353943,
+  "started": "2026-12-13T01:26:21+00:00",
+  "supported_query_cells": 132670,
+  "test_entries": 1761200
+}

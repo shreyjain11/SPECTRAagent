@@ -1,0 +1,11 @@
+{
+  "cells": 310385,
+  "conditions": 2057,
+  "control_corr": 0.9999999999251119,
+  "controls": 10691,
+  "ctrl_max_abs": 9.51397063273518e-05,
+  "ctrl_mean_abs": 2.3063742270498765e-05,
+  "matched_A_symbols": 884,
+  "shared_genes": 6640,
+  "source_count_matrix_sha": "4c2f114ebe8b211fcb28625b81950309e1f9aa62a303f69db70031f83defaade"
+}

@@ -1,0 +1,16 @@
+{
+  "UTC": "2026-12-13T00:19:55.680155+00:00",
+  "description": "Before any scoring or test label analysis on this panel. Restricted to training responses, controls and metadata.",
+  "sha256": {
+    "evidence/join_A.json": "52fe0ae3fd514a99a8e5cd92a39250a07a9d872caa910230ad7df1d404f9dc26",
+    "evidence/panel_A.json": "0efd26edd6779c24a3e9938b3b3c2c273ece822c9dce42658a612d1c05727a4d",
+    "evidence/split_audit_A.json": "17450e8d5ff9c26b4fcff3844ffde1cbd8cd87cf21677146dc96819a844f2db4",
+    "results/prospective_A.csv": "f257879b391c517c63085df124401076a8f608f6011436402dd03081fb894386",
+    "results/prospective_rows_A.csv": "49b586d3a2490305e086792066be4533bd2a05cb4044493dd3bb6c47e2c7d064",
+    "scripts/binding.py": "e59225bff09176edce8539d5484fd4f5bcc7faf2c25ac6cf378542a8e66ef2ea",
+    "scripts/inference.py": "46c7555ff7c9dd72db15489ff07ef0e52d5096e4a9db4466eaa263cff02f788f",
+    "scripts/panel.py": "f4dcc24fbd633391815ad451fc6ad5d3b3d1cbb3ac4360532117e0328d1777b8",
+    "spec/design.md": "394df78de9a982c861a1a8641fc6c3ec55d213bb38328f105c5d6a4d32973d68",
+    "spec/route.md": "3f404ae2b38362e61143e169ea28126b82c9ec0252ea157d775d604869c228cb"
+  }
+}

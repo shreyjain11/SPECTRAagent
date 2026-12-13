@@ -1,0 +1,19 @@
+{
+  "K562": {
+    "columns": [
+      "target",
+      "target_ncells",
+      "ref_ncells"
+    ],
+    "control_sizes": [
+      10691
+    ],
+    "counts_sha": "b5f30e0cd0881e6a7af6aedca0f15e1382e37f279c856143d769a28647124902",
+    "footer_sha": "32a95cdc1db8f906ce1c3cb8831bd798cd22d90206e8b0a7f934bc65f59d8769",
+    "groups": 71,
+    "rows": 8727588,
+    "slices_sha": "35f3a04e70559482ffa8187cab91e2df7889d9e464b37a8fe6500f96d28e58da",
+    "unique": 1314,
+    "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential/resolve/20c9faef76fc96fdc809871340bd93499413dfe7/de/K562.parquet"
+  }
+}

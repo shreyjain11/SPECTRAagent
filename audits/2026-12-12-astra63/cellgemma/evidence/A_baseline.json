@@ -1,0 +1,15 @@
+{
+  "C_checked": 17612,
+  "archive_rows": 150,
+  "baseline_sha256": "2111ae57d5b08547b6d214985bb5efd8ad45310d730a70b974974c5450884aa6",
+  "controls": [
+    "c:0",
+    "c:1"
+  ],
+  "formula": "Arithmetic mean of one delta per public history condition, before restricting readouts",
+  "historical_array": "91e32da9d0a2813cbfae05d16bef0b5324d08c3be6dd0f310273aef7e4dbcf0f",
+  "readouts": 17612,
+  "reference_members_sha256": "05129f462e98110a1d0d67655183f66899723813706276633860a20150315cff",
+  "utc": "2026-12-13T00:35:44+00:00",
+  "zero_energy": 5
+}

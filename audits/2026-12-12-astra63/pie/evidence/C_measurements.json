@@ -1,0 +1,15 @@
+{
+  "batches": 267,
+  "cell_extremes": [
+    30,
+    1061
+  ],
+  "cells": 183715,
+  "cross_screen_cell_matches": 0,
+  "distinct": 183715,
+  "file_sha": "bc01820b6c18f8e1084999c2c27692c8fa03ac2d86091bb570d50a99c7630100",
+  "group_counts_sha": "b12ad902f371cf9c5a34eae2b284f6fb057ec7e111385838445e5271e5ee3077",
+  "measurement_rows_sha": "a11485d85acc996c2ef8aa1cf2401afe381f547a87919c2c25bef713756c7fdf",
+  "median": 170.0,
+  "utc": "2026-12-13T00:51:01.605833+00:00"
+}

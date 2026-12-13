@@ -1,0 +1,23 @@
+{
+  "command": "python scripts/barcodes.py",
+  "exact_count_profiles": 0,
+  "finished_UTC": "2026-12-13T01:00:43.668604+00:00",
+  "genes": 6544,
+  "log_cp10k": {
+    "cosine_ge_9999": 0,
+    "maximum": 0.8464792460923901,
+    "median": 0.7700456019208436,
+    "minimum": 0.5777596108962757
+  },
+  "raw": {
+    "cosine_ge_9999": 0,
+    "maximum": 0.9671776246738885,
+    "median": 0.9259712111112824,
+    "minimum": 0.46978399237583374
+  },
+  "shared_day8_controls": 24,
+  "shared_in_day8_analysis": 87,
+  "shared_in_full_files": 654,
+  "shared_state": 2,
+  "started_UTC": "2026-12-13T01:00:20.306369+00:00"
+}

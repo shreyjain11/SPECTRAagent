@@ -1,0 +1,12 @@
+{
+  "UTC": "2026-12-13T00:39:04.180344+00:00",
+  "description": "After metadata screening including 931 day-8 candidates, before complete source download, exposure limited to training and development outcomes, Orion metadata and controls, day-8 schema and group IDs.",
+  "sha256": {
+    "evidence/decision_A.json": "4043f684cd321a85abac8ad997ac4b4bdf6b7f8127b03bfcb92ecf1582bcac18",
+    "evidence/lineage.json": "748f230e9c83305e028ac9068c1c475e3b4fb640735b61a48ec4d02811c9a726",
+    "evidence/panel_B.json": "068b8a70b0ae76e5cdfaed55d830499c0ae3ce04596264e8cea17b3b6f85fb69",
+    "spec/design.md": "394df78de9a982c861a1a8641fc6c3ec55d213bb38328f105c5d6a4d32973d68",
+    "spec/replication.md": "f6fc3befb4063722e9fbc78027fea973456e61ee53c3a3b79f66da5aff899f8d",
+    "spec/screening.md": "a4ffef0003ca869c57a41db99081dcf54dfe0867f12dd98362dd276704c4c1c9"
+  }
+}

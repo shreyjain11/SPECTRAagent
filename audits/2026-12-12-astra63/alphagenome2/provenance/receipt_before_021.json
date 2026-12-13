@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "provenance/021_gate.json": "97a71c36ef737e269dc54c5dac8dfa72cb9ed5580e32a95ba6e6a947a69b1807",
+    "provenance/021_panel.csv": "13e45c143897cac8846ca058e6c6e6e9516748e8c06efd1a1c6593dde730a006",
+    "provenance/021_ranges.csv": "0e80a6773db73e1bd5a567d3d36b4c2fa75d872be88bc72af186bdb94c08df1b",
+    "spec/discovery.md": "8c5a9eb0a71bdf6ebf6aabb4b37db832959eac25715b7404473755bd67bb1fa7",
+    "spec/variant_replication.md": "b0936c89a191b61a41410157af61889ed16b73cdc2fcea69a5ead9a7e6350a8b"
+  },
+  "utc": "2026-12-13T00:38:34.153042+00:00"
+}

@@ -1,0 +1,183 @@
+{
+  "api_files": [
+    ".gitattributes",
+    "README.md",
+    "config.json",
+    "controls_sample.json",
+    "decoders/dong/config.json",
+    "decoders/dong/mean_delta_global.json",
+    "decoders/dong/model.safetensors",
+    "decoders/emeraldbay/config.json",
+    "decoders/emeraldbay/mean_delta_global.json",
+    "decoders/emeraldbay/model.safetensors",
+    "decoders/hepg2/config.json",
+    "decoders/hepg2/mean_delta_global.json",
+    "decoders/hepg2/model.safetensors",
+    "decoders/jurkat/config.json",
+    "decoders/jurkat/mean_delta_global.json",
+    "decoders/jurkat/model.safetensors",
+    "decoders/k562/config.json",
+    "decoders/k562/mean_delta_global.json",
+    "decoders/k562/model.safetensors",
+    "decoders/l1000/config.json",
+    "decoders/l1000/mean_delta_global.json",
+    "decoders/l1000/model.safetensors",
+    "decoders/norman/config.json",
+    "decoders/norman/mean_delta_global.json",
+    "decoders/norman/model.safetensors",
+    "decoders/parse/config.json",
+    "decoders/parse/mean_delta_global.json",
+    "decoders/parse/model.safetensors",
+    "decoders/rpe1/config.json",
+    "decoders/rpe1/mean_delta_global.json",
+    "decoders/rpe1/model.safetensors",
+    "decoders/sciplex/config.json",
+    "decoders/sciplex/mean_delta_global.json",
+    "decoders/sciplex/model.safetensors",
+    "decoders/tahoe/config.json",
+    "decoders/tahoe/mean_delta_global.json",
+    "decoders/tahoe/model.safetensors",
+    "decoders/tisch/config.json",
+    "decoders/tisch/mean_delta_global.json",
+    "decoders/tisch/model.safetensors",
+    "decoders/vcc/config.json",
+    "decoders/vcc/mean_delta_global.json",
+    "decoders/vcc/model.safetensors",
+    "generation_config.json",
+    "kg_sentences.json",
+    "model-00001-of-00003.safetensors",
+    "model-00002-of-00003.safetensors",
+    "model-00003-of-00003.safetensors",
+    "model.safetensors.index.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "documents": {
+    "api": {
+      "bytes": 9936,
+      "sha256": "9ff695a5a3a0a8eb79752e7ef39b38ad32a4376421fcac6d1afbfa82084e4056",
+      "url": "https://huggingface.co/api/models/google/cellgemma-e4b/revision/6212145e0131d3744171739ea5232afc6aaa7c76?blobs=true"
+    },
+    "arc": {
+      "bytes": 1929,
+      "sha256": "e61c3e5dbe4c18a10f9545f7441c43e3a6ae6061fad9f6aaa21cb375e43c4e58",
+      "url": "https://raw.githubusercontent.com/ArcInstitute/arc-virtual-cell-atlas/main/virtual-cell-challenge/README.md"
+    },
+    "protocol": {
+      "bytes": 38348,
+      "sha256": "bcc1f667f326707aa3fcc45ca14ee6f6cccaf36d996ce830c9e7eddaee3a366e",
+      "url": "https://spectra.yashaektefaie.com/protocol.md"
+    },
+    "report": {
+      "bytes": 18031525,
+      "sha256": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
+      "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+    },
+    "test": {
+      "bytes": 1894,
+      "sha256": "c4f0ba439d7c3121562ca1f79fa3854d8f96fc7c3de24dca23eb9e7c41c8923a",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/test/pert_counts_Test.csv"
+    },
+    "train": {
+      "bytes": 2824,
+      "sha256": "633d202be221418bdbac16efd8cb169666de0ef6469a4e9bfdfb64666ea81a89",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/train/pert_counts_Training.csv"
+    },
+    "validation": {
+      "bytes": 978,
+      "sha256": "9da5dec8c25aff1bddc01cf76897cf94ec65f8f877beee29482c543bf1e7e43b",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/validation/pert_counts_Validation.csv"
+    }
+  },
+  "files": {
+    "README.md": {
+      "authority": "3074122633e6332538b3fd6a58c03ad78010fc21",
+      "bytes": 28148,
+      "sha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663"
+    },
+    "config.json": {
+      "authority": "98e347f419e933d9605994d74bef6db96c7d1784",
+      "bytes": 2754,
+      "sha256": "5a5168fb3b261feb3af004084ee1f9335a113bbb3eaa065ba6abc6fdb73f595d"
+    },
+    "controls_sample.json": {
+      "authority": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+      "bytes": 65185883,
+      "sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935"
+    },
+    "decoders/k562/config.json": {
+      "authority": "14203de919e10f1c2886d95d91777a5e62ac13cd",
+      "bytes": 68,
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+    },
+    "decoders/k562/mean_delta_global.json": {
+      "authority": "e0881e56f81d0d44d5a426f1e39e5c85758a5fc7",
+      "bytes": 590062,
+      "sha256": "4ad1790a79ce45ee77a1b6b6d022492433d4837a11a8b2e758e969acbfb3d69c"
+    },
+    "decoders/k562/model.safetensors": {
+      "authority": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67",
+      "bytes": 12100,
+      "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67"
+    },
+    "decoders/vcc/config.json": {
+      "authority": "14203de919e10f1c2886d95d91777a5e62ac13cd",
+      "bytes": 68,
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+    },
+    "decoders/vcc/mean_delta_global.json": {
+      "authority": "adbb0dd11cbf63d4bb002898b0cdcfc3a56a1643",
+      "bytes": 617673,
+      "sha256": "60a249dce136279f255bbd0893ad2b22b3a5a08ad4ec6503e22d9287443dfa9b"
+    },
+    "decoders/vcc/model.safetensors": {
+      "authority": "932aa16f3afadb9a5498d41fb8b4b87f398cfa9750488df62916e4657bfc4036",
+      "bytes": 12100,
+      "sha256": "932aa16f3afadb9a5498d41fb8b4b87f398cfa9750488df62916e4657bfc4036"
+    },
+    "generation_config.json": {
+      "authority": "7989de8977058e0d8707727b4314b53933a34334",
+      "bytes": 182,
+      "sha256": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072"
+    },
+    "kg_sentences.json": {
+      "authority": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3",
+      "bytes": 30786275,
+      "sha256": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3"
+    },
+    "model-00001-of-00003.safetensors": {
+      "authority": "d32c67754e1bf17fe98d5905fe069f31e4d713dd22851bb8e45ee54ff8bbe5b9",
+      "bytes": 4953075430,
+      "sha256": "d32c67754e1bf17fe98d5905fe069f31e4d713dd22851bb8e45ee54ff8bbe5b9"
+    },
+    "model-00002-of-00003.safetensors": {
+      "authority": "1169c1e380b2058920ef491f7d2ce07349d29ff0d7e8b7d628b65a287eeed088",
+      "bytes": 6069289112,
+      "sha256": "1169c1e380b2058920ef491f7d2ce07349d29ff0d7e8b7d628b65a287eeed088"
+    },
+    "model-00003-of-00003.safetensors": {
+      "authority": "8ca25d2f8050af10a6837ff7b281f2e7a890b800f39284ec2c50687eeb5bae37",
+      "bytes": 4438775486,
+      "sha256": "8ca25d2f8050af10a6837ff7b281f2e7a890b800f39284ec2c50687eeb5bae37"
+    },
+    "model.safetensors.index.json": {
+      "authority": "fe082014f13b75b8e7d65ee3419fc615cf70db39",
+      "bytes": 55978,
+      "sha256": "7b527e79e83963cb0665780e0a3ca4f4965004193285ca470f2a82bd75d98769"
+    },
+    "tokenizer.json": {
+      "authority": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe",
+      "bytes": 40629537,
+      "sha256": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe"
+    },
+    "tokenizer_config.json": {
+      "authority": "1a6bee041ca75778c514a071efbdb568b0f3d7b0",
+      "bytes": 822,
+      "sha256": "089594a3924fcfd4cb1c596a7906fbf476193519e5198f780912eed02b177e42"
+    }
+  },
+  "method": "Bytes plus LFS SHA256 or Git blob SHA1 from revision API. Loader uses local files only. Apache-2.0. No weight redistribution.",
+  "model": "https://huggingface.co/google/cellgemma-e4b",
+  "resolve": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76"
+}

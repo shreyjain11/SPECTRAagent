@@ -1,0 +1,34 @@
+{
+  "started_UTC": "2026-12-13T00:59:53.377394+00:00",
+  "command": "python scripts/review_replay.py",
+  "commands": [
+    "python scripts/statistics_audit.py A",
+    "python scripts/statistics_audit.py C",
+    "python scripts/figures.py",
+    "python scripts/notebooks.py",
+    "python scripts/release.py --check"
+  ],
+  "reproduced_sha256": {
+    "results/curves_A.csv": "61c09d690b49a0c77d30f8fd375bfbd50c40762f6b93dd94c7f1740f730d9bba",
+    "results/curves_C.csv": "fcce5060a07af07db420b49cbcde4433ff35c5c8af80fa6de21ac582041d9027",
+    "evidence/decision_A.json": "4043f684cd321a85abac8ad997ac4b4bdf6b7f8127b03bfcb92ecf1582bcac18",
+    "evidence/decision_C.json": "e06e44cda927950e1469293c01344a6681cb2fa13aedd10230b809daf7349975",
+    "figures/accuracy.png": "ea918e0ac2a2570d5ac20340ca0b3df5d9080247da33758b088f5e275ff3d748",
+    "figures/accuracy.svg": "43198dcee1bd6e87e607177dbac597daeddb8134132b0b04561ff2d375be047c",
+    "figures/basal_match.png": "e7452755f518e2338be613f189da7805d151a0861da9ca54276b25ae36b333e4",
+    "figures/basal_match.svg": "a5f5469a8b8c43e7929be9aeb06d8cac46b9f22687dc00911c7c0de034ed4874",
+    "figures/paired_and_error.png": "ae82e681a5b6cc69cdd466e8bf0abb63a902b8bca556a630026d61a59929c01d",
+    "figures/paired_and_error.svg": "f72c8cb2a0b0f42fa83bccf8282e9186a9d91e21056f766e4de3a2922358bf56"
+  },
+  "notebook_outputs": {
+    "01_development.ipynb": {
+      "outputs": 13,
+      "embedded_plots": 1
+    },
+    "02_replication.ipynb": {
+      "outputs": 15,
+      "embedded_plots": 2
+    }
+  },
+  "finished_UTC": "2026-12-13T01:00:06.115647+00:00"
+}

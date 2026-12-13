@@ -1,0 +1,18 @@
+{
+  "derived": {
+    "half": "3968ebe3eb22d54b2d5d71ecb552cf489898ff62847f6ae8fc9ac0df0f7bec4b",
+    "null": "d158e9da380187054fbc9f89d09eaead8d04358ce2ecec5878155f1e809c1815",
+    "truth": "03b016bdc4005e9c367b8177201168aaf31388d89ab542d94adeccd9c0796e80"
+  },
+  "phase": "truth",
+  "source_list_sha256": "2f2a78f328eb3e855e2d61dbc3fc1eb0a31d73d8e4e2ff0650bc672e68fcd52c",
+  "source_stats": {
+    "B": {
+      "integer_fraction": 1.0,
+      "max": 1608.0,
+      "min_nonzero": 1.0,
+      "n": 48650
+    }
+  },
+  "utc": "2026-12-13T01:17:50+00:00"
+}

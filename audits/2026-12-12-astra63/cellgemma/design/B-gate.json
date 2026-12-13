@@ -1,0 +1,192 @@
+{
+  "A_sd": 0.11956342664972892,
+  "all_abundance": 7138,
+  "approx_80pct": 0.034319099551727614,
+  "context": "k562",
+  "criteria": {
+    "distinct": true,
+    "history": true,
+    "n": true,
+    "precision": true,
+    "range": true,
+    "separation": true,
+    "size10": true,
+    "size5": true
+  },
+  "distinct": 437,
+  "eligible": true,
+  "exposure": "Reference and input only. All test conditions crossed with the same fixed readout groups. No test expression or target inference.",
+  "features_sha256": "c1192e74c46e281c52f17d7a6060074bade06fa62e25ca0981b08e01fc82c949",
+  "fifths": [
+    {
+      "distinct": 209,
+      "level": 1,
+      "max": 0.501,
+      "mean": 0.2944620493358634,
+      "median": 0.281,
+      "min": 0.228,
+      "n": 1054,
+      "ties": 845
+    },
+    {
+      "distinct": 74,
+      "level": 2,
+      "max": 0.227,
+      "mean": 0.18856943150046598,
+      "median": 0.188,
+      "min": 0.154,
+      "n": 1073,
+      "ties": 999
+    },
+    {
+      "distinct": 56,
+      "level": 3,
+      "max": 0.153,
+      "mean": 0.12354914933837427,
+      "median": 0.122,
+      "min": 0.098,
+      "n": 1058,
+      "ties": 1002
+    },
+    {
+      "distinct": 50,
+      "level": 4,
+      "max": 0.097,
+      "mean": 0.07211512844909611,
+      "median": 0.072,
+      "min": 0.048,
+      "n": 1051,
+      "ties": 1001
+    },
+    {
+      "distinct": 48,
+      "level": 5,
+      "max": 0.047,
+      "mean": 0.024145161290322584,
+      "median": 0.024,
+      "min": 0.0,
+      "n": 1054,
+      "ties": 1006
+    }
+  ],
+  "gap10": 0.023579970958860788,
+  "gap5": 0.047969967158773524,
+  "history": 135,
+  "independent_conditions_every_level": 97,
+  "lock_sha256": "4ce7e8c8ddfc7c64aef88aca23cf26a49c8c3b0290dd455ce1c971e6776b2cc3",
+  "max": 0.501,
+  "max_tie": 32,
+  "measured": 7387,
+  "membership_sha256": "6d6af826324bf98c142842a487bf054965ea293c4efa5509561adb4b44ebfddd",
+  "min": 0.0,
+  "panel": "B",
+  "plan_sd": 0.11956342664972892,
+  "planned_half_width": 0.0240973654923007,
+  "readouts": 5290,
+  "reference_proxy_sd": 0.09564459061136818,
+  "resolution": 0.001,
+  "tenths": [
+    {
+      "distinct": 156,
+      "level": 1,
+      "max": 0.501,
+      "mean": 0.33557383177570094,
+      "median": 0.325,
+      "min": 0.281,
+      "n": 535,
+      "ties": 379
+    },
+    {
+      "distinct": 53,
+      "level": 2,
+      "max": 0.28,
+      "mean": 0.2520828516377649,
+      "median": 0.252,
+      "min": 0.228,
+      "n": 519,
+      "ties": 466
+    },
+    {
+      "distinct": 39,
+      "level": 3,
+      "max": 0.227,
+      "mean": 0.20752551984877127,
+      "median": 0.207,
+      "min": 0.189,
+      "n": 529,
+      "ties": 490
+    },
+    {
+      "distinct": 35,
+      "level": 4,
+      "max": 0.188,
+      "mean": 0.1701360294117647,
+      "median": 0.17,
+      "min": 0.154,
+      "n": 544,
+      "ties": 509
+    },
+    {
+      "distinct": 30,
+      "level": 5,
+      "max": 0.153,
+      "mean": 0.13806876227897838,
+      "median": 0.138,
+      "min": 0.124,
+      "n": 509,
+      "ties": 479
+    },
+    {
+      "distinct": 26,
+      "level": 6,
+      "max": 0.123,
+      "mean": 0.11008743169398907,
+      "median": 0.11,
+      "min": 0.098,
+      "n": 549,
+      "ties": 523
+    },
+    {
+      "distinct": 25,
+      "level": 7,
+      "max": 0.097,
+      "mean": 0.08483783783783784,
+      "median": 0.085,
+      "min": 0.073,
+      "n": 518,
+      "ties": 493
+    },
+    {
+      "distinct": 25,
+      "level": 8,
+      "max": 0.072,
+      "mean": 0.059750469043151976,
+      "median": 0.06,
+      "min": 0.048,
+      "n": 533,
+      "ties": 508
+    },
+    {
+      "distinct": 23,
+      "level": 9,
+      "max": 0.047,
+      "mean": 0.03617049808429119,
+      "median": 0.036,
+      "min": 0.025,
+      "n": 522,
+      "ties": 499
+    },
+    {
+      "distinct": 25,
+      "level": 10,
+      "max": 0.024,
+      "mean": 0.012345864661654136,
+      "median": 0.012,
+      "min": 0.0,
+      "n": 532,
+      "ties": 507
+    }
+  ],
+  "tied_rows": 5239,
+  "utc": "2026-12-13T00:59:13+00:00"
+}

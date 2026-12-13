@@ -1,0 +1,19 @@
+{
+  "derived": {
+    "ctrl": "28121ac8de0b2a96dd9fc0c3c0d070a9dbbfcf022973e743a589a53971bab244",
+    "history": "3497825a91c559f8a8a2ce443f2d57605c66915e666562a0fdc77dddbb1908ba",
+    "prompt": "c04c0ce0693b14101c07244d9b9ca06cf8b223cbca799a692f18afc6efef49dd",
+    "rc": "7142b8d8ba0a98daffab629762c3721f893af0987d804daa86bf56e88f513845"
+  },
+  "phase": "reference",
+  "source_list_sha256": "2f2a78f328eb3e855e2d61dbc3fc1eb0a31d73d8e4e2ff0650bc672e68fcd52c",
+  "source_stats": {
+    "B": {
+      "integer_fraction": 1.0,
+      "max": 1883.0,
+      "min_nonzero": 1.0,
+      "n": 71813
+    }
+  },
+  "utc": "2026-12-13T00:59:12+00:00"
+}
